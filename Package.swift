@@ -19,6 +19,7 @@ let package = Package(
         .package(url: "https://github.com/rayman-zhao/swift-uwp", branch: "main"),
         .package(url: "https://github.com/rayman-zhao/swift-windowsappsdk", branch: "main"),
         .package(url: "https://github.com/rayman-zhao/swift-winui", branch: "main"),
+        .package(url: "https://github.com/rayman-zhao/RsUI", branch: "main"),
     ],
     targets: [
         .executableTarget(
