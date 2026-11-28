@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+  <linearGradient id="band" gradientUnits="userSpaceOnUse" x1="459" y1="-55" x2="564" y2="366">
+    <stop offset="0" stop-color="#017ddb"/><stop offset="1" stop-color="#014998"/>
+  </linearGradient>
+  <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="407.6" y1="1056" x2="616" y2="180.8">
+    <stop offset="0" stop-color="#0075d1"/><stop offset="0.5" stop-color="#0999e8"/>
+    <stop offset="0.78" stop-color="#0dadf5"/><stop offset="1" stop-color="#13bdff"/>
+  </linearGradient>
+  <linearGradient id="glyph" gradientUnits="userSpaceOnUse" x1="0" y1="350" x2="0" y2="862">
+    <stop offset="0" stop-color="#fdffff"/><stop offset="1" stop-color="#e0faff"/>
+  </linearGradient>
+  <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+    <feDropShadow dx="8" dy="12" stdDeviation="16" flood-color="#0a5a9c" flood-opacity="0.32"/>
+  </filter>
+  <filter id="blur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter>
+  <linearGradient id="birdFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdffff"/><stop offset="1" stop-color="#e0faff"/></linearGradient>
+  <clipPath id="tile"><rect x="48" y="48" width="928" height="928" rx="56"/></clipPath>
+</defs>
+<g clip-path="url(#tile)">
+  <rect x="48" y="48" width="928" height="928" fill="url(#body)"/>
+  <rect x="48" y="48" width="928" height="216" fill="url(#band)"/>
+</g><g filter="url(#shadow)"><path d="m47.06 36.66-.004-.004c.066-.224.134-.446.191-.675 2.465-9.821-3.55-21.432-13.731-27.546 4.461 6.048 6.434 13.374 4.681 19.78-.156.571-.344 1.12-.552 1.653-.225-.148-.51-.316-.89-.527 0 0-10.127-6.252-21.103-17.312-.288-.29 5.852 8.777 12.822 16.14-3.284-1.843-12.434-8.5-18.227-13.802.712 1.187 1.558 2.33 2.489 3.43C17.573 23.932 23.882 31.5 31.44 37.314c-5.31 3.25-12.814 3.502-20.285.003a30.646 30.646 0 0 1-5.193-3.098c3.162 5.058 8.033 9.423 13.96 11.97 7.07 3.039 14.1 2.833 19.336.05l-.004.007c.024-.016.055-.032.08-.047.214-.116.428-.234.636-.358 2.516-1.306 7.485-2.63 10.152 2.559.654 1.27 2.041-5.46-3.061-11.74z" transform="translate(94.76 197.18) scale(13.5044)" fill="url(#birdFill)"/></g></svg>
