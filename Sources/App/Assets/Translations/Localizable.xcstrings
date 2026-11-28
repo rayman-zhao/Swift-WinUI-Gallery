@@ -109,13 +109,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Search ..."
+            "value" : "Search controls and samples..."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "搜索 ..."
+            "value" : "搜索控件和示例..."
           }
         }
       }
