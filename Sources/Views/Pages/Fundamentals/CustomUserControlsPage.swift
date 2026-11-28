@@ -26,7 +26,9 @@ final class CustomUserControlsPage: Grid {
 
     override init() {
         super.init()
-        setupUI()
+        MainActor.assumeIsolated {
+            setupUI()
+        }
     }
 
     // MARK: - UI

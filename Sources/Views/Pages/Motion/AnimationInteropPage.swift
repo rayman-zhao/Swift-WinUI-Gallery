@@ -40,24 +40,25 @@ class AnimationInteropPage: Grid {
 
     override init() {
         super.init()
+        MainActor.assumeIsolated {
+            do {
+                self.compositor = try WinUI.CompositionTarget.getCompositorForCurrentThread()
+            } catch {
+                self.compositor = nil
+                print("getCompositorForCurrentThread failed: \(error)")
+            }
 
-        do {
-            self.compositor = try WinUI.CompositionTarget.getCompositorForCurrentThread()
-        } catch {
-            self.compositor = nil
-            print("getCompositorForCurrentThread failed: \(error)")
+            setupRootLayout()
+            setupHeader()
+
+            setupSample1_NaturalMotion()
+            setupSample2_ExpressionEllipse()
+            setupSample3_StackedButtons()
+            setupSample4_ActualSizeCircleLayout()
+            setupSample5_ActualOffsetPopup()
+
+            self.children.append(pageGrid)
         }
-
-        setupRootLayout()
-        setupHeader()
-
-        setupSample1_NaturalMotion()
-        setupSample2_ExpressionEllipse()
-        setupSample3_StackedButtons()
-        setupSample4_ActualSizeCircleLayout()
-        setupSample5_ActualOffsetPopup()
-
-        self.children.append(pageGrid)
     }
 
     private func setupRootLayout() {

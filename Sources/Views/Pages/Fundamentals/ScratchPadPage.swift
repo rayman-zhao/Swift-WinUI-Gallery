@@ -18,7 +18,9 @@ final class ScratchPadPage: Grid {
 
     override init() {
         super.init()
-        setupUI()
+        MainActor.assumeIsolated {
+            setupUI()
+        }
     }
 
     private func setupUI() {

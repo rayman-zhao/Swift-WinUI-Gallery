@@ -18,8 +18,10 @@ class TeachingTipPage: Grid {
     
     override init() {
         super.init()
-        setupView()
-        createTeachingTips()
+        MainActor.assumeIsolated {
+            setupView()
+            createTeachingTips()
+        }
     }
     
     private func setupView() {

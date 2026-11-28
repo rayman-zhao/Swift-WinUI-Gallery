@@ -38,8 +38,10 @@ final class BindingPage: Grid {
 
     override init() {
         super.init()
-        setupUI()
-        wireUpDemos()
+        MainActor.assumeIsolated {
+            setupUI()
+            wireUpDemos()
+        }
     }
 
     // MARK: - Setup

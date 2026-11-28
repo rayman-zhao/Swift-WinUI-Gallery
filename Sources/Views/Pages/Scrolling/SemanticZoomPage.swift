@@ -156,12 +156,14 @@ class SemanticZoomPage: Grid {
     ]
     
     // MARK: - Initialization
-    nonisolated(unsafe) override init() {
+    override init() {
         super.init()
-        setupView()
+        MainActor.assumeIsolated {
+            setupView()
+        }
     }
     
-    nonisolated(unsafe) private func setupView() {
+    private func setupView() {
         let rowDef = RowDefinition()
         rowDef.height = GridLength(value: 1, gridUnitType: .star)
         self.rowDefinitions.append(rowDef)
@@ -183,7 +185,7 @@ class SemanticZoomPage: Grid {
         self.children.append(mainScrollViewer)
     }
     
-    nonisolated(unsafe) private func createHeader() -> StackPanel {
+    private func createHeader() -> StackPanel {
         let headerPanel = StackPanel()
         headerPanel.spacing = 8
         
@@ -196,7 +198,7 @@ class SemanticZoomPage: Grid {
         return headerPanel
     }
     
-    nonisolated(unsafe) private func createDescription() -> TextBlock {
+    private func createDescription() -> TextBlock {
         let descText = TextBlock()
         descText.text = "The SemanticZoom lets you show grouped data in two different ways, and is useful for quickly navigating through large sets of data."
         descText.fontSize = 14
@@ -205,7 +207,7 @@ class SemanticZoomPage: Grid {
         return descText
     }
     
-    nonisolated(unsafe) private func createSubtitle() -> TextBlock {
+    private func createSubtitle() -> TextBlock {
         let subtitleText = TextBlock()
         subtitleText.text = "A simple SemanticZoom"
         subtitleText.fontSize = 16
@@ -215,7 +217,7 @@ class SemanticZoomPage: Grid {
     }
     
     // MARK: - Create Main Content
-    nonisolated(unsafe) private func createMainContent() -> Border {
+    private func createMainContent() -> Border {
         let outerBorder = Border()
         outerBorder.cornerRadius = CornerRadius(topLeft: 8, topRight: 8, bottomRight: 8, bottomLeft: 8)
         outerBorder.borderThickness = Thickness(left: 1, top: 1, right: 1, bottom: 1)
@@ -239,7 +241,7 @@ class SemanticZoomPage: Grid {
     }
     
     // MARK: - Create SemanticZoom Control
-    nonisolated(unsafe) private func createSemanticZoomControl() -> StackPanel {
+    private func createSemanticZoomControl() -> StackPanel {
         let container = StackPanel()
         container.spacing = 16
         
@@ -270,7 +272,7 @@ class SemanticZoomPage: Grid {
     }
     
     // MARK: - Create Zoomed In View with Fixed Header (详细视图带固定表头)
-    nonisolated(unsafe) private func createZoomedInViewWithHeader() -> Grid {
+    private func createZoomedInViewWithHeader() -> Grid {
         zoomedInViewContainer = Grid()
         
         // 定义行：Header + Content
@@ -347,7 +349,7 @@ class SemanticZoomPage: Grid {
     }
     
     // MARK: - Create Zoomed Out View Simple (缩小视图)
-    nonisolated(unsafe) private func createZoomedOutViewSimple() -> Grid {
+    private func createZoomedOutViewSimple() -> Grid {
         zoomedOutViewContainer = Grid()
         zoomedOutViewContainer.padding = Thickness(left: 20, top: 20, right: 20, bottom: 20)
         
@@ -366,21 +368,21 @@ class SemanticZoomPage: Grid {
     }
     
     // 切换到缩小视图
-    nonisolated(unsafe) private func switchToZoomedOut() {
+    private func switchToZoomedOut() {
         isZoomedIn = false
         zoomedInViewContainer.visibility = .collapsed
         zoomedOutViewContainer.visibility = .visible
     }
     
     // 切换到放大视图
-    nonisolated(unsafe) private func switchToZoomedIn() {
+    private func switchToZoomedIn() {
         isZoomedIn = true
         zoomedInViewContainer.visibility = .visible
         zoomedOutViewContainer.visibility = .collapsed
     }
     
     // 创建组分隔线
-    nonisolated(unsafe) private func createGroupSeparator(header: String) -> Button {
+    private func createGroupSeparator(header: String) -> Button {
         let separator = Button()
         separator.height = 36
         separator.padding = Thickness(left: 16, top: 8, right: 16, bottom: 8)
@@ -411,7 +413,7 @@ class SemanticZoomPage: Grid {
     }
     
     // 创建颜色列表项
-    nonisolated(unsafe) private func createColorListItem(colorName: String, r: UInt8, g: UInt8, b: UInt8, header: String) -> Grid {
+    private func createColorListItem(colorName: String, r: UInt8, g: UInt8, b: UInt8, header: String) -> Grid {
         let itemGrid = Grid()
         itemGrid.height = 90
         itemGrid.padding = Thickness(left: 16, top: 8, right: 16, bottom: 8)
@@ -456,7 +458,7 @@ class SemanticZoomPage: Grid {
     }
     
     // 创建组标题按钮
-    nonisolated(unsafe) private func createGroupHeaderButton(header: String, index: Int) -> Button {
+    private func createGroupHeaderButton(header: String, index: Int) -> Button {
         let button = Button()
         button.width = 100
         button.height = 100
@@ -481,7 +483,7 @@ class SemanticZoomPage: Grid {
     }
     
     // 设置 ScrollViewer 监听
-    nonisolated(unsafe) private func setupScrollViewerMonitoring() {
+    private func setupScrollViewerMonitoring() {
         // 获取 ListView 内部的 ScrollViewer
         guard let scrollViewer = findScrollViewer(zoomedInListView) else { return }
         
@@ -492,7 +494,7 @@ class SemanticZoomPage: Grid {
     }
     
     // 查找 ScrollViewer
-    nonisolated(unsafe) private func findScrollViewer(_ element: DependencyObject) -> ScrollViewer? {
+    private func findScrollViewer(_ element: DependencyObject) -> ScrollViewer? {
         guard let childCount = try? VisualTreeHelper.getChildrenCount(element) else { return nil }
         
         for i in 0..<childCount {
@@ -509,7 +511,7 @@ class SemanticZoomPage: Grid {
     }
     
     // 根据滚动位置更新表头
-    nonisolated(unsafe) private func updateHeaderBasedOnScrollPosition() {
+    private func updateHeaderBasedOnScrollPosition() {
         guard let scrollViewer = findScrollViewer(zoomedInListView) else { return }
         
         let verticalOffset = scrollViewer.verticalOffset
@@ -550,7 +552,7 @@ class SemanticZoomPage: Grid {
     }
     
     // 跳转到指定组
-    nonisolated(unsafe) private func jumpToGroup(index: Int) {
+    private func jumpToGroup(index: Int) {
         guard index >= 0 && index < colorGroups.count else { return }
         
         let targetGroup = colorGroups[index]

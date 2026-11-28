@@ -13,7 +13,9 @@ class ContentDialogPage: Grid {
     
     override init() {
         super.init()
-        setupView()
+        MainActor.assumeIsolated {
+            setupView()
+        }
     }
     
     private func setupView() {
@@ -200,13 +202,15 @@ class ContentDialogPage: Grid {
             }
             
             // 直接更新 UI（WinUI 回调在 UI 线程）
-            switch result {
-            case .primary:
-                self.basicDialogResultText.text = "User saved their work"
-            case .secondary:
-                self.basicDialogResultText.text = "User did not save their work"
-            default:
-                self.basicDialogResultText.text = "User cancelled the dialog"
+            MainActor.assumeIsolated {
+                switch result {
+                case .primary:
+                    self.basicDialogResultText.text = "User saved their work"
+                case .secondary:
+                    self.basicDialogResultText.text = "User did not save their work"
+                default:
+                    self.basicDialogResultText.text = "User cancelled the dialog"
+                }
             }
         }
     }
@@ -228,13 +232,15 @@ class ContentDialogPage: Grid {
             guard let op = op, let result = try? op.getResults() else { return }
             
             // 直接更新 UI（WinUI 回调在 UI 线程）
-            switch result {
-            case .primary:
-                self.noDefaultDialogResultText.text = "User replaced the file"
-            case .secondary:
-                self.noDefaultDialogResultText.text = "User kept the file"
-            default:
-                self.noDefaultDialogResultText.text = "User cancelled the dialog"
+            MainActor.assumeIsolated {
+                switch result {
+                case .primary:
+                    self.noDefaultDialogResultText.text = "User replaced the file"
+                case .secondary:
+                    self.noDefaultDialogResultText.text = "User kept the file"
+                default:
+                    self.noDefaultDialogResultText.text = "User cancelled the dialog"
+                }
             }
         }
     }

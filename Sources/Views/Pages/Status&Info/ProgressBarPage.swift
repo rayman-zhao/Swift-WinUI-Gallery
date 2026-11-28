@@ -10,9 +10,11 @@ class ProgressBarPage: Grid {
 
     override init() {
         super.init()
-        setupLayout()
-        setupExample1_Indeterminate()
-        setupExample2_Determinate()
+        MainActor.assumeIsolated {
+            setupLayout()
+            setupExample1_Indeterminate()
+            setupExample2_Determinate()
+        }
     }
 
     // MARK: - 基础布局：Header + ScrollViewer + StackPanel

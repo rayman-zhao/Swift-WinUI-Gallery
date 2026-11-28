@@ -20,7 +20,9 @@ final class TemplatesPage: Grid {
 
     override init() {
         super.init()
-        buildUI()
+        MainActor.assumeIsolated {
+            buildUI()
+        }
     }
 
     // MARK: - Build

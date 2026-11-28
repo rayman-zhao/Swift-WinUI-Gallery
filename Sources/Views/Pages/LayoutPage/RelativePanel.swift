@@ -10,9 +10,11 @@ class RelativePanelPage: Grid {
 
     override init() {
         super.init()
-        setTitle()
-        setMainPanel()
-        setUpView()
+        MainActor.assumeIsolated {
+            setTitle()
+            setMainPanel()
+            setUpView()
+        }
     }
 
     private func setUpView() {

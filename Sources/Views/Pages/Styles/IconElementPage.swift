@@ -16,7 +16,9 @@ final class IconElementPage: Grid {
 
     override init() {
         super.init()
-        setupUI()
+        MainActor.assumeIsolated {
+            setupUI()
+        }
     }
 
     required init?(coder: NSCoder) {

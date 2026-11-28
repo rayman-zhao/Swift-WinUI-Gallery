@@ -12,10 +12,12 @@ class RichTextBlockPage: Page {
 
     override init() {
         super.init()
-        setupPageUI()
-        setupHeader()
-        setupBody()
-        setupHighlightRich()
+        MainActor.assumeIsolated {
+            setupPageUI()
+            setupHeader()
+            setupBody()
+            setupHighlightRich()
+        }
     }
 
     private func setupPageUI() {

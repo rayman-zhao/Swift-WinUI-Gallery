@@ -12,7 +12,9 @@ final class ResourcesPage: Grid {
 
     override init() {
         super.init()
-        setupUI()
+        MainActor.assumeIsolated {
+            setupUI()
+        }
     }
 
     // MARK: - UI

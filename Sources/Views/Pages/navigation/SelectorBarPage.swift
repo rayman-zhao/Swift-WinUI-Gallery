@@ -56,7 +56,9 @@ private void SelectorBar3_SelectionChanged(SelectorBar sender,
 
     override init() {
         super.init()
-        setupView()
+        MainActor.assumeIsolated {
+            setupView()
+        }
     }
 
     private func setupView() {

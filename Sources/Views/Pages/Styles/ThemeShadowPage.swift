@@ -12,7 +12,9 @@ final class ThemeShadowPage: Grid {
 
     override init() {
         super.init()
-        setupUI()
+        MainActor.assumeIsolated {
+            setupUI()
+        }
     }
 
     private func setupUI() {

@@ -9,17 +9,19 @@ class FlipViewPage: Grid {
     private var exampleStackPanel: StackPanel = StackPanel()
     override init() {
         super.init()
-        loadXamlFromFile(
-            filePath: Bundle.module.path(
-                forResource: "FlipViewPage", 
-                ofType: "xaml", 
-                inDirectory: "Assets/xaml") ?? ""
-        )
-        setupHeader()
-        setupSimpleFlipView()
-        setupBindFlipView()
-        setupVerticalFlipView()
-        self.children.append(page)
+        MainActor.assumeIsolated {
+            loadXamlFromFile(
+                filePath: Bundle.module.path(
+                    forResource: "FlipViewPage", 
+                    ofType: "xaml", 
+                    inDirectory: "Assets/xaml") ?? ""
+            )
+            setupHeader()
+            setupSimpleFlipView()
+            setupBindFlipView()
+            setupVerticalFlipView()
+            self.children.append(page)
+        }
     }
 
     let simpleFlipViewImages: [String] = ["cliff", "grapes", "rainier", "sunset", "valley"]

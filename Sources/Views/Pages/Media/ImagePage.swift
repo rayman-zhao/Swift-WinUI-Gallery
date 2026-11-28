@@ -44,7 +44,9 @@ final class ImagePage: Grid {
 
     override init() {
         super.init()
-        self.children.append(makeContent())
+        MainActor.assumeIsolated {
+            self.children.append(makeContent())
+        }
     }
 
     // MARK: - UI

@@ -5,7 +5,9 @@ class PageTransitionsPage: Grid {
     // MARK: - Initialization
     override init() {
         super.init()
-        setupView()
+        MainActor.assumeIsolated {
+            setupView()
+        }
     }
 
     private func setupView() {

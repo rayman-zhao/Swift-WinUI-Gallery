@@ -19,7 +19,9 @@ class PopupPage: Grid {
     
     override init() {
         super.init()
-        setupView()
+        MainActor.assumeIsolated {
+            setupView()
+        }
     }
     
     private func setupView() {

@@ -58,10 +58,12 @@ class MainWindow: Window, @unchecked Sendable {
         self.contentHost = Grid()
 
         super.init()
-        self.content = self.rootGrid
-
-        self.setupUI()
-        bindViewModel()
+        // 投影基类的 init() 是 nonisolated，子类覆盖后无法再标 @MainActor，只能在这里回到主线程上下文
+        MainActor.assumeIsolated {
+            self.content = self.rootGrid
+            self.setupUI()
+            bindViewModel()
+        }
     }
 
     // MARK: - UI 搭建
@@ -1003,7 +1005,8 @@ private func boundsInWindowPx(_ fe: FrameworkElement) -> RectInt32? {
                 let itemName = (selected as? NavigationViewItem)?.name ?? ""
                 
                 if itemName == "SettingsItem" || itemName.isEmpty {
-                    let hasTag = (selected as? NavigationViewItem)?.tag != nil
+                    // 投影对空 Tag 返回的是非 nil 的 IInspectable 包装，不能用 != nil 判断
+                    let hasTag = (selected as? NavigationViewItem)?.tag is Uri
                     if !hasTag {
                         if self.openInNewTabRequested {
                             self.openSettingsInNewTab()
@@ -1069,10 +1072,12 @@ private func boundsInWindowPx(_ fe: FrameworkElement) -> RectInt32? {
             queue: .main
         ) { [weak self] notification in
             guard let self = self, let index = notification.object as? Int else { return }
-            switch index {
-            case 0: self.navigationView.paneDisplayMode = .left
-            case 1: self.navigationView.paneDisplayMode = .top
-            default: break
+            MainActor.assumeIsolated {
+                switch index {
+                case 0: self.navigationView.paneDisplayMode = .left
+                case 1: self.navigationView.paneDisplayMode = .top
+                default: break
+                }
             }
         }
 

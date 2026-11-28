@@ -4,6 +4,7 @@ import WinAppSDK
 import WindowsFoundation
 import WinUI
 
+@MainActor
 class ThemeHelper {
     public static var rootTheme: ApplicationTheme {
         get {

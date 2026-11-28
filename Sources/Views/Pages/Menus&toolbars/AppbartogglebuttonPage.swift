@@ -19,16 +19,18 @@ class AppBarToggleButtonPage: Grid {
     
     override init() {
         super.init()
-        loadXamlFromFile(
-            filePath: Bundle.module.path(
-                forResource: "AppBarToggleButtonPage", 
-                ofType: "xaml", 
-                inDirectory: "Assets/xaml") ?? ""
-        )
-        setupHeader()
-        setupDescription()
-        setupExamples()
-        self.children.append(page)
+        MainActor.assumeIsolated {
+            loadXamlFromFile(
+                filePath: Bundle.module.path(
+                    forResource: "AppBarToggleButtonPage", 
+                    ofType: "xaml", 
+                    inDirectory: "Assets/xaml") ?? ""
+            )
+            setupHeader()
+            setupDescription()
+            setupExamples()
+            self.children.append(page)
+        }
     }
     
     private func setupHeader() {

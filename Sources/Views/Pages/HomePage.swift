@@ -27,7 +27,9 @@ open class HomePage: Grid {
     // MARK: - Initialization
     override public init() {
         super.init()
-        setupView()
+        MainActor.assumeIsolated {
+            setupView()
+        }
     }
     
     private func setupView() {

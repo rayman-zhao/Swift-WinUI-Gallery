@@ -46,8 +46,10 @@ final class LinePage: Grid {
 
     override init() {
         super.init()
-        buildUI()
-        refreshAllPreviews()
+        MainActor.assumeIsolated {
+            buildUI()
+            refreshAllPreviews()
+        }
     }
 
     // MARK: - Build UI

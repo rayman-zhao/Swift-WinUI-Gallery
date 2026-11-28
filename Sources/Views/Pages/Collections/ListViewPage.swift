@@ -28,31 +28,33 @@ class ListViewPage: Grid {
     private var dragDropListView2: ListView = ListView()
     private var exampleStackPanel: StackPanel = StackPanel()
     override init() {
-        do {
-            let filePath = Bundle.module.path(forResource: "ListViewPage", ofType: "xaml", inDirectory: "Assets/xaml")
-            let root: Any? = try WinUI.XamlReader.load(FileReader.readFileFromPath(filePath!) ?? "")
-            if let page = root as? WinUI.Page {
-                self.page = page
-                self.dragDropListView = try! page.findName("DragDropListView") as! ListView
-                self.dragDropListView2 = try! page.findName("DragDropListView2") as! ListView
-                self.exampleStackPanel = try! page.findName("exampleStackPanel") as! StackPanel
-            } else {
-                print("XAML根元素类型转换失败, 实际类型: \(type(of: root))")
-            }
-        } catch {
-            print("XAML 加载失败: \(error)")
-        }
         super.init()
-        let headerGrid = try! page.findName("headerGrid") as! Grid
-        setupPageHeader(headerGrid: headerGrid)
-        self.children.append(page)
-        setupExample1()
-        setupExample2()
-        setupExample3()
-        setupExample6()
-        setupExample7()
-        setupExample8()
-        bindingEvents()
+        MainActor.assumeIsolated {
+            do {
+                let filePath = Bundle.module.path(forResource: "ListViewPage", ofType: "xaml", inDirectory: "Assets/xaml")
+                let root: Any? = try WinUI.XamlReader.load(FileReader.readFileFromPath(filePath!) ?? "")
+                if let page = root as? WinUI.Page {
+                    self.page = page
+                    self.dragDropListView = try! page.findName("DragDropListView") as! ListView
+                    self.dragDropListView2 = try! page.findName("DragDropListView2") as! ListView
+                    self.exampleStackPanel = try! page.findName("exampleStackPanel") as! StackPanel
+                } else {
+                    print("XAML根元素类型转换失败, 实际类型: \(type(of: root))")
+                }
+            } catch {
+                print("XAML 加载失败: \(error)")
+            }
+            let headerGrid = try! page.findName("headerGrid") as! Grid
+            setupPageHeader(headerGrid: headerGrid)
+            self.children.append(page)
+            setupExample1()
+            setupExample2()
+            setupExample3()
+            setupExample6()
+            setupExample7()
+            setupExample8()
+            bindingEvents()
+        }
     }
     private func setupPageHeader(headerGrid: Grid) {
         let pageHeader: PageHeader

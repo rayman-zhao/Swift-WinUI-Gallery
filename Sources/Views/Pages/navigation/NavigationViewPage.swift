@@ -49,7 +49,9 @@ navView.selectionChanged.addHandler { sender, args in
 
     override init() {
         super.init()
-        setupView()
+        MainActor.assumeIsolated {
+            setupView()
+        }
     }
 
     private func setupView() {

@@ -37,8 +37,10 @@ final class RadialGradientBrushPage: Grid {
 
     override init() {
         super.init()
-        setupUI()
-        updatePreviewAndSource()
+        MainActor.assumeIsolated {
+            setupUI()
+            updatePreviewAndSource()
+        }
     }
 
     // MARK: - UI

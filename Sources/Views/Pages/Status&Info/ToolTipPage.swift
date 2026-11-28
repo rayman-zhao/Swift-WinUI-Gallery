@@ -10,10 +10,12 @@ class ToolTipPage: Grid {
 
     override init() {
         super.init()
-        setupLayout()
-        setupExample1_ButtonSimpleToolTip()
-        setupExample2_TextBlockOffsetToolTip()
-        setupExample3_ImagePlacementRectToolTip()
+        MainActor.assumeIsolated {
+            setupLayout()
+            setupExample1_ButtonSimpleToolTip()
+            setupExample2_TextBlockOffsetToolTip()
+            setupExample3_ImagePlacementRectToolTip()
+        }
     }
 
     // MARK: - 基础布局：Header + ScrollViewer + StackPanel

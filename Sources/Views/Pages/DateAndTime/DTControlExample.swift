@@ -2,6 +2,7 @@ import WinUI
 import WinAppSDK
 import Foundation
 
+@MainActor
 final class DTControlExample {
     private(set) var view: Grid = Grid()
 

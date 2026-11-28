@@ -8,16 +8,18 @@ class AppBarButtonPage: Grid {
     
     override init() {
         super.init()
-        loadXamlFromFile(
-            filePath: Bundle.module.path(
-                forResource: "AppBarButtonPage", 
-                ofType: "xaml", 
-                inDirectory: "Assets/xaml") ?? ""
-        )
-        setupHeader()
-        setupDescription()
-        setupExample()
-        self.children.append(page)
+        MainActor.assumeIsolated {
+            loadXamlFromFile(
+                filePath: Bundle.module.path(
+                    forResource: "AppBarButtonPage", 
+                    ofType: "xaml", 
+                    inDirectory: "Assets/xaml") ?? ""
+            )
+            setupHeader()
+            setupDescription()
+            setupExample()
+            self.children.append(page)
+        }
     }
     
     private func setupHeader() {

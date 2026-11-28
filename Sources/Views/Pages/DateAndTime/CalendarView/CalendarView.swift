@@ -13,9 +13,11 @@ class CalendarViewPage: Page {
 
     override init() {
         super.init()
-        setupPageUI()
-        setupHeader()
-        setupBody()
+        MainActor.assumeIsolated {
+            setupPageUI()
+            setupHeader()
+            setupBody()
+        }
     }
     private func setupPageUI() {
         self.padding = Thickness(left: 36, top: 36, right: 36, bottom: 0)

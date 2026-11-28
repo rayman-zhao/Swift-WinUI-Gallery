@@ -11,9 +11,11 @@ class TextBoxPage: Page {
 
     override init() {
         super.init()
-        setupPageUI()
-        setupHeader()
-        setupBody()
+        MainActor.assumeIsolated {
+            setupPageUI()
+            setupHeader()
+            setupBody()
+        }
     }
 
     private func setupPageUI() {

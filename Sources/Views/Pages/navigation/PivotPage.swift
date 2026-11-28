@@ -54,7 +54,9 @@ for (int i = 0; i < pivotItems.Length; i++)
 
     override init() {
         super.init()
-        setupView()
+        MainActor.assumeIsolated {
+            setupView()
+        }
     }
 
     private func setupView() {

@@ -9,7 +9,9 @@ final class PersonPicturePage: Grid {
 
     override init() {
         super.init()
-        self.children.append(makeContent())
+        MainActor.assumeIsolated {
+            self.children.append(makeContent())
+        }
     }
 
     // MARK: - UI 构建

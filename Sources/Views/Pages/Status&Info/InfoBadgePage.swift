@@ -25,15 +25,16 @@ class InfoBadgePage: Grid {
 
     override init() {
         super.init()
+        MainActor.assumeIsolated {
+            setupRootLayout()
+            setupHeader()
+            setupExample1_EmbeddedInNavigationView()
+            setupExample2_DifferentStyles()
+            setupExample3_InsideAnotherControl()
+            setupExample4_DynamicValue()
 
-        setupRootLayout()
-        setupHeader()
-        setupExample1_EmbeddedInNavigationView()
-        setupExample2_DifferentStyles()
-        setupExample3_InsideAnotherControl()
-        setupExample4_DynamicValue()
-
-        self.children.append(pageGrid)
+            self.children.append(pageGrid)
+        }
     }
 
     private func fluentIcon(hex: UInt32, size: Double = 16.0) -> FontIcon {

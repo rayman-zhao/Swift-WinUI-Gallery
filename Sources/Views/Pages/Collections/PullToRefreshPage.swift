@@ -6,16 +6,18 @@ import WindowsFoundation
 
 class PullToRefreshPage: Page {
     let stackPanel = StackPanel()
-    override init(){ 
+    override init(){
         super.init()
-        let scrollViewer = ScrollViewer()
-        scrollViewer.content = stackPanel
-        self.content = scrollViewer
-        stackPanel.margin = Thickness(left: 36, top: 36, right: 36, bottom: 36)
-        self.setupPageHeader()
-        self.setupTextHeader()
-        self.setupExample1()
-        self.setupExample2()
+        MainActor.assumeIsolated {
+            let scrollViewer = ScrollViewer()
+            scrollViewer.content = stackPanel
+            self.content = scrollViewer
+            stackPanel.margin = Thickness(left: 36, top: 36, right: 36, bottom: 36)
+            self.setupPageHeader()
+            self.setupTextHeader()
+            self.setupExample1()
+            self.setupExample2()
+        }
     }
 
     private func setupPageHeader() {

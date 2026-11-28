@@ -14,15 +14,16 @@ final class ConnectedAnimationPage: Grid {
 
     override init() {
         super.init()
+        MainActor.assumeIsolated {
+            setupRootLayout()
+            setupHeader()
 
-        setupRootLayout()
-        setupHeader()
+            setupExample1_ListToDetail()
+            setupExample2_CardToDetail()
+            setupExample3_SimpleConnectedAnimation()
 
-        setupExample1_ListToDetail()
-        setupExample2_CardToDetail()
-        setupExample3_SimpleConnectedAnimation()
-
-        self.children.append(pageGrid)
+            self.children.append(pageGrid)
+        }
     }
 
     private func setupRootLayout() {
@@ -143,6 +144,7 @@ final class ConnectedAnimationPage: Grid {
     }
 }
 
+@MainActor
 private enum MediaLoader {
 
     static func makeLandscapeImage(index: Int) -> BitmapImage? {
@@ -236,16 +238,17 @@ private final class ListToDetailConnectedAnimationHost: Grid {
 
     override init() {
         super.init()
+        MainActor.assumeIsolated {
+            self.minWidth = 520
+            self.height = 520
 
-        self.minWidth = 520
-        self.height = 520
+            self.children.append(listRoot)
+            self.children.append(detailRoot)
 
-        self.children.append(listRoot)
-        self.children.append(detailRoot)
-
-        buildList()
-        buildDetail()
-        showList()
+            buildList()
+            buildDetail()
+            showList()
+        }
     }
 
     private func showList() {
@@ -454,16 +457,18 @@ private final class CardToDetailConnectedAnimationHost: Grid {
 
     override init() {
         super.init()
-        self.minWidth = 520
-        self.height = 440
+        MainActor.assumeIsolated {
+            self.minWidth = 520
+            self.height = 440
 
-        self.children.append(cardsRoot)
-        self.children.append(overlay)
+            self.children.append(cardsRoot)
+            self.children.append(overlay)
 
-        buildCards()
-        buildPopup()
+            buildCards()
+            buildPopup()
 
-        hidePopup()
+            hidePopup()
+        }
     }
 
     // MARK: - Cards UI
@@ -639,15 +644,17 @@ private final class SimpleConnectedAnimationHost: Grid {
 
     override init() {
         super.init()
-        self.minWidth = 520
-        self.height = 420
+        MainActor.assumeIsolated {
+            self.minWidth = 520
+            self.height = 420
 
-        buildViewA()
-        buildViewB()
+            buildViewA()
+            buildViewB()
 
-        self.children.append(viewA)
-        self.children.append(viewB)
-        viewB.visibility = .collapsed
+            self.children.append(viewA)
+            self.children.append(viewB)
+            viewB.visibility = .collapsed
+        }
     }
 
     func toggle(configurationName: String) {

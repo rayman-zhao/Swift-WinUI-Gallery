@@ -11,10 +11,12 @@ class InfoBarPage: Grid {
     
     override init() {
         super.init()
-        setupLayout()
-        setupExample1()
-        setupExample2()
-        setupExample3()
+        MainActor.assumeIsolated {
+            setupLayout()
+            setupExample1()
+            setupExample2()
+            setupExample3()
+        }
     }
     
     // MARK: - 基础布局：Header + ScrollViewer + StackPanel

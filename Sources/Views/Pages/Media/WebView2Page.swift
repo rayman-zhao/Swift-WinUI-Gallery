@@ -9,7 +9,9 @@ final class WebView2Page: Grid {
 
     override init() {
         super.init()
-        self.children.append(makeContent())
+        MainActor.assumeIsolated {
+            self.children.append(makeContent())
+        }
     }
 
     private func makeContent() -> UIElement {

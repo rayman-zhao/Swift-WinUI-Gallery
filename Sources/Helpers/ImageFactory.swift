@@ -5,6 +5,7 @@ import WindowsFoundation
 import WinUI
 
 class ImageFactory {
+    @MainActor
     public static func createImage(
         height: Double, 
         width: Double, 

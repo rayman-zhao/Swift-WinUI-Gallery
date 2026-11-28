@@ -7,12 +7,14 @@ class GridViewPage: Grid {
     private var exampleStackPanel: StackPanel = StackPanel()
     override init() {
         super.init()
-        let filePath: String = Bundle.module.path(forResource: "GridViewPage", ofType: "xaml", inDirectory: "Assets/xaml") ?? ""
-        loadXamlFromFile(filePath: filePath)
-        setupHeader()
-        setupExample1()
-        setupExample2()
-        self.children.append(page)
+        MainActor.assumeIsolated {
+            let filePath: String = Bundle.module.path(forResource: "GridViewPage", ofType: "xaml", inDirectory: "Assets/xaml") ?? ""
+            loadXamlFromFile(filePath: filePath)
+            setupHeader()
+            setupExample1()
+            setupExample2()
+            self.children.append(page)
+        }
     }
 
     private func setupHeader() {

@@ -8,7 +8,9 @@ import WindowsFoundation
 final class TitlebarPage: Grid {
     override init() {
         super.init()
-        setupLayout()
+        MainActor.assumeIsolated {
+            setupLayout()
+        }
     }
 
     private func setupLayout() {

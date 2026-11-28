@@ -61,8 +61,10 @@ final class AnimatedIconPage: Grid {
 
     override init() {
         super.init()
-        setupUI()
-        applyKind(selectedKind) // ensure initial state is consistent
+        MainActor.assumeIsolated {
+            setupUI()
+            applyKind(selectedKind) // ensure initial state is consistent
+        }
     }
 
     // MARK: - UI setup

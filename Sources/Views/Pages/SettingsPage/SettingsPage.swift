@@ -22,8 +22,10 @@ class SettingsPage: Page, @unchecked Sendable {
 
     override init() {
         super.init()
-        self.content = createPageGrid()
-        self.setupHandler()
+        MainActor.assumeIsolated {
+            self.content = createPageGrid()
+            self.setupHandler()
+        }
     }
 
     private func createPageGrid() -> Grid {

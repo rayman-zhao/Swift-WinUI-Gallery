@@ -12,10 +12,12 @@ final class EasingFunctionsPage: Grid {
 
     override init() {
         super.init()
-        buildRoot()
-        buildHeader()
-        buildBody()
-        self.children.append(pageGrid)
+        MainActor.assumeIsolated {
+            buildRoot()
+            buildHeader()
+            buildBody()
+            self.children.append(pageGrid)
+        }
     }
 
     // MARK: - Root
@@ -120,6 +122,7 @@ private func accentBrush() -> SolidColorBrush {
     return SolidColorBrush(c)
 }
 
+@MainActor
 private func safeBegin(_ storyboard: Storyboard, tag: String) {
     do {
         try storyboard.stop()
@@ -148,7 +151,9 @@ private final class StandardEasingSampleView: Grid {
 
     override init() {
         super.init()
-        build()
+        MainActor.assumeIsolated {
+            build()
+        }
     }
 
     private func build() {
@@ -217,12 +222,14 @@ private final class AccelerateEasingSampleView: Grid {
     private let exponentBox = NumberBox()
 
     override init() {
-        exponentBox.header = "Exponent"
-        exponentBox.value = 4.5
         optionsPanel = exponentBox
 
         super.init()
-        build()
+        MainActor.assumeIsolated {
+            exponentBox.header = "Exponent"
+            exponentBox.value = 4.5
+            build()
+        }
     }
 
     private func build() {
@@ -291,12 +298,14 @@ private final class DecelerateEasingSampleView: Grid {
     private let exponentBox = NumberBox()
 
     override init() {
-        exponentBox.header = "Exponent"
-        exponentBox.value = 7.0
         optionsPanel = exponentBox
 
         super.init()
-        build()
+        MainActor.assumeIsolated {
+            exponentBox.header = "Exponent"
+            exponentBox.value = 7.0
+            build()
+        }
     }
 
     private func build() {
@@ -368,38 +377,40 @@ private final class OtherEasingSampleView: Grid {
     private let optionsStack = StackPanel()
 
     override init() {
-        // options panel
-        optionsStack.orientation = .vertical
-        optionsStack.spacing = 8
-
-        easingCombo.selectedIndex = 0
-        easingCombo.items.append("BackEase")
-        easingCombo.items.append("BounceEase")
-        easingCombo.items.append("CircleEase")
-        easingCombo.items.append("CubicEase")
-        easingCombo.items.append("ElasticEase")
-        easingCombo.items.append("ExponentialEase")
-        easingCombo.items.append("PowerEase")
-        easingCombo.items.append("QuadraticEase")
-        easingCombo.items.append("QuarticEase")
-        easingCombo.items.append("QuinticEase")
-        easingCombo.items.append("SineEase")
-        optionsStack.children.append(easingCombo)
-
-        let radios = RadioButtons()
-        rbOut.content = "EaseOut"
-        rbOut.isChecked = true
-        rbIn.content = "EaseIn"
-        rbInOut.content = "EaseInOut"
-        radios.items.append(rbOut)
-        radios.items.append(rbIn)
-        radios.items.append(rbInOut)
-        optionsStack.children.append(radios)
-
         optionsPanel = optionsStack
 
         super.init()
-        build()
+        MainActor.assumeIsolated {
+            // options panel
+            optionsStack.orientation = .vertical
+            optionsStack.spacing = 8
+
+            easingCombo.selectedIndex = 0
+            easingCombo.items.append("BackEase")
+            easingCombo.items.append("BounceEase")
+            easingCombo.items.append("CircleEase")
+            easingCombo.items.append("CubicEase")
+            easingCombo.items.append("ElasticEase")
+            easingCombo.items.append("ExponentialEase")
+            easingCombo.items.append("PowerEase")
+            easingCombo.items.append("QuadraticEase")
+            easingCombo.items.append("QuarticEase")
+            easingCombo.items.append("QuinticEase")
+            easingCombo.items.append("SineEase")
+            optionsStack.children.append(easingCombo)
+
+            let radios = RadioButtons()
+            rbOut.content = "EaseOut"
+            rbOut.isChecked = true
+            rbIn.content = "EaseIn"
+            rbInOut.content = "EaseInOut"
+            radios.items.append(rbOut)
+            radios.items.append(rbIn)
+            radios.items.append(rbInOut)
+            optionsStack.children.append(radios)
+
+            build()
+        }
     }
 
     private func build() {

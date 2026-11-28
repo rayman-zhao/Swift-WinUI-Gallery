@@ -25,15 +25,17 @@ class CommandBarPage: Grid {
     
     override init() {
         super.init()
-        loadXamlFromFile(
-            filePath: Bundle.module.path(
-                forResource: "CommandBarPage", 
-                ofType: "xaml", 
-                inDirectory: "Assets/xaml") ?? ""
-        )
-        setupHeader()
-        setupExample()
-        self.children.append(page)
+        MainActor.assumeIsolated {
+            loadXamlFromFile(
+                filePath: Bundle.module.path(
+                    forResource: "CommandBarPage", 
+                    ofType: "xaml", 
+                    inDirectory: "Assets/xaml") ?? ""
+            )
+            setupHeader()
+            setupExample()
+            self.children.append(page)
+        }
     }
     
     private func setupHeader() {
