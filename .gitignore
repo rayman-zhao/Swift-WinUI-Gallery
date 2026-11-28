@@ -5,4 +5,10 @@ Package.resolved
 .vscode/
 
 # Swift 6.4 build rubbish
+# .process 的资源 bundle 文件会被同时写到包根目录，只忽略根目录下的副本
 info.plist
+/*.xcstrings
+/*.rc
+/*.res
+/*.ico
+/*.png
