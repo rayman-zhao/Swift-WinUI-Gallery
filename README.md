@@ -3,7 +3,7 @@
 An open-source Swift implementation of [Microsoft's WinUI Gallery](https://github.com/microsoft/WinUI-Gallery): the same
 controls, samples and documentation, written in Swift on WinUI 3 / Windows App SDK. Its purpose is to show what Swift
 can do as a platform for native Windows apps and to serve as a reference for developers building WinUI apps in Swift.
-It will be published to the Microsoft Store.
+It is available on the [Microsoft Store](https://apps.microsoft.com/detail/9P04FDLC8D0V).
 
 > **Status: early.** The app currently boots into the RsUI shell with no gallery modules yet. The control pages are
 > added category by category.
