@@ -4,28 +4,48 @@
   xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
   xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
   xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10"
-  xmlns:uap10="http://schemas.microsoft.com/appx/manifest/uap/windows10/10"
-  IgnorableNamespaces="uap rescap desktop uap10">
+  xmlns:win32dependencies="http://schemas.microsoft.com/appx/manifest/externaldependencies"
+  IgnorableNamespaces="uap rescap desktop win32dependencies">
 
   <Identity
-    Name="SwiftWinUI3Gallery"
-    Version="1.0.0.0"
-    Publisher="CN=TestPublisher"
+    Name="SwiftWorks.SwiftWinUIGallery"
+    Version="0.0.0.0"
+    Publisher="CN=DAC843C6-8FB4-48DA-A1ED-F7184A9D35A1"
     ProcessorArchitecture="x64" />
 
   <Properties>
-    <DisplayName>Swift WinUI 3 Gallery</DisplayName>
-    <PublisherDisplayName>Test Publisher</PublisherDisplayName>
-    <Logo>Swift-WinUI-Gallery_SwiftWinUIGallery.resources\Assets\Tiles\GalleryIcon.png</Logo>
+    <DisplayName>Swift WinUI Gallery</DisplayName>
+    <PublisherDisplayName>Swift Works</PublisherDisplayName>
+    <Logo>assets\StoreLogo.png</Logo>
   </Properties>
 
   <Resources>
     <Resource Language="en-us" />
+    <Resource Language="zh-cn" />
   </Resources>
 
   <Dependencies>
-    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.22621.0" />
-    <PackageDependency Name="Microsoft.WindowsAppRuntime.1.8" MinVersion="1008.524.2433.0" Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US" />
+    <TargetDeviceFamily
+      Name="Windows.Desktop"
+      MinVersion="10.0.17763.0"
+      MaxVersionTested="10.0.26200.0"
+    />
+    <PackageDependency
+      Name="Microsoft.WindowsAppRuntime.2"
+      MinVersion="2.5.1.0"
+      Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+    />
+    <PackageDependency
+      Name="Microsoft.VCLibs.140.00"
+      MinVersion="14.0.33519.0"
+      Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+    />
+    <win32dependencies:ExternalDependency
+      Name="Microsoft.WebView2"
+      MinVersion="140.0.3485.44"
+      Publisher="CN=Microsoft Windows, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+      Optional="true"
+    />
   </Dependencies>
 
   <Capabilities>
@@ -34,15 +54,15 @@
 
   <Applications>
     <Application
-      Id="App"
+      Id="SwiftWinUIGallery"
       Executable="SwiftWinUIGallery.exe"
       EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
-        DisplayName="Swift WinUI 3 Gallery"
-        Description="WinUI 3 Gallery Demo - Built with Swift"
+        DisplayName="Swift WinUI Gallery"
+        Description="WinUI 3 controls, samples and documentation, written in Swift"
         BackgroundColor="transparent"
-        Square150x150Logo="Swift-WinUI-Gallery_SwiftWinUIGallery.resources\Assets\Tiles\GalleryIcon.png"
-        Square44x44Logo="Swift-WinUI-Gallery_SwiftWinUIGallery.resources\Assets\Tiles\GalleryIcon.png">
+        Square150x150Logo="assets\Square150x150Logo.png"
+        Square44x44Logo="assets\Square44x44Logo.png">
       </uap:VisualElements>
       <Extensions>
         <desktop:Extension Category="windows.fullTrustProcess" Executable="SwiftWinUIGallery.exe" />

@@ -13,3 +13,7 @@ info.plist
 /*.ico
 /*.png
 /*.h
+
+# MSIX 打包的暂存目录与产物
+MSIX/package
+MSIX/output
