@@ -10,6 +10,12 @@ let GUILinkerSettings: [LinkerSetting] = [
     .unsafeFlags(["-Xlinker", "Sources/App/Assets/RC/App.res"]),
 ]
 
+// 模块目标默认 MainActor 隔离。App 入口不设：defaultIsolation 会为继承的 nonisolated
+// required 构造器合成 MainActor 覆写，与框架 App 的构造链冲突。
+let GUISwiftSettings: [SwiftSetting] = [
+    .defaultIsolation(MainActor.self)
+]
+
 let package = Package(
     name: "Swift-WinUI-Gallery",
     dependencies: [
@@ -18,11 +24,31 @@ let package = Package(
         .package(url: "https://github.com/rayman-zhao/swift-winui", branch: "main"),
     ],
     targets: [
+        .target(
+            name: "ControlsModule",
+            dependencies: [
+                .product(name: "RsUI", package: "RsUI"),
+                .product(name: "WinUI", package: "swift-winui"),
+            ],
+            path: "Sources/Modules/Controls",
+            swiftSettings: GUISwiftSettings
+        ),
+        .target(
+            name: "HomeModule",
+            dependencies: [
+                .product(name: "RsUI", package: "RsUI"),
+                .product(name: "WinUI", package: "swift-winui"),
+            ],
+            path: "Sources/Modules/Home",
+            swiftSettings: GUISwiftSettings
+        ),
         .executableTarget(
             name: "SwiftWinUIGallery",
             dependencies: [
                 .product(name: "RsUI", package: "RsUI"),
                 .product(name: "WinUI", package: "swift-winui"),
+                .target(name: "ControlsModule"),
+                .target(name: "HomeModule"),
             ],
             path: "Sources/App",
             resources: [
