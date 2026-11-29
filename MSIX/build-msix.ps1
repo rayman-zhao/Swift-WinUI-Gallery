@@ -120,6 +120,22 @@ Write-Host "[STEP 1/12] Building Swift ($BuildConfig)" -ForegroundColor Yellow
 Write-Host "============================================" -ForegroundColor Gray
 
 $ExePath = Join-Path $BuildDir "$BuildOutputName.exe"
+
+# 版本号只写在 AppVer.h 里：每次打包先用 rc.exe 把 App.rc 连同它重新编译成 App.res，
+# 包里的版本信息就不会落后于头文件
+$rc = Find-SdkTool "rc"
+$rcSdkVersion = ($rc -split '\\')[-3]
+$rcIncludes = "um", "shared", "ucrt" | ForEach-Object { Join-Path "${env:ProgramFiles(x86)}\Windows Kits\10\Include\$rcSdkVersion" $_ }
+$ResDir = Join-Path $ProjectRoot "Sources\App\Assets\RC"
+& $rc /nologo /I $rcIncludes[0] /I $rcIncludes[1] /I $rcIncludes[2] /fo "$ResDir\App.res" "$ResDir\App.rc"
+
+if ($LASTEXITCODE -ne 0) {
+    Write-Host ""
+    Write-Host "  [ERROR] rc.exe failed (Exit code: $LASTEXITCODE)" -ForegroundColor Red
+    exit 1
+}
+Write-Host "  [OK] Compiled App.res"
+
 # App.res 经 .unsafeFlags 传给链接器，SwiftPM 不跟踪它：改了 .res 不会触发重链接。
 # 先删掉上一次的 exe 强制重新链接，包里的图标与版本信息才跟得上 App.res
 if (Test-Path $ExePath) {
