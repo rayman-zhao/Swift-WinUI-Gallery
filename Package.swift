@@ -61,6 +61,7 @@ let package = Package(
             dependencies: [
                 .product(name: "RsUI", package: "RsUI"),
                 .product(name: "WinUI", package: "swift-winui"),
+                .target(name: "ControlsModule"),
             ],
             path: "Sources/Modules/Home",
             swiftSettings: GUISwiftSettings

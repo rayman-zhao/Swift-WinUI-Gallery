@@ -14,6 +14,7 @@ public final class ControlRegistry {
         for item in items {
             var copy = item
             copy.table = table
+            copy.group = group
             if let index = registered.firstIndex(where: { $0.id == item.id }) {
                 registered[index] = copy
             } else {

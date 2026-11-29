@@ -1,17 +1,9 @@
-import Foundation
 import RsUI
 import WinUI
 
-final class AllControlsPage: RsUI.Page {
-    var view: UIElement?
-    var context: WindowContext?
-
-    let url = controlsURL
-    var title: String { tr("All") }
-    var header: Any? { tr("All") }
-
-    func windowContextDidChange(to context: WindowContext) {
-        self.context = context
+final class AllControlsPage: GalleryPage, RsUI.Page {
+    init() {
+        super.init(url: controlsURL, title: { tr("All") })
     }
 
     var content: UIElement? {

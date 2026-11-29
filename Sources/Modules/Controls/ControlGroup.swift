@@ -34,6 +34,11 @@ public enum ControlGroup: String, CaseIterable {
         URL(string: "\(controlsURL)/section/\(rawValue)")!
     }
 
+    /// 提供该分组内容的模块名，也是它在 Sources/Modules 下的目录名。
+    var moduleName: String {
+        rawValue.prefix(1).uppercased() + rawValue.dropFirst()
+    }
+
     /// 标题即字符串表 key。
     public var title: String {
         switch self {
