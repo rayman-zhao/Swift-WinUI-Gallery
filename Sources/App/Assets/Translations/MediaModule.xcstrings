@@ -103,57 +103,6 @@
         }
       }
     },
-    "Chart.description" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chart plots Samples with line, area, and bar series on category, linear, and date-time axes. Configure axis ranges, ticks, and grid lines, legends, series visibility, line and marker styles, data labels, per-point label and marker overrides, and updating series data."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chart 在类别轴、线性轴和日期时间轴上以折线、面积和柱形系列绘制示例。可以配置轴范围、刻度和网格线、图例、系列可见性、线条和标记样式、数据标签、逐点的标签和标记覆盖，以及更新系列数据。"
-          }
-        }
-      }
-    },
-    "Chart.subtitle" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A preview control for visualizing numeric, category, and date-time data."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "用于可视化数值、类别和日期时间数据的预览版控件。"
-          }
-        }
-      }
-    },
-    "Chart.title" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chart"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chart"
-          }
-        }
-      }
-    },
     "Image.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -201,57 +150,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Image"
-          }
-        }
-      }
-    },
-    "InkCanvas.description" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Use InkCanvas to collect freeform ink with pen, touch, or mouse. Pair it with InkToolbar to choose drawing tools. Explore input settings, customize the available tools, and save and restore strokes."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用 InkCanvas 收集通过触笔、触摸或鼠标输入的自由形式墨迹。将它与 InkToolbar 配合以选择绘图工具。探索输入设置、自定义可用工具，以及保存和恢复墨迹笔画。"
-          }
-        }
-      }
-    },
-    "InkCanvas.subtitle" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Draw with pen, touch, or mouse and choose tools with an InkToolbar."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用触笔、触摸或鼠标绘图，并通过 InkToolbar 选择工具。"
-          }
-        }
-      }
-    },
-    "InkCanvas.title" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "InkCanvas / InkToolbar"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "InkCanvas / InkToolbar"
           }
         }
       }

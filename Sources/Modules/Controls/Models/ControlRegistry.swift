@@ -28,7 +28,11 @@ public final class ControlRegistry {
         itemsByGroup[group] ?? []
     }
 
+    public var allItems: [ControlItem] {
+        ControlGroup.allCases.flatMap { items(in: $0) }
+    }
+
     public func item(withID id: String) -> ControlItem? {
-        itemsByGroup.values.lazy.flatMap { $0 }.first { $0.id == id }
+        allItems.first { $0.id == id }
     }
 }

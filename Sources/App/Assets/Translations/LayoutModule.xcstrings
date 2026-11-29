@@ -205,57 +205,6 @@
         }
       }
     },
-    "LayoutPanel.description" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Use LayoutPanel to apply a reusable Layout, including a custom NonVirtualizingLayout, to ordinary panel children. LayoutPanel also provides border, corner radius, and padding properties."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用 LayoutPanel 将可复用的 Layout（包括自定义的 NonVirtualizingLayout）应用于普通面板的子元素。LayoutPanel 还提供边框、圆角和内边距属性。"
-          }
-        }
-      }
-    },
-    "LayoutPanel.subtitle" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A panel that uses a Layout object to measure and arrange its children."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用 Layout 对象测量和排列其子元素的面板。"
-          }
-        }
-      }
-    },
-    "LayoutPanel.title" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LayoutPanel"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LayoutPanel"
-          }
-        }
-      }
-    },
     "RelativePanel.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -507,57 +456,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Viewbox"
-          }
-        }
-      }
-    },
-    "WrapPanel.description" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Use a WrapPanel to arrange child elements sequentially and move overflowing items to a new row or column. You can configure its orientation, spacing, padding, and whether the final item stretches to fill the remaining space."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用 WrapPanel 按顺序排列子元素，并将超出的项移到新的一行或一列。你可以配置它的方向、间距、内边距，以及最后一项是否拉伸以填满剩余空间。"
-          }
-        }
-      }
-    },
-    "WrapPanel.subtitle" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A layout panel that arranges child elements in rows or columns and automatically wraps them onto new lines."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "将子元素按行或列排列，并自动换行到新行的布局面板。"
-          }
-        }
-      }
-    },
-    "WrapPanel.title" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WrapPanel"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WrapPanel"
           }
         }
       }

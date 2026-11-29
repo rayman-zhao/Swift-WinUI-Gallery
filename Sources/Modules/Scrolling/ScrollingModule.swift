@@ -33,19 +33,6 @@ public final class ScrollingModule: @MainActor Module {
                     sample: { Grid() },
                 ),
                 ControlItem(
-                    id: "PagerControl",
-                    tags: ["pagination", "pages", "navigation"],
-                    apiNamespace: "Microsoft.UI.Xaml.Controls",
-                    baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Control"],
-                    docs: [
-                        (title: "PagerControl - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pagercontrol?view=windows-app-sdk-2.0-experimental&preserve-view=true"),
-                        (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/pager-control"),
-                    ],
-                    sourcePath: "/PagerControl",
-                    isExperimental: true,
-                    sample: { Grid() },
-                ),
-                ControlItem(
                     id: "ScrollView",
                     tags: ["pan", "zoom", "scrolling"],
                     apiNamespace: "Microsoft.UI.Xaml.Controls",

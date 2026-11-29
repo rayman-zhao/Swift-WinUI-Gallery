@@ -2,7 +2,7 @@ import RsUI
 import WinUI
 
 /// 单个条目的页面：页头、描述加示例，示例视图由条目登记的构造闭包给出。
-final class ItemPage: GalleryPage, RsUI.Page {
+final class ItemPage: GalleryPage {
     let item: ControlItem
 
     private var sampleHost: Border?
@@ -23,7 +23,7 @@ final class ItemPage: GalleryPage, RsUI.Page {
         return pageHeader.root
     }
 
-    var content: UIElement? {
+    override var content: UIElement? {
         let scroll: ScrollView = App.context.requireXaml(withString: xaml)
         let description: TextBlock = scroll.requireElement("Description")
         description.text = item.localizedDescription

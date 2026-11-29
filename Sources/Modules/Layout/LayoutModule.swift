@@ -62,19 +62,6 @@ public final class LayoutModule: @MainActor Module {
                     sample: { Grid() },
                 ),
                 ControlItem(
-                    id: "LayoutPanel",
-                    tags: ["layout panel", "custom layout", "non virtualizing layout", "panel"],
-                    apiNamespace: "Microsoft.UI.Xaml.Controls",
-                    baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Panel"],
-                    docs: [
-                        (title: "LayoutPanel - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.layoutpanel"),
-                        (title: "Attached layouts", url: "https://learn.microsoft.com/windows/apps/design/layout/attached-layouts#containers-and-context"),
-                    ],
-                    sourcePath: "/LayoutPanel",
-                    isExperimental: true,
-                    sample: { Grid() },
-                ),
-                ControlItem(
                     id: "RelativePanel",
                     tags: ["relative layout", "positioning"],
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
@@ -117,19 +104,6 @@ public final class LayoutModule: @MainActor Module {
                         (title: "VariableSizedWrapGrid - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.variablesizedwrapgrid"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels"),
                     ],
-                    sample: { Grid() },
-                ),
-                ControlItem(
-                    id: "WrapPanel",
-                    tags: ["wrap", "responsive layout", "flow layout", "spacing"],
-                    apiNamespace: "Microsoft.UI.Xaml.Controls",
-                    baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Panel"],
-                    docs: [
-                        (title: "WrapPanel - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.wrappanel?view=windows-app-sdk-2.0-experimental&preserve-view=true"),
-                        (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels#wrappanel"),
-                    ],
-                    sourcePath: "/WrapPanel",
-                    isExperimental: true,
                     sample: { Grid() },
                 ),
                 ControlItem(

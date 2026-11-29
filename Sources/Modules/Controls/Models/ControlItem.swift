@@ -19,7 +19,6 @@ public struct ControlItem {
     /// 同上游的 IsNew / IsUpdated，手工维护；Home 页的 "Recently added or updated" 取用。
     public let isNew: Bool
     public let isUpdated: Bool
-    public let isExperimental: Bool
     public let sample: @MainActor () -> UIElement
 
     /// 登记时由注册表填入：文案按 table 查表，语言切换后页面重建即得新语言；
@@ -37,7 +36,6 @@ public struct ControlItem {
         sourcePath: String? = nil,
         isNew: Bool = false,
         isUpdated: Bool = false,
-        isExperimental: Bool = false,
         sample: @escaping @MainActor () -> UIElement
     ) {
         self.id = id
@@ -49,7 +47,6 @@ public struct ControlItem {
         self.sourcePath = sourcePath
         self.isNew = isNew
         self.isUpdated = isUpdated
-        self.isExperimental = isExperimental
         self.sample = sample
     }
 

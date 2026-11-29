@@ -1,7 +1,7 @@
 import RsUI
 import WinUI
 
-final class SectionPage: GalleryPage, RsUI.Page {
+final class SectionPage: GalleryPage {
     let group: ControlGroup
 
     init(group: ControlGroup) {
@@ -9,7 +9,7 @@ final class SectionPage: GalleryPage, RsUI.Page {
         super.init(url: group.sectionURL, title: { group.localizedTitle })
     }
 
-    var content: UIElement? {
+    override var content: UIElement? {
         makeControlGrid(ControlRegistry.shared.items(in: group)) { [weak self] item in
             self?.context?.open(item.url)
         }

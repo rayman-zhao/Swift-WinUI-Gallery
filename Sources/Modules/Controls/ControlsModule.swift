@@ -28,6 +28,10 @@ public final class ControlsModule: @MainActor Module {
         return items
     }
 
+    public func settingsGroup() -> SettingsGroup? {
+        makeBehaviorSettings()
+    }
+
     public func navigationDidRequest(for url: URL, in context: WindowContext) -> RsUI.Page? {
         guard url.host == controlsHost else { return nil }
 
@@ -38,7 +42,12 @@ public final class ControlsModule: @MainActor Module {
         case "section" where path.count == 2:
             return ControlGroup(rawValue: path[1]).map { SectionPage(group: $0) }
         case "item" where path.count == 2:
-            return ControlRegistry.shared.item(withID: path[1]).map { ItemPage(item: $0) }
+            // 对应上游在 MainWindow.Navigate 里记最近访问：只有向前导航会创建条目页，后退、前进和外观重建都不会。
+            // FIXME: 上游每次启动都停在 Home；RsUI 启动时恢复上次停留的条目页，这里会把它再记一次。
+            return ControlRegistry.shared.item(withID: path[1]).map { item in
+                RecentlyVisited.record(item.id)
+                return ItemPage(item: item)
+            }
         default:
             return nil
         }

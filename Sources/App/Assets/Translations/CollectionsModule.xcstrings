@@ -307,57 +307,6 @@
         }
       }
     },
-    "TableView.description" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TableView presents an item collection as virtualized rows and developer-defined columns. It supports sorting, filtering, grouping, hierarchical rows, live data updates, context menus, column resizing, cell templates, frozen leading columns, single row selection, opt-in cell editing, display density, grid lines, and empty-state content."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TableView 将项集合呈现为虚拟化的行和由开发者定义的列。它支持排序、筛选、分组、分层行、实时数据更新、上下文菜单、列宽调整、单元格模板、冻结前导列、单行选择、可选启用的单元格编辑、显示密度、网格线和空状态内容。"
-          }
-        }
-      }
-    },
-    "TableView.subtitle" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A preview control for presenting and editing virtualized tabular data."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "用于呈现和编辑虚拟化表格数据的预览版控件。"
-          }
-        }
-      }
-    },
-    "TableView.title" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TableView"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TableView"
-          }
-        }
-      }
-    },
     "TreeView.description" : {
       "extractionState" : "manual",
       "localizations" : {

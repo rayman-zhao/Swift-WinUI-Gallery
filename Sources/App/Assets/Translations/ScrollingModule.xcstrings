@@ -52,57 +52,6 @@
         }
       }
     },
-    "PagerControl.description" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PagerControl provides numbered page navigation with multiple display modes and configurable navigation buttons."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PagerControl 提供带编号的页面导航，具有多种显示模式和可配置的导航按钮。"
-          }
-        }
-      }
-    },
-    "PagerControl.subtitle" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A control that lets users navigate through a numbered collection of pages."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "让用户在带编号的页面集合中导航的控件。"
-          }
-        }
-      }
-    },
-    "PagerControl.title" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PagerControl"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PagerControl"
-          }
-        }
-      }
-    },
     "PipsPager.description" : {
       "extractionState" : "manual",
       "localizations" : {
