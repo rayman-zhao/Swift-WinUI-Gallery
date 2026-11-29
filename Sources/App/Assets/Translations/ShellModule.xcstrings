@@ -1,0 +1,159 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "AppNotification.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send rich, interactive notifications from your app. Notifications can include text, images, and actions."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从你的应用发送丰富的交互式通知。通知可以包含文本、图像和操作。"
+          }
+        }
+      }
+    },
+    "AppNotification.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send notifications that appear in the Action Center and as toast popups."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "发送通知，这些通知会显示在操作中心，并以 Toast 弹出窗口的形式出现。"
+          }
+        }
+      }
+    },
+    "AppNotification.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App notifications"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "应用通知"
+          }
+        }
+      }
+    },
+    "BadgeNotificationManager.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Badge notifications are a lightweight way to show status or alerts as small overlays on your app's taskbar icon."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "徽章通知是一种轻量级方式，以小覆盖层的形式在应用的任务栏图标上显示状态或警报。"
+          }
+        }
+      }
+    },
+    "BadgeNotificationManager.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show numeric or icon badges on your app’s taskbar icon."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在应用的任务栏图标上显示数字或图标徽章。"
+          }
+        }
+      }
+    },
+    "BadgeNotificationManager.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Badge notifications"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "徽章通知"
+          }
+        }
+      }
+    },
+    "JumpList.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jump lists let you add custom tasks and groups to the app's right-click menu on the taskbar. Use them to provide quick access to frequently used actions or recently opened items."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通过跳转列表，你可以向应用在任务栏上的右键单击菜单添加自定义任务和组。可用它们提供对常用操作或最近打开项的快速访问。"
+          }
+        }
+      }
+    },
+    "JumpList.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add custom tasks and groups to the app's taskbar jump list."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "向应用的任务栏跳转列表添加自定义任务和组。"
+          }
+        }
+      }
+    },
+    "JumpList.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JumpList"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JumpList"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

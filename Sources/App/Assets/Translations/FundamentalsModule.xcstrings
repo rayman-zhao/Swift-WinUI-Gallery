@@ -1,0 +1,363 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Binding.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binding in WinUI 3 is a way to connect a property of a control to a source, such as another property, a data object, or a view model. It keeps the data synchronized between the source and the target control, enabling dynamic updates."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 WinUI 3 中，绑定是把控件的某个属性连接到源的方式，源可以是另一个属性、数据对象或视图模型。它让数据在源和目标控件之间保持同步，从而实现动态更新。"
+          }
+        }
+      }
+    },
+    "Binding.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connecting UI elements to data for automatic synchronization and updates."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将 UI 元素连接到数据，实现自动同步和更新。"
+          }
+        }
+      }
+    },
+    "Binding.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binding"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "绑定"
+          }
+        }
+      }
+    },
+    "CustomUserControls.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom controls and user controls allow to create reusable UI components with unique behavior and styling. A UserControl is a simple way to encapsulate a UI layout, while a custom control provides full styling and templating flexibility. Both approaches help in building modular and maintainable applications."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自定义控件和用户控件可以用来创建具有独特行为和样式的可复用 UI 组件。UserControl 是封装 UI 布局的简单方式，而自定义控件则提供完整的样式和模板灵活性。两种方式都有助于构建模块化、易于维护的应用。"
+          }
+        }
+      }
+    },
+    "CustomUserControls.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create reusable UI components with custom functionality and appearance."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "创建具有自定义功能和外观的可复用 UI 组件。"
+          }
+        }
+      }
+    },
+    "CustomUserControls.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom & User Controls"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自定义和用户控件"
+          }
+        }
+      }
+    },
+    "CustomXamlConditionals.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XAML conditions let you conditionally include markup based on application-specific state such as feature flags, device capabilities, or configuration. Implement IXamlCondition (Windows App SDK 2.0) and reference your condition from a conditional XAML namespace. Conditions are evaluated by the XAML parser when a page is loaded and the result for each (condition, argument) pair is cached for the lifetime of the process."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XAML 条件让你根据特定于应用的状态（如功能开关、设备能力或配置）有条件地包含标记。实现 IXamlCondition（Windows App SDK 2.0），并在条件 XAML 命名空间中引用你的条件。条件由 XAML 分析器在页面加载时求值，每个（条件，参数）对的结果会在进程的整个生命周期内缓存。"
+          }
+        }
+      }
+    },
+    "CustomXamlConditionals.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Define custom XAML conditions evaluated at parse time using IXamlCondition."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 IXamlCondition 定义在解析时求值的自定义 XAML 条件。"
+          }
+        }
+      }
+    },
+    "CustomXamlConditionals.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XAML Conditions"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XAML 条件"
+          }
+        }
+      }
+    },
+    "ScratchPad.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provides an edit box where you can type in some markup and load it to see how it looks and behaves."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提供一个编辑框，你可以在其中输入一些标记并加载，查看它的外观和行为。"
+          }
+        }
+      }
+    },
+    "ScratchPad.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scratch pad for testing simple XAML markup"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于测试简单 XAML 标记的草稿板"
+          }
+        }
+      }
+    },
+    "ScratchPad.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scratch Pad"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "草稿板"
+          }
+        }
+      }
+    },
+    "Templates.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A template defines the structure and appearance of a control. Unlike styles, which set properties, templates allow you to completely customize how a control looks by redefining its visual tree (the XAML elements that make up the control). Templates provide the flexibility to change the look of controls while maintaining their functionality."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "模板定义控件的结构和外观。样式只是设置属性，而模板让你能够通过重新定义控件的视觉树（构成该控件的 XAML 元素）来完全自定义控件的外观。模板让你能灵活地改变控件的外观，同时保留其功能。"
+          }
+        }
+      }
+    },
+    "Templates.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Customize controls' visuals, item layouts, and data presentation in XAML."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 XAML 中自定义控件的外观、项布局和数据呈现方式。"
+          }
+        }
+      }
+    },
+    "Templates.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Templates"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "模板"
+          }
+        }
+      }
+    },
+    "XamlResources.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In WinUI 3, XAML resources are reusable objects like colors, brushes, or strings, defined once and used throughout your app to maintain consistency and simplify updates. These resources are typically stored in a ResourceDictionary for better organization and scalability. Special theme resources adapt automatically to light or dark modes, ensuring a seamless look across themes."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 WinUI 3 中，XAML 资源是颜色、画刷或字符串等可复用的对象，只需定义一次即可在整个应用中使用，从而保持一致性并简化更新。这些资源通常存储在 ResourceDictionary 中，以便更好地组织和扩展。特殊的主题资源会自动适配浅色或深色模式，确保在各主题下外观无缝衔接。"
+          }
+        }
+      }
+    },
+    "XamlResources.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reusable definitions for shared values to ensure consistency and maintainability."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可复用的共享值定义，确保一致性和可维护性。"
+          }
+        }
+      }
+    },
+    "XamlResources.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resources"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "资源"
+          }
+        }
+      }
+    },
+    "XamlStyles.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XAML Styles in WinUI 3 are reusable sets of property values that you can apply to multiple controls. They help maintain a consistent look and feel across your app. Instead of setting the same properties on every control, you define a style once and then reuse it wherever needed."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 WinUI 3 中，XAML 样式是可复用的属性值集合，可以应用到多个控件，有助于在整个应用中保持一致的外观。你无需在每个控件上重复设置相同的属性，只需定义一次样式，然后在需要的地方复用。"
+          }
+        }
+      }
+    },
+    "XamlStyles.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A XAML style is a Reusable property settings to define consistent UI design elements."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XAML 样式是一组可复用的属性设置，用于定义一致的 UI 设计元素。"
+          }
+        }
+      }
+    },
+    "XamlStyles.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Style"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "样式"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,516 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Acrylic.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A translucent material recommended for panel backgrounds."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "推荐用于面板背景的半透明材料。"
+          }
+        }
+      }
+    },
+    "Acrylic.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A translucent material recommended for panel backgrounds."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "推荐用于面板背景的半透明材料。"
+          }
+        }
+      }
+    },
+    "Acrylic.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AcrylicBrush"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AcrylicBrush"
+          }
+        }
+      }
+    },
+    "AnimatedIcon.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An element that displays and controls an icon that animates when the user interacts with the control."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于显示和控制图标的元素，该图标在用户与控件交互时呈现动画。"
+          }
+        }
+      }
+    },
+    "AnimatedIcon.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An element that displays and controls an icon that animates when the user interacts with the control."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于显示和控制图标的元素，该图标在用户与控件交互时呈现动画。"
+          }
+        }
+      }
+    },
+    "AnimatedIcon.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AnimatedIcon"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AnimatedIcon"
+          }
+        }
+      }
+    },
+    "CompactSizing.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enables the creation of compact, smaller apps by adding a style resource at the app, page or control level."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通过在应用、页面或控件级别添加样式资源，使应用能够采用更紧凑、更小的尺寸。"
+          }
+        }
+      }
+    },
+    "CompactSizing.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How to use a Resource Dictionary to enable compact sizing."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "如何使用资源字典启用紧凑尺寸。"
+          }
+        }
+      }
+    },
+    "CompactSizing.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compact Sizing"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "紧凑尺寸"
+          }
+        }
+      }
+    },
+    "IconElement.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Represents icon controls that use different image types as its content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "表示以不同图像类型作为其内容的图标控件。"
+          }
+        }
+      }
+    },
+    "IconElement.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Represents icon controls that use different image types as its content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "表示以不同图像类型作为其内容的图标控件。"
+          }
+        }
+      }
+    },
+    "IconElement.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IconElement"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IconElement"
+          }
+        }
+      }
+    },
+    "Line.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Draws a straight line between two points."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在两点之间绘制一条直线。"
+          }
+        }
+      }
+    },
+    "Line.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Draws a straight line between two points."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在两点之间绘制一条直线。"
+          }
+        }
+      }
+    },
+    "Line.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Line"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Line"
+          }
+        }
+      }
+    },
+    "RadialGradientBrush.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paints an area with a radial gradient. A center point defines the beginning of the gradient, and a radius defines the end point of the gradient."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用径向渐变绘制区域。中心点定义渐变的起点，半径定义渐变的终点。"
+          }
+        }
+      }
+    },
+    "RadialGradientBrush.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A brush to show radial gradients."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于显示径向渐变的画刷。"
+          }
+        }
+      }
+    },
+    "RadialGradientBrush.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RadialGradientBrush"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RadialGradientBrush"
+          }
+        }
+      }
+    },
+    "Shape.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basic shapes are intended for decorative rendering or for compositing non-interactive parts of controls."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基本形状用于装饰性呈现，或用于组合控件中不需要交互的部分。"
+          }
+        }
+      }
+    },
+    "Shape.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How to draw shapes, such as ellipses, rectangles, and polygons."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "如何绘制形状，例如椭圆、矩形和多边形。"
+          }
+        }
+      }
+    },
+    "Shape.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shape"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shape"
+          }
+        }
+      }
+    },
+    "SystemBackdropElement.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SystemBackdropElement applies system backdrop materials (Mica and Acrylic) to specific areas inside the UI tree, extending these materials beyond the window background to enable more flexible and immersive designs."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SystemBackdropElement 将系统背景材料（Mica 和 Acrylic）应用到 UI 树内的特定区域，把这些材料的用途从窗口背景延伸出去，以实现更灵活、更具沉浸感的设计。"
+          }
+        }
+      }
+    },
+    "SystemBackdropElement.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An element to host system backdrop materials."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于承载系统背景材料的元素。"
+          }
+        }
+      }
+    },
+    "SystemBackdropElement.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SystemBackdropElement"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SystemBackdropElement"
+          }
+        }
+      }
+    },
+    "SystemBackdrops.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System backdrops apply a material effect to the window background. Mica is opaque and samples the desktop wallpaper; Desktop Acrylic is semi-transparent and shows a blurred view of what is behind the window. Available backdrop kinds: Mica, Mica Alt, Desktop Acrylic Base, and Desktop Acrylic Thin. Use the built-in MicaBackdrop or DesktopAcrylicBackdrop types for simplicity, or use MicaController / DesktopAcrylicController for full customization."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "系统背景为窗口背景应用材料效果。Mica 是不透明的，会对桌面壁纸进行取样；桌面 Acrylic 是半透明的，显示窗口后方内容的模糊效果。可用的背景类型有：Mica、Mica Alt、Desktop Acrylic Base 和 Desktop Acrylic Thin。为简单起见，可以使用内置的 MicaBackdrop 或 DesktopAcrylicBackdrop 类型；若要完全自定义，可以使用 MicaController / DesktopAcrylicController。"
+          }
+        }
+      }
+    },
+    "SystemBackdrops.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System backdrops, like Mica and Acrylic, for app windows."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于应用窗口的系统背景，例如 Mica 和 Acrylic。"
+          }
+        }
+      }
+    },
+    "SystemBackdrops.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System Backdrops (Mica/Acrylic)"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "系统背景 (Mica/Acrylic)"
+          }
+        }
+      }
+    },
+    "ThemeShadow.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adds a realistic shadow effect to UI elements using the system's lighting and depth to enhance visual hierarchy."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用系统的光照和深度为 UI 元素添加逼真的阴影效果，以增强视觉层级。"
+          }
+        }
+      }
+    },
+    "ThemeShadow.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adds a depth-aware shadow to UI elements using system lighting."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用系统光照为 UI 元素添加具有深度感知的阴影。"
+          }
+        }
+      }
+    },
+    "ThemeShadow.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ThemeShadow"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ThemeShadow"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

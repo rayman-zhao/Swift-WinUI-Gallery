@@ -5,8 +5,8 @@ controls, samples and documentation, written in Swift on WinUI 3 / Windows App S
 can do as a platform for native Windows apps and to serve as a reference for developers building WinUI apps in Swift.
 It is available on the [Microsoft Store](https://apps.microsoft.com/detail/9P04FDLC8D0V).
 
-> **Status: early.** The app currently boots into the RsUI shell with no gallery modules yet. The control pages are
-> added category by category.
+> **Status: early.** The app currently lists every control of the original gallery by category; the sample pages
+> themselves are added one by one.
 
 ## Why RsUI
 
@@ -43,4 +43,5 @@ Released under the [MIT License](LICENSE); built on RsUI, also MIT-licensed. Thi
 project, not affiliated with, endorsed or sponsored by Microsoft. *WinUI* and *Windows* are trademarks of Microsoft
 Corporation, *Swift* and the Swift logo are trademarks of Apple Inc.; they are used here only to name the
 technologies this project builds on. The app icon combines the WinUI Gallery icon, Copyright (c) Microsoft
-Corporation and released under the MIT License, with the Swift logo.
+Corporation and released under the MIT License, with the Swift logo. The control tile images are also taken from
+WinUI Gallery.

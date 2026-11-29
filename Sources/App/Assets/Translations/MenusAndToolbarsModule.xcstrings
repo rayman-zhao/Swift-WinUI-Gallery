@@ -1,0 +1,516 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "AppBarButton.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppBarButton differs from standard buttons in several ways:\n- Their default appearance is a transparent background with a smaller size.\n- You use the Label and Icon properties to set the content instead of the Content property. The Content property is ignored.\n- The button's IsCompact property controls its size."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppBarButton 与标准按钮有以下几点不同：\n- 默认外观是透明背景，尺寸更小。\n- 使用 Label 和 Icon 属性（而不是 Content 属性）设置内容，Content 属性会被忽略。\n- 按钮的 IsCompact 属性控制其尺寸。"
+          }
+        }
+      }
+    },
+    "AppBarButton.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A button that's styled for use in a CommandBar."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "专为在 CommandBar 中使用而设置样式的按钮。"
+          }
+        }
+      }
+    },
+    "AppBarButton.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppBarButton"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppBarButton"
+          }
+        }
+      }
+    },
+    "AppBarSeparator.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An AppBarSeparator creates a vertical line to visually separate groups of commands in a app bar. It has a compact state with reduced padding to match the compact state of the AppBarButton and AppBarToggleButton controls."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppBarSeparator 会创建一条竖线，用于在应用栏中从视觉上分隔命令组。它具有减小内边距的紧凑状态，以匹配 AppBarButton 和 AppBarToggleButton 控件的紧凑状态。"
+          }
+        }
+      }
+    },
+    "AppBarSeparator.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A vertical line that's used to visually separate groups of commands in an app bar."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于在应用栏中从视觉上分隔命令组的竖线。"
+          }
+        }
+      }
+    },
+    "AppBarSeparator.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppBarSeparator"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppBarSeparator"
+          }
+        }
+      }
+    },
+    "AppBarToggleButton.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An AppBarToggleButton looks like an AppBarButton, but works like a CheckBox. It typically has two states, checked (on) or unchecked (off), but can be indeterminate if the IsThreeState property is true. You can determine it's state by checking the IsChecked property."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppBarToggleButton 看起来像 AppBarButton，但工作方式像 CheckBox。它通常有两个状态：选中（开）或未选中（关），如果 IsThreeState 属性为 true，还可以处于不确定状态。可以通过 IsChecked 属性确定它的状态。"
+          }
+        }
+      }
+    },
+    "AppBarToggleButton.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A button that can be on, off, or indeterminate like a CheckBox, and is styled for use in an app bar or other specialized UI."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "像 CheckBox 一样可以处于开、关或不确定状态的按钮，专为在应用栏或其他专用 UI 中使用而设置样式。"
+          }
+        }
+      }
+    },
+    "AppBarToggleButton.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppBarToggleButton"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppBarToggleButton"
+          }
+        }
+      }
+    },
+    "CommandBar.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Command bars provide users with easy access to your app's most common tasks. Command bars can provide access to app-level or page-specific commands and can be used with any navigation pattern. By default, the command bar shows a row of icon buttons and an optional \"see more\" button, which is represented by an ellipsis [...]."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "命令栏让用户可以轻松访问应用中最常见的任务。命令栏可以提供对应用级或页面特定命令的访问，并且可以与任何导航模式配合使用。默认情况下，命令栏显示一行图标按钮和一个可选的“查看更多”按钮，后者以省略号 [...] 表示。"
+          }
+        }
+      }
+    },
+    "CommandBar.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A toolbar for displaying application-specific commands that handles layout and resizing of its contents."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于显示应用特定命令的工具栏，负责其内容的布局和尺寸调整。"
+          }
+        }
+      }
+    },
+    "CommandBar.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CommandBar"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CommandBar"
+          }
+        }
+      }
+    },
+    "CommandBarFlyout.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A mini-toolbar which displays a set of proactive commands, as well as a secondary menu of commands if desired."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一个迷你工具栏，显示一组主动命令，并可根据需要显示一个二级命令菜单。"
+          }
+        }
+      }
+    },
+    "CommandBarFlyout.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A mini-toolbar displaying proactive commands, and an optional menu of commands."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示主动命令和一个可选命令菜单的迷你工具栏。"
+          }
+        }
+      }
+    },
+    "CommandBarFlyout.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CommandBarFlyout"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CommandBarFlyout"
+          }
+        }
+      }
+    },
+    "MenuBar.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Menubar simplifies the creation of basic applications by providing a set of menus at the top of the app or window."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MenuBar 在应用或窗口顶部提供一组菜单，简化了基本应用的创建。"
+          }
+        }
+      }
+    },
+    "MenuBar.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A classic menu, allowing the display of MenuItems containing MenuFlyoutItems."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "经典菜单，可以显示包含 MenuFlyoutItem 的 MenuItem。"
+          }
+        }
+      }
+    },
+    "MenuBar.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MenuBar"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MenuBar"
+          }
+        }
+      }
+    },
+    "MenuFlyout.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A MenuFlyout displays lightweight UI that is light dismissed by clicking or tapping off of it. Use it to let the user choose from a contextual list of simple commands or options."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MenuFlyout 显示轻量级 UI，在它外部点击或轻触即可关闭。可用它让用户从简单命令或选项的上下文列表中进行选择。"
+          }
+        }
+      }
+    },
+    "MenuFlyout.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shows a contextual list of simple commands or options."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示简单命令或选项的上下文列表。"
+          }
+        }
+      }
+    },
+    "MenuFlyout.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MenuFlyout"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MenuFlyout"
+          }
+        }
+      }
+    },
+    "StandardUICommand.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "StandardUICommands are a set of built-in XamlUICommands represeting commonly used commands. Including the look and feel of a given command, which can be reused across your app, and which is understood natively by the standard XAML controls. E.g. Save, Open, Copy, Paste, etc."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "StandardUICommand 是一组内置的 XamlUICommand，表示常用的命令，并包含相应命令的外观，可在整个应用中复用，且被标准 XAML 控件原生理解。例如保存、打开、复制、粘贴等。"
+          }
+        }
+      }
+    },
+    "StandardUICommand.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A StandardUICommand is a built-in 'XamlUICommand' which represents a commonly used command, e.g. 'Save'."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "StandardUICommand 是内置的 'XamlUICommand'，表示常用的命令，例如“保存”。"
+          }
+        }
+      }
+    },
+    "StandardUICommand.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "StandardUICommand"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "StandardUICommand"
+          }
+        }
+      }
+    },
+    "SwipeControl.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Touch gesture for quick menu actions on items."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通过触摸手势对项快速执行菜单操作。"
+          }
+        }
+      }
+    },
+    "SwipeControl.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Touch gesture for quick menu actions on items."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通过触摸手势对项快速执行菜单操作。"
+          }
+        }
+      }
+    },
+    "SwipeControl.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SwipeControl"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SwipeControl"
+          }
+        }
+      }
+    },
+    "XamlUICommand.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An object which is used to define the look and feel of a given command, which can be reused across your app, and which is understood natively by the standard XAML controls."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于定义给定命令外观的对象，可在整个应用中复用，且被标准 XAML 控件原生理解。"
+          }
+        }
+      }
+    },
+    "XamlUICommand.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An object which is used to define the look and feel of a given command."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于定义给定命令的外观的对象。"
+          }
+        }
+      }
+    },
+    "XamlUICommand.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XamlUICommand"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XamlUICommand"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

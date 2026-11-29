@@ -1,0 +1,210 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "ContentDialog.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use a ContentDialog to show relevant information or to provide a modal dialog experience that can show any XAML content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 ContentDialog 显示相关信息，或提供可显示任意 XAML 内容的模态对话框体验。"
+          }
+        }
+      }
+    },
+    "ContentDialog.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A dialog box that can be customized to contain any XAML content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可以自定义以包含任意 XAML 内容的对话框。"
+          }
+        }
+      }
+    },
+    "ContentDialog.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ContentDialog"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ContentDialog"
+          }
+        }
+      }
+    },
+    "Flyout.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Flyout displays lightweight UI that is either information, or requires user interaction. Unlike a dialog, a Flyout can be light dismissed by clicking or tapping off of it. Use it to collect input from the user, show more details about an item, or ask the user to confirm an action."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flyout 显示轻量级 UI，用于展示信息或需要用户交互。与对话框不同，在 Flyout 外部点击或轻触即可将其关闭。可用它收集用户输入、显示关于某个项的更多详细信息，或让用户确认某个操作。"
+          }
+        }
+      }
+    },
+    "Flyout.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shows contextual information and enables user interaction."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示上下文信息并支持用户交互。"
+          }
+        }
+      }
+    },
+    "Flyout.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flyout"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flyout"
+          }
+        }
+      }
+    },
+    "Popup.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Popup Control allows your app to display temporary content above other UI elements. It can be used for lightweight interactions such as tooltips, notifications, or custom floating panels to enhance user workflows or highlight specific parts of the interface."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Popup 控件让你的应用能够在其他 UI 元素之上显示临时内容。它可用于工具提示、通知或自定义浮动面板等轻量级交互，以改善用户的工作流或突出界面的特定部分。"
+          }
+        }
+      }
+    },
+    "Popup.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A UI element displaying temporary content over existing interface."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在现有界面之上显示临时内容的 UI 元素。"
+          }
+        }
+      }
+    },
+    "Popup.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Popup"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Popup"
+          }
+        }
+      }
+    },
+    "TeachingTip.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The XAML TeachingTip Control provides a way for your app to guide and inform users in your application with a non-invasive and content rich notification. TeachingTip can be used for bringing focus to a new or important feature, teaching users how to perform a task, or enhancing the user workflow by providing contextually relevant information to their task at hand."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XAML TeachingTip 控件让你的应用能够以非侵入式的富内容通知来引导和告知用户。TeachingTip 可用于引导用户关注新的或重要的功能、教用户如何执行某项任务，或通过提供与当前任务上下文相关的信息来改善用户的工作流。"
+          }
+        }
+      }
+    },
+    "TeachingTip.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A content-rich flyout for guiding users and enabling teaching moments."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于引导用户、创造教学时机的富内容浮出控件。"
+          }
+        }
+      }
+    },
+    "TeachingTip.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TeachingTip"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TeachingTip"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

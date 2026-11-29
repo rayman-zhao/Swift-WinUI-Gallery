@@ -18,8 +18,8 @@ final class ItemPage: RsUI.Page {
     var content: UIElement? {
         let scroll: ScrollView = App.context.requireXaml(withString: xaml)
         let description: TextBlock = scroll.requireElement("Description")
-        description.visibility = item.description.isEmpty ? .collapsed : .visible
         description.text = item.localizedDescription
+        description.visibility = description.text.isEmpty ? .collapsed : .visible
         let root: StackPanel = scroll.requireElement("Root")
         root.children.append(item.sample())
         return scroll

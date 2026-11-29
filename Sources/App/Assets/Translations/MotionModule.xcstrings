@@ -1,0 +1,414 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Composition.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explore XAML and Composition interop by retrieving and attaching visuals, working with coordinate systems, applying transform matrices, and clipping content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通过检索和附加视觉对象、使用坐标系、应用变换矩阵和裁剪内容，探索 XAML 与 Composition 的互操作。"
+          }
+        }
+      }
+    },
+    "Composition.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connect XAML elements to the Visual layer and apply transforms and clips."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将 XAML 元素连接到 Visual 层，并应用变换和裁剪。"
+          }
+        }
+      }
+    },
+    "Composition.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Composition"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Composition"
+          }
+        }
+      }
+    },
+    "ConnectedAnimation.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connected animations continue elements during page navigation and help the user maintain their context between views."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "连接动画让元素在页面导航期间延续，帮助用户在视图之间保持上下文。"
+          }
+        }
+      }
+    },
+    "ConnectedAnimation.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connected animations continue elements during page navigation and help the user maintain their context between views."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "连接动画让元素在页面导航期间延续，帮助用户在视图之间保持上下文。"
+          }
+        }
+      }
+    },
+    "ConnectedAnimation.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connected Animation"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "连接动画"
+          }
+        }
+      }
+    },
+    "EasingFunction.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Easing is a way to manipulate the velocity of an object as it animates."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "缓动是一种在对象动画过程中操纵其速度的方式。"
+          }
+        }
+      }
+    },
+    "EasingFunction.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Easing is a way to manipulate the velocity of an object as it animates."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "缓动是一种在对象动画过程中操纵其速度的方式。"
+          }
+        }
+      }
+    },
+    "EasingFunction.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Easing Functions"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "缓动函数"
+          }
+        }
+      }
+    },
+    "ImplicitTransition.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use Implicit Transitions to automatically animate changes to properties."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用隐式过渡为属性更改自动制作动画。"
+          }
+        }
+      }
+    },
+    "ImplicitTransition.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use Implicit Transitions to automatically animate changes to properties."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用隐式过渡为属性更改自动制作动画。"
+          }
+        }
+      }
+    },
+    "ImplicitTransition.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Implicit Transitions"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐式过渡"
+          }
+        }
+      }
+    },
+    "PageTransition.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page transitions provide visual feedback about the relationship between pages."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "页面过渡以视觉方式反映页面之间的关系。"
+          }
+        }
+      }
+    },
+    "PageTransition.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page transitions provide visual feedback about the relationship between pages."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "页面过渡以视觉方式反映页面之间的关系。"
+          }
+        }
+      }
+    },
+    "PageTransition.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page Transitions"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "页面过渡"
+          }
+        }
+      }
+    },
+    "ParallaxView.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A container control that provides the parallax effect when scrolling."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在滚动时提供视差效果的容器控件。"
+          }
+        }
+      }
+    },
+    "ParallaxView.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A container control that provides the parallax effect when scrolling."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在滚动时提供视差效果的容器控件。"
+          }
+        }
+      }
+    },
+    "ParallaxView.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ParallaxView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ParallaxView"
+          }
+        }
+      }
+    },
+    "ThemeTransition.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Theme transitions are pre-packaged, easy-to-apply animations."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "主题过渡是预先打包、易于应用的动画。"
+          }
+        }
+      }
+    },
+    "ThemeTransition.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Theme transitions are pre-packaged, easy-to-apply animations."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "主题过渡是预先打包、易于应用的动画。"
+          }
+        }
+      }
+    },
+    "ThemeTransition.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Theme Transitions"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "主题过渡"
+          }
+        }
+      }
+    },
+    "XamlCompInterop.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XAML and Composition interop allows you to animate elements using expressions, natural animations, and more"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XAML 与 Composition 互操作让你能够使用表达式动画、自然动画等来为元素制作动画"
+          }
+        }
+      }
+    },
+    "XamlCompInterop.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XAML and Composition interop allows you to animate elements using expressions, natural animations, and more."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XAML 与 Composition 互操作让你能够使用表达式动画、自然动画等来为元素制作动画。"
+          }
+        }
+      }
+    },
+    "XamlCompInterop.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Animation interop"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "动画互操作"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

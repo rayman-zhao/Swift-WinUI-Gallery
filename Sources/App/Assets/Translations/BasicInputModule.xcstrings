@@ -1,0 +1,720 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Button.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Button control provides a Click event to respond to user input from a touch, mouse, keyboard, stylus, or other input device. You can put different kinds of content in a button, such as text or an image, or you can restyle a button to give it a new look."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Button 控件提供 Click 事件，用于响应来自触摸、鼠标、键盘、触笔或其他输入设备的用户输入。你可以在按钮中放入不同类型的内容（如文本或图片），也可以重新设置按钮的样式，赋予它新的外观。"
+          }
+        }
+      }
+    },
+    "Button.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control that responds to user input and raises a Click event."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "响应用户输入并引发 Click 事件的控件。"
+          }
+        }
+      }
+    },
+    "Button.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Button"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Button"
+          }
+        }
+      }
+    },
+    "CheckBox.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CheckBox controls let the user select a combination of binary options. In contrast, RadioButton controls allow the user to select from mutually exclusive options. The indeterminate state is used to indicate that an option is set for some, but not all, child options. Don't allow users to set an indeterminate state directly to indicate a third option."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CheckBox 控件让用户选择多个二元选项的组合。相比之下，RadioButton 控件只允许用户从互斥的选项中选择。不确定状态用于表示某个选项仅对部分（而非全部）子选项生效。不要让用户直接设置不确定状态来表示第三个选项。"
+          }
+        }
+      }
+    },
+    "CheckBox.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control that a user can select or clear."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用户可以选中或清除的控件。"
+          }
+        }
+      }
+    },
+    "CheckBox.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CheckBox"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CheckBox"
+          }
+        }
+      }
+    },
+    "ColorPicker.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A selectable color spectrum."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可选的颜色光谱。"
+          }
+        }
+      }
+    },
+    "ColorPicker.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control that displays a selectable color spectrum."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示可选颜色光谱的控件。"
+          }
+        }
+      }
+    },
+    "ColorPicker.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ColorPicker"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ColorPicker"
+          }
+        }
+      }
+    },
+    "ComboBox.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use a ComboBox when you need to conserve on-screen space and when users select only one option at a time. A ComboBox shows only the currently selected item."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "当你需要节省屏幕空间，且用户一次只选择一个选项时，可以使用 ComboBox。ComboBox 只显示当前选中的项。"
+          }
+        }
+      }
+    },
+    "ComboBox.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A drop-down list of items a user can select from."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用户可以从中进行选择的项下拉列表。"
+          }
+        }
+      }
+    },
+    "ComboBox.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ComboBox"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ComboBox"
+          }
+        }
+      }
+    },
+    "DropDownButton.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control that drops down a flyout of choices from which one can be chosen."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下拉显示一个选项浮出控件、可从中选择一项的控件。"
+          }
+        }
+      }
+    },
+    "DropDownButton.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A button that displays a flyout of choices when clicked."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "单击时显示选项浮出控件的按钮。"
+          }
+        }
+      }
+    },
+    "DropDownButton.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DropDownButton"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DropDownButton"
+          }
+        }
+      }
+    },
+    "HyperlinkButton.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A HyperlinkButton appears as a text hyperlink. When a user clicks it, it opens the page you specify in the NavigateUri property in the default browser. Or you can handle its Click event, typically to navigate within your app."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HyperlinkButton 显示为文本超链接。用户单击它时，会在默认浏览器中打开你在 NavigateUri 属性中指定的页面。你也可以处理它的 Click 事件，通常用于在应用内导航。"
+          }
+        }
+      }
+    },
+    "HyperlinkButton.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A button that appears as hyperlink text, and can navigate to a URI or handle a Click event."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示为超链接文本的按钮，可以导航到 URI 或处理 Click 事件。"
+          }
+        }
+      }
+    },
+    "HyperlinkButton.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HyperlinkButton"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HyperlinkButton"
+          }
+        }
+      }
+    },
+    "RadioButton.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use RadioButton controls to let a user choose between mutually exclusive, related options. Generally contained within a RadioButtons group control."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 RadioButton 控件让用户在互斥的相关选项之间进行选择。它们通常包含在 RadioButtons 分组控件中。"
+          }
+        }
+      }
+    },
+    "RadioButton.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control that allows a user to select a single option from a group of options."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "让用户从一组选项中选择单个选项的控件。"
+          }
+        }
+      }
+    },
+    "RadioButton.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RadioButton"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RadioButton"
+          }
+        }
+      }
+    },
+    "RatingControl.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rate something 1 to 5 stars."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "为某项内容评 1 到 5 星。"
+          }
+        }
+      }
+    },
+    "RatingControl.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rate something 1 to 5 stars."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "为某项内容评 1 到 5 星。"
+          }
+        }
+      }
+    },
+    "RatingControl.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RatingControl"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RatingControl"
+          }
+        }
+      }
+    },
+    "RepeatButton.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The RepeatButton control is like a standard Button, except that the Click event occurs continuously while the user presses the RepeatButton."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RepeatButton 控件与标准 Button 类似，区别在于用户按住 RepeatButton 期间会持续引发 Click 事件。"
+          }
+        }
+      }
+    },
+    "RepeatButton.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A button that raises its Click event repeatedly from the time it's pressed until it's released."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从按下到释放期间反复引发 Click 事件的按钮。"
+          }
+        }
+      }
+    },
+    "RepeatButton.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RepeatButton"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RepeatButton"
+          }
+        }
+      }
+    },
+    "Slider.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use a Slider when you want your users to be able to set defined, contiguous values (such as volume or brightness) or a range of discrete values (such as screen resolution settings)."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "当你希望用户能够设置确定的连续值（如音量或亮度）或一系列离散值（如屏幕分辨率设置）时，可以使用 Slider。"
+          }
+        }
+      }
+    },
+    "Slider.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control that lets the user select from a range of values by moving a Thumb control along a track."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "让用户通过沿轨道移动 Thumb 控件来从一系列值中进行选择的控件。"
+          }
+        }
+      }
+    },
+    "Slider.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slider"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slider"
+          }
+        }
+      }
+    },
+    "SplitButton.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The SplitButton is a dropdown button, but with an addition execution hit target."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SplitButton 是一个下拉按钮，但额外带有一个用于执行操作的可点击区域。"
+          }
+        }
+      }
+    },
+    "SplitButton.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A two-part button that displays a flyout when its secondary part is clicked."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "由两部分组成的按钮，单击其次要部分时显示浮出控件。"
+          }
+        }
+      }
+    },
+    "SplitButton.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SplitButton"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SplitButton"
+          }
+        }
+      }
+    },
+    "ToggleButton.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A ToggleButton looks like a Button, but works like a CheckBox. It typically has two states, checked (on) or unchecked (off), but can be indeterminate if the IsThreeState property is true. You can determine it's state by checking the IsChecked property."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ToggleButton 看起来像 Button，但工作方式像 CheckBox。它通常有两个状态：选中（开）或未选中（关），如果 IsThreeState 属性为 true，还可以处于不确定状态。可以通过 IsChecked 属性确定它的状态。"
+          }
+        }
+      }
+    },
+    "ToggleButton.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A button that can be switched between two states like a CheckBox."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "像 CheckBox 一样可在两种状态之间切换的按钮。"
+          }
+        }
+      }
+    },
+    "ToggleButton.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ToggleButton"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ToggleButton"
+          }
+        }
+      }
+    },
+    "ToggleSplitButton.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A version of the SplitButton where the activation target toggles on/off."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SplitButton 的一种变体，其激活区域可开/关切换。"
+          }
+        }
+      }
+    },
+    "ToggleSplitButton.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A version of the SplitButton where the activation target toggles on/off."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SplitButton 的一种变体，其激活区域可开/关切换。"
+          }
+        }
+      }
+    },
+    "ToggleSplitButton.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ToggleSplitButton"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ToggleSplitButton"
+          }
+        }
+      }
+    },
+    "ToggleSwitch.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use ToggleSwitch controls to present users with exactly two mutually exclusive options (like on/off), where choosing an option results in an immediate commit. A toggle switch should have a single label."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 ToggleSwitch 控件向用户呈现恰好两个互斥的选项（如开/关），选择某个选项会立即生效。一个开关应当只有一个标签。"
+          }
+        }
+      }
+    },
+    "ToggleSwitch.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A switch that can be toggled between 2 states."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可在两种状态之间切换的开关。"
+          }
+        }
+      }
+    },
+    "ToggleSwitch.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ToggleSwitch"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ToggleSwitch"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

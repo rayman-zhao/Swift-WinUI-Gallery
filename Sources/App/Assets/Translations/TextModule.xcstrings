@@ -1,0 +1,363 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "AutoSuggestBox.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A text control that makes suggestions to users as they type. The app is notified when text has been changed by the user and is responsible for providing relevant suggestions for this control to display."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一种在用户输入时向其提供建议的文本控件。当用户更改文本时会通知应用，由应用负责提供相关建议供此控件显示。"
+          }
+        }
+      }
+    },
+    "AutoSuggestBox.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control to provide suggestions as a user is typing."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在用户输入时提供建议的控件。"
+          }
+        }
+      }
+    },
+    "AutoSuggestBox.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AutoSuggestBox"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AutoSuggestBox"
+          }
+        }
+      }
+    },
+    "NumberBox.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use NumberBox to allow users to enter algebraic equations and numeric input in your app."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 NumberBox 让用户能够在你的应用中输入代数表达式和数字。"
+          }
+        }
+      }
+    },
+    "NumberBox.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A text control used for numeric input and evaluation of algebraic equations."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于输入数字和计算代数表达式的文本控件。"
+          }
+        }
+      }
+    },
+    "NumberBox.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NumberBox"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NumberBox"
+          }
+        }
+      }
+    },
+    "PasswordBox.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A user can enter a single line of non-wrapping text in a PasswordBox control. The text is masked by characters that you can specify by using the PasswordChar property, and you can specify the maximum number of characters that the user can enter by setting the MaxLength property."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用户可以在 PasswordBox 控件中输入一行不换行的文本。文本会以掩码字符遮盖，掩码字符可以通过 PasswordChar 属性指定；还可以通过设置 MaxLength 属性指定用户可输入的最大字符数。"
+          }
+        }
+      }
+    },
+    "PasswordBox.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control for entering passwords."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于输入密码的控件。"
+          }
+        }
+      }
+    },
+    "PasswordBox.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PasswordBox"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PasswordBox"
+          }
+        }
+      }
+    },
+    "RichEditBox.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You can use a RichEditBox control to enter and edit rich text documents that contain formatted text, hyperlinks, and images. By default, the RichEditBox supports spell checking. You can make a RichEditBox read-only by setting its IsReadOnly property to true."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你可以使用 RichEditBox 控件输入和编辑包含设置格式的文本、超链接和图像的富文本文档。默认情况下，RichEditBox 支持拼写检查。将它的 IsReadOnly 属性设置为 true 可以使其成为只读。"
+          }
+        }
+      }
+    },
+    "RichEditBox.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A rich text editing control that supports formatted text, hyperlinks, and other rich content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "支持设置格式的文本、超链接和其他富内容的富文本编辑控件。"
+          }
+        }
+      }
+    },
+    "RichEditBox.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RichEditBox"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RichEditBox"
+          }
+        }
+      }
+    },
+    "RichTextBlock.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RichTextBlock provides more advanced formatting features than the TextBlock control. You can apply character and paragraph formatting to the text in the RichTextBlock. For example, you can apply Bold, Italic, and Underline to any portion of the text in the control. You can use linked text containers (a RichTextBlock linked to RichTextBlockOverflow elements) to create advanced page layouts."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "与 TextBlock 控件相比，RichTextBlock 提供更高级的格式功能。你可以对 RichTextBlock 中的文本应用字符和段落格式。例如，可以对控件中文本的任意部分应用加粗、斜体和下划线。你可以使用链接的文本容器（将 RichTextBlock 链接到 RichTextBlockOverflow 元素）来创建高级页面布局。"
+          }
+        }
+      }
+    },
+    "RichTextBlock.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control that displays formatted text, hyperlinks, inline images, and other rich content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示设置格式的文本、超链接、内联图像和其他富内容的控件。"
+          }
+        }
+      }
+    },
+    "RichTextBlock.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RichTextBlock"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RichTextBlock"
+          }
+        }
+      }
+    },
+    "TextBlock.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TextBlock is the primary control for displaying read-only text in your app. You typically display text by setting the Text property to a simple string. You can also display a series of strings in Run elements and give each different formatting."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TextBlock 是在应用中显示只读文本的主要控件。通常，你只需将 Text 属性设置为一个简单字符串即可显示文本。也可以在 Run 元素中显示一系列字符串，并为每个字符串设置不同的格式。"
+          }
+        }
+      }
+    },
+    "TextBlock.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A lightweight control for displaying small amounts of text."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于显示少量文本的轻量级控件。"
+          }
+        }
+      }
+    },
+    "TextBlock.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TextBlock"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TextBlock"
+          }
+        }
+      }
+    },
+    "TextBox.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use a TextBox to let a user enter simple text input in your app. You can add a header and placeholder text to let the user know what the TextBox is for, and you can customize it in other ways."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 TextBox 让用户在你的应用中输入简单的文本。你可以添加标题和占位文本，让用户了解该 TextBox 的用途，还可以通过其他方式对其进行自定义。"
+          }
+        }
+      }
+    },
+    "TextBox.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A single-line or multi-line plain text field."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "单行或多行的纯文本字段。"
+          }
+        }
+      }
+    },
+    "TextBox.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TextBox"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TextBox"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

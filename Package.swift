@@ -16,6 +16,29 @@ let GUISwiftSettings: [SwiftSetting] = [
     .defaultIsolation(MainActor.self)
 ]
 
+// 内容模块，顺序同上游导航。目录 Sources/Modules/<名字>，模块名 <名字>Module。
+let contentModules = [
+    "Fundamentals", "Design", "Accessibility",
+    "BasicInput", "Collections", "DateAndTime", "DialogsAndFlyouts", "Layout", "Media",
+    "MenusAndToolbars", "Motion", "Navigation", "Scrolling", "Shell", "StatusAndInfo",
+    "Styles", "System", "Text", "Windowing",
+]
+
+let contentTargets: [Target] = contentModules.map { name in
+    .target(
+        name: "\(name)Module",
+        dependencies: [
+            .product(name: "RsUI", package: "RsUI"),
+            .product(name: "WinUI", package: "swift-winui"),
+            .target(name: "ControlsModule"),
+        ],
+        path: "Sources/Modules/\(name)",
+        swiftSettings: GUISwiftSettings
+    )
+}
+
+let contentDependencies: [Target.Dependency] = contentModules.map { .target(name: "\($0)Module") }
+
 let package = Package(
     name: "Swift-WinUI-Gallery",
     dependencies: [
@@ -42,6 +65,7 @@ let package = Package(
             path: "Sources/Modules/Home",
             swiftSettings: GUISwiftSettings
         ),
+    ] + contentTargets + [
         .executableTarget(
             name: "SwiftWinUIGallery",
             dependencies: [
@@ -49,7 +73,7 @@ let package = Package(
                 .product(name: "WinUI", package: "swift-winui"),
                 .target(name: "ControlsModule"),
                 .target(name: "HomeModule"),
-            ],
+            ] + contentDependencies,
             path: "Sources/App",
             resources: [
                 .process("Assets")

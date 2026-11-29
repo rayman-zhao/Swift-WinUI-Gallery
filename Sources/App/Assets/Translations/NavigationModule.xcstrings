@@ -1,0 +1,261 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "BreadcrumbBar.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The BreadcrumbBar control provides a common horizontal layout to display the trail of navigation taken to the current location. Resize to see the nodes crumble, starting at the root."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BreadcrumbBar 控件提供常见的水平布局，用于显示到达当前位置所经过的导航路径。调整窗口大小，可以看到节点从根节点开始逐个折叠。"
+          }
+        }
+      }
+    },
+    "BreadcrumbBar.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shows the trail of navigation taken to the current location."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示到达当前位置所经过的导航路径。"
+          }
+        }
+      }
+    },
+    "BreadcrumbBar.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BreadcrumbBar"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BreadcrumbBar"
+          }
+        }
+      }
+    },
+    "NavigationView.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The NavigationView control provides a common vertical layout for top-level areas of your app via a collapsible navigation menu."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NavigationView 控件通过可折叠的导航菜单为应用的顶层区域提供常见的垂直布局。"
+          }
+        }
+      }
+    },
+    "NavigationView.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Common vertical layout for top-level areas of your app via a collapsible navigation menu."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通过可折叠的导航菜单为应用的顶层区域提供常见的垂直布局。"
+          }
+        }
+      }
+    },
+    "NavigationView.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NavigationView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NavigationView"
+          }
+        }
+      }
+    },
+    "Pivot.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pivot is not recommended for Windows 11 design patterns. Please use the SelectorBar and SelectorBarItem. A Pivot allows you to show a collection of items from different sources in a tabbed view."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "对于 Windows 11 设计模式，不建议使用 Pivot。请使用 SelectorBar 和 SelectorBarItem。Pivot 让你以选项卡视图显示来自不同来源的项集合。"
+          }
+        }
+      }
+    },
+    "Pivot.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Presents information from different sources in a tabbed view."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "以选项卡视图呈现来自不同来源的信息。"
+          }
+        }
+      }
+    },
+    "Pivot.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pivot"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pivot"
+          }
+        }
+      }
+    },
+    "SelectorBar.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SelectorBar is used to modify the content shown by allowing users to select and switch between a small, finite set of data."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SelectorBar 让用户在一小组有限的数据之间选择和切换，从而改变所显示的内容。"
+          }
+        }
+      }
+    },
+    "SelectorBar.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Presents information from a small set of different sources. The user can pick one of them."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "呈现来自一小组不同来源的信息，用户可以从中选择一个。"
+          }
+        }
+      }
+    },
+    "SelectorBar.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SelectorBar"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SelectorBar"
+          }
+        }
+      }
+    },
+    "TabView.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TabView provides the user with a collection of tabs that can be used to display several documents."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TabView 向用户提供一组选项卡，可用于显示多个文档。"
+          }
+        }
+      }
+    },
+    "TabView.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control that displays a collection of tabs that can be used to display several documents."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示一组选项卡的控件，可用于显示多个文档。"
+          }
+        }
+      }
+    },
+    "TabView.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TabView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TabView"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

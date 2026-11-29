@@ -1,0 +1,414 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "FlipView.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The FlipView lets you flip through a collection of items, one at a time. It's great for displaying images from a gallery, pages of a magazine, or similar items."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FlipView 让你一次一项地翻阅项集合，非常适合显示图库中的图片、杂志页面或类似的项。"
+          }
+        }
+      }
+    },
+    "FlipView.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Presents a collection of items that the user can flip through, one item at a time."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "呈现一个项集合，用户可以一次翻转一项地浏览。"
+          }
+        }
+      }
+    },
+    "FlipView.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FlipView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FlipView"
+          }
+        }
+      }
+    },
+    "GridView.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The GridView lets you show a collection of items arranged in rows and columns that scroll horizontally."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GridView 让你显示按行和列排列、可横向滚动的项集合。"
+          }
+        }
+      }
+    },
+    "GridView.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control that presents a collection of items in rows and columns."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "以行和列的形式呈现项集合的控件。"
+          }
+        }
+      }
+    },
+    "GridView.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GridView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GridView"
+          }
+        }
+      }
+    },
+    "ItemsRepeater.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The ItemsRepeater is like a markup-based loop that supports virtualization."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ItemsRepeater 就像一个基于标记、支持虚拟化的循环。"
+          }
+        }
+      }
+    },
+    "ItemsRepeater.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A flexible, primitive control for data-driven layouts."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于数据驱动布局的灵活的基元控件。"
+          }
+        }
+      }
+    },
+    "ItemsRepeater.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ItemsRepeater"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ItemsRepeater"
+          }
+        }
+      }
+    },
+    "ItemsView.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The ItemsView lets you show a collection of items using scrollable & swappable layouts."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ItemsView 让你使用可滚动、可切换的布局显示项集合。"
+          }
+        }
+      }
+    },
+    "ItemsView.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control that presents a collection of items using various layouts."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用各种布局呈现项集合的控件。"
+          }
+        }
+      }
+    },
+    "ItemsView.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ItemsView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ItemsView"
+          }
+        }
+      }
+    },
+    "ListView.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The ListView lets you show a collection of items in a list that scrolls vertically."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ListView 让你以可垂直滚动的列表显示项集合。"
+          }
+        }
+      }
+    },
+    "ListView.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control that presents a collection of items in a vertical list."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "以垂直列表形式呈现项集合的控件。"
+          }
+        }
+      }
+    },
+    "ListView.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ListView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ListView"
+          }
+        }
+      }
+    },
+    "PullToRefresh.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PullToRefresh lets a user pull down on a list of data using touch in order to retrieve more data. PullToRefresh is widely used on devices with a touch screen."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PullToRefresh 让用户通过触摸下拉数据列表来获取更多数据，在带触摸屏的设备上被广泛使用。"
+          }
+        }
+      }
+    },
+    "PullToRefresh.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provides the ability to pull on a collection of items in a list/grid to refresh the contents of the collection."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "让你可以在列表/网格中下拉项集合来刷新其内容。"
+          }
+        }
+      }
+    },
+    "PullToRefresh.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PullToRefresh"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PullToRefresh"
+          }
+        }
+      }
+    },
+    "TableView.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TableView presents an item collection as virtualized rows and developer-defined columns. It supports sorting, filtering, grouping, hierarchical rows, live data updates, context menus, column resizing, cell templates, frozen leading columns, single row selection, opt-in cell editing, display density, grid lines, and empty-state content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TableView 将项集合呈现为虚拟化的行和由开发者定义的列。它支持排序、筛选、分组、分层行、实时数据更新、上下文菜单、列宽调整、单元格模板、冻结前导列、单行选择、可选启用的单元格编辑、显示密度、网格线和空状态内容。"
+          }
+        }
+      }
+    },
+    "TableView.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A preview control for presenting and editing virtualized tabular data."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于呈现和编辑虚拟化表格数据的预览版控件。"
+          }
+        }
+      }
+    },
+    "TableView.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TableView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TableView"
+          }
+        }
+      }
+    },
+    "TreeView.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The TreeView control is a hierarchical list pattern with expanding and collapsing nodes that contain nested items."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TreeView 控件是一种分层列表模式，具有可展开和折叠的节点，节点中包含嵌套项。"
+          }
+        }
+      }
+    },
+    "TreeView.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The TreeView control is a hierarchical list pattern with expanding and collapsing nodes that contain nested items."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TreeView 控件是一种分层列表模式，具有可展开和折叠的节点，节点中包含嵌套项。"
+          }
+        }
+      }
+    },
+    "TreeView.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TreeView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TreeView"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

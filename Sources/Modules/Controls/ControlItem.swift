@@ -6,14 +6,13 @@ import WinUI
 public struct ControlItem {
     /// 上游的 UniqueId，全库唯一，也是 URL 的最后一段。
     public let id: String
-    /// 以下文案均为所属模块字符串表的 key。
-    public let title: String
-    public let subtitle: String
-    public let description: String
+    /// 磁贴图片的文件名（不含扩展名），省略时与 id 同名。
+    public let image: String
     public let tags: [String]
+    /// 同上游的 IsNew / IsUpdated，手工维护；Home 页的 "Recently added or updated" 取用。
+    public let isNew: Bool
+    public let isUpdated: Bool
     public let isExperimental: Bool
-    /// 新增或最近更新的日期，Home 页的 "Recently added or updated" 取用。
-    public let updatedAt: Date?
     public let sample: @MainActor () -> UIElement
 
     /// 登记时由注册表填入，文案按它查表；语言切换后页面重建即得新语言。
@@ -21,21 +20,19 @@ public struct ControlItem {
 
     public init(
         id: String,
-        title: String,
-        subtitle: String = "",
-        description: String = "",
+        image: String? = nil,
         tags: [String] = [],
+        isNew: Bool = false,
+        isUpdated: Bool = false,
         isExperimental: Bool = false,
-        updatedAt: Date? = nil,
         sample: @escaping @MainActor () -> UIElement
     ) {
         self.id = id
-        self.title = title
-        self.subtitle = subtitle
-        self.description = description
+        self.image = image ?? id
         self.tags = tags
+        self.isNew = isNew
+        self.isUpdated = isUpdated
         self.isExperimental = isExperimental
-        self.updatedAt = updatedAt
         self.sample = sample
     }
 
@@ -44,18 +41,22 @@ public struct ControlItem {
     }
 
     public var localizedTitle: String {
-        localized(title)
+        localized("title")
     }
 
     public var localizedSubtitle: String {
-        localized(subtitle)
+        localized("subtitle")
     }
 
     public var localizedDescription: String {
-        localized(description)
+        localized("description")
     }
 
-    private func localized(_ key: String) -> String {
-        key.isEmpty ? "" : App.context.tr(key, table: table)
+    /// 文案的 key 约定为 "<UniqueId>.<字段>"，原文与译文都只存在字符串表里。
+    /// 表里没有的视为没有（上游有 7 个条目没有 description）。
+    private func localized(_ field: String) -> String {
+        let key = "\(id).\(field)"
+        let text = App.context.tr(key, table: table)
+        return text == key ? "" : text
     }
 }

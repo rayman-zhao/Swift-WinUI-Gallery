@@ -1,0 +1,312 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "AnnotatedScrollBar.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The AnnotatedScrollBar lets you navigate through a large collection of items via a clickable rail with labels which act as markers."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AnnotatedScrollBar 让你通过带标签的可点击轨道在大型项集合中导航，这些标签起到标记的作用。"
+          }
+        }
+      }
+    },
+    "AnnotatedScrollBar.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control that extends a regular vertical scrollbar's functionality for an easy navigation through large collections."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "扩展了常规垂直滚动条功能的控件，便于在大型集合中导航。"
+          }
+        }
+      }
+    },
+    "AnnotatedScrollBar.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AnnotatedScrollBar"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AnnotatedScrollBar"
+          }
+        }
+      }
+    },
+    "PagerControl.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PagerControl provides numbered page navigation with multiple display modes and configurable navigation buttons."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PagerControl 提供带编号的页面导航，具有多种显示模式和可配置的导航按钮。"
+          }
+        }
+      }
+    },
+    "PagerControl.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control that lets users navigate through a numbered collection of pages."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "让用户在带编号的页面集合中导航的控件。"
+          }
+        }
+      }
+    },
+    "PagerControl.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PagerControl"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PagerControl"
+          }
+        }
+      }
+    },
+    "PipsPager.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A PipsPager allows the user to navigate through a paginated collection and is independent of the content shown. Use this control when the content in the layout is not explicitly ordered by relevancy or you desire a glyph-based representation of numbered pages. PipsPagers are commonly used in photo viewers, app lists, carousels, and when display space is limited."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PipsPager 让用户能够在分页集合中导航，且与所显示的内容无关。当布局中的内容并非按相关性明确排序，或者你希望以字形表示带编号的页面时，可以使用此控件。PipsPager 常用于照片查看器、应用列表、轮播，以及显示空间有限的场合。"
+          }
+        }
+      }
+    },
+    "PipsPager.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control to let the user navigate through a paginated collection when the page numbers do not need to be visually known."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在不需要直观显示页码时，让用户在分页集合中导航的控件。"
+          }
+        }
+      }
+    },
+    "PipsPager.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PipsPager"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PipsPager"
+          }
+        }
+      }
+    },
+    "ScrollView.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A ScrollView lets a user scroll, pan, and zoom to see content that's larger than the viewable area. The ItemsView has a ScrollView built into its control template to provide automatic scrolling."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScrollView 让用户滚动、平移和缩放，以查看超出可视区域的内容。ItemsView 的控件模板中内置了 ScrollView，用于提供自动滚动。"
+          }
+        }
+      }
+    },
+    "ScrollView.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A container control that lets the user pan and zoom its content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "让用户平移和缩放其内容的容器控件。"
+          }
+        }
+      }
+    },
+    "ScrollView.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScrollView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScrollView"
+          }
+        }
+      }
+    },
+    "ScrollViewer.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A ScrollViewer lets a user scroll, pan, and zoom to see content that's larger than the viewable area. Many content controls, like ListView, have ScrollViewers built into their control templates to provide automatic scrolling."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScrollViewer 让用户滚动、平移和缩放，以查看超出可视区域的内容。许多内容控件（如 ListView）的控件模板中内置了 ScrollViewer，用于提供自动滚动。"
+          }
+        }
+      }
+    },
+    "ScrollViewer.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A container control that lets the user pan and zoom its content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "让用户平移和缩放其内容的容器控件。"
+          }
+        }
+      }
+    },
+    "ScrollViewer.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScrollViewer"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScrollViewer"
+          }
+        }
+      }
+    },
+    "SemanticZoom.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The SemanticZoom lets you show grouped data in two different ways, and is useful for quickly navigating through large sets of data."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SemanticZoom 让你以两种不同方式显示分组数据，有助于在大型数据集中快速导航。"
+          }
+        }
+      }
+    },
+    "SemanticZoom.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lets the user zoom between two different views of a collection, making it easier to navigate through large collections of items."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "让用户在一个集合的两种不同视图之间缩放，便于在大型项集合中导航。"
+          }
+        }
+      }
+    },
+    "SemanticZoom.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SemanticZoom"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SemanticZoom"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,261 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "InfoBadge.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Badging is a non-intrusive and intuitive way to display notifications or bring focus to an area within an app - whether that be for notifications, indicating new content, or showing an alert."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "徽章是一种非侵入式且直观的方式，用于在应用内显示通知或引导关注某一区域——无论是用于通知、指示新内容，还是显示警报。"
+          }
+        }
+      }
+    },
+    "InfoBadge.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An non-intrusive UI to display notifications or bring focus to an area."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于显示通知或引导关注某一区域的非侵入式 UI。"
+          }
+        }
+      }
+    },
+    "InfoBadge.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "InfoBadge"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "InfoBadge"
+          }
+        }
+      }
+    },
+    "InfoBar.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use an InfoBar control when a user should be informed of, acknowledge, or take action on a changed application state. By default the notification will remain in the content area until closed by the user but will not necessarily break user flow."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "当需要告知用户应用状态已更改、让用户确认或对其采取操作时，可以使用 InfoBar 控件。默认情况下，通知会保留在内容区域中，直到用户将其关闭，但不一定会打断用户的操作流程。"
+          }
+        }
+      }
+    },
+    "InfoBar.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An inline message to display app-wide status change information."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于显示应用范围状态变化信息的内联消息。"
+          }
+        }
+      }
+    },
+    "InfoBar.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "InfoBar"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "InfoBar"
+          }
+        }
+      }
+    },
+    "ProgressBar.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The ProgressBar has two different visual representations:\nIndeterminate - shows that a task is ongoing, but doesn't block user interaction.\nDeterminate - shows how much progress has been made on a known amount of work."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ProgressBar 有两种不同的视觉表现形式：\n不确定 - 表示某项任务正在进行，但不阻碍用户交互。\n确定 - 显示在已知工作量中已完成的部分。"
+          }
+        }
+      }
+    },
+    "ProgressBar.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shows the apps progress on a task, or that the app is performing ongoing work that doesn't block user interaction."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示应用在某项任务上的进度，或表示应用正在执行不阻碍用户交互的持续工作。"
+          }
+        }
+      }
+    },
+    "ProgressBar.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ProgressBar"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ProgressBar"
+          }
+        }
+      }
+    },
+    "ProgressRing.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The ProgressRing has two different visual representations:\nIndeterminate - shows that a task is ongoing, but blocks user interaction.\nDeterminate - shows how much progress has been made on a known amount of work."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ProgressRing 有两种不同的视觉表现形式：\n不确定 - 表示某项任务正在进行，且阻碍用户交互。\n确定 - 显示在已知工作量中已完成的部分。"
+          }
+        }
+      }
+    },
+    "ProgressRing.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shows the apps progress on a task, or that the app is performing ongoing work that does block user interaction."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示应用在某项任务上的进度，或表示应用正在执行会阻碍用户交互的持续工作。"
+          }
+        }
+      }
+    },
+    "ProgressRing.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ProgressRing"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ProgressRing"
+          }
+        }
+      }
+    },
+    "ToolTip.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A ToolTip shows more information about a UI element. You might show information about what the element does, or what the user should do. The ToolTip is shown when a user hovers over or presses and holds the UI element."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ToolTip 显示关于某个 UI 元素的更多信息。你可以展示该元素的功能，或用户应该做什么。当用户悬停或按住该 UI 元素时会显示 ToolTip。"
+          }
+        }
+      }
+    },
+    "ToolTip.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Displays information for an element in a pop-up window."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在弹出窗口中显示某个元素的信息。"
+          }
+        }
+      }
+    },
+    "ToolTip.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ToolTip"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ToolTip"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
