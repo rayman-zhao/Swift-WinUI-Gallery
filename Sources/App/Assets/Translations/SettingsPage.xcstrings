@@ -18,6 +18,23 @@
         }
       }
     },
+    "Auto" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use system setting"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跟随系统设置"
+          }
+        }
+      }
+    },
     "copyright" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -35,7 +52,7 @@
         }
       }
     },
-    "darkMode" : {
+    "Dark" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -86,7 +103,7 @@
         }
       }
     },
-    "lightMode" : {
+    "Light" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
