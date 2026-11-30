@@ -102,7 +102,7 @@ private func showConfirmation(
     dialog.closeButtonText = tr("Cancel")
     dialog.defaultButton = .primary
     dialog.xamlRoot = xamlRoot
-    dialog.requestedTheme = App.context.theme.elementTheme
+    dialog.requestedTheme = App.context.isThemeDark ? .dark : .light
     Task {
         if (try? await dialog.showAsync().get()) == .primary {
             onPrimary()
