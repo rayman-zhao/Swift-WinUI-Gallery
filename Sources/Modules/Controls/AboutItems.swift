@@ -15,8 +15,10 @@ private let swiftToolchainVersion = "6.4.2"
 /// 设置页 About 卡展开区的条目，对应上游的克隆仓库、反馈、依赖与引用、法律四张卡。
 func makeAboutItems() -> [SettingsCard] {
     let cloneCommand = "git clone \(repositoryURL.absoluteString)"
+    // 同上游：命令是卡片的描述，放在标题下方。
     let cloneCard = SettingsCard(
-        header: tr("To clone this repository"), content: commandText(cloneCommand), actionIcon: glyph("\u{E8C8}"))
+        header: tr("To clone this repository"), description: commandText(cloneCommand),
+        actionIcon: glyph("\u{E8C8}"))
     cloneCard.isClickEnabled = true
     cloneCard.click.addHandler { _, _ in
         let package = DataPackage()
