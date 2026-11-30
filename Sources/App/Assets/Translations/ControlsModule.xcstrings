@@ -256,6 +256,23 @@
         }
       }
     },
+    "Controls provide audible feedback" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Controls provide audible feedback"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "控件提供声音反馈"
+          }
+        }
+      }
+    },
     "Copy link" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -286,6 +303,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "日期和时间"
+          }
+        }
+      }
+    },
+    "Dependencies & references" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dependencies & references"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "依赖与引用"
           }
         }
       }
@@ -341,6 +375,23 @@
         }
       }
     },
+    "Enable Spatial Audio" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enable Spatial Audio"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "启用空间音频"
+          }
+        }
+      }
+    },
     "Favorite sample" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -354,6 +405,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "收藏示例"
+          }
+        }
+      }
+    },
+    "File a bug or request new sample" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File a bug or request new sample"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "报告问题或申请新示例"
           }
         }
       }
@@ -409,6 +477,23 @@
         }
       }
     },
+    "Learn more about enabling sounds in your app" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Learn more about enabling sounds in your app"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "了解有关在应用中启用声音的详细信息"
+          }
+        }
+      }
+    },
     "Manage samples" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -460,6 +545,23 @@
         }
       }
     },
+    "MIT License" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MIT License"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MIT 许可证"
+          }
+        }
+      }
+    },
     "Motion" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -507,6 +609,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "导航"
+          }
+        }
+      }
+    },
+    "Privacy & licenses" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy & licenses"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐私与许可"
+          }
+        }
+      }
+    },
+    "Privacy policy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy policy"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "隐私策略"
           }
         }
       }
@@ -626,6 +762,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Shell"
+          }
+        }
+      }
+    },
+    "Sound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sound"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "声音"
           }
         }
       }
@@ -783,6 +936,23 @@
         }
       }
     },
+    "Third-party notices" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Third-party notices"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第三方许可声明"
+          }
+        }
+      }
+    },
     "This will remove all samples from your recent history." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -813,6 +983,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "这会取消收藏所有示例。"
+          }
+        }
+      }
+    },
+    "To clone this repository" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To clone this repository"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "克隆此仓库"
           }
         }
       }

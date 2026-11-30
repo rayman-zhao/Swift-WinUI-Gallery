@@ -18,23 +18,6 @@
         }
       }
     },
-    "Dependencies & references" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dependencies & references"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "依赖与引用"
-          }
-        }
-      }
-    },
     "copyright" : {
       "extractionState" : "manual",
       "localizations" : {

@@ -44,4 +44,6 @@ project, not affiliated with, endorsed or sponsored by Microsoft. *WinUI* and *W
 Corporation, *Swift* and the Swift logo are trademarks of Apple Inc.; they are used here only to name the
 technologies this project builds on. The app icon combines the WinUI Gallery icon, Copyright (c) Microsoft
 Corporation and released under the MIT License, with the Swift logo. The control tile images and the home page
-artwork are also taken from WinUI Gallery.
+artwork are also taken from WinUI Gallery. The privacy policy is in [docs/privacy-policy.md](docs/privacy-policy.md),
+and the components the app is built on, with their licenses, are listed in
+[docs/third-party-notices.md](docs/third-party-notices.md).

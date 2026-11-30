@@ -28,8 +28,12 @@ public final class ControlsModule: @MainActor Module {
         return items
     }
 
-    public func settingsGroup() -> SettingsGroup? {
-        makeBehaviorSettings()
+    public func settingsGroup(in context: WindowContext) -> SettingsGroup? {
+        makeBehaviorSettings(context: context)
+    }
+
+    public func aboutItems(in _: WindowContext) -> [SettingsCard] {
+        makeAboutItems()
     }
 
     public func navigationDidRequest(for url: URL, in context: WindowContext) -> RsUI.Page? {
