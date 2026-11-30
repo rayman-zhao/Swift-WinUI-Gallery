@@ -17,6 +17,9 @@ public final class ControlsModule: @MainActor Module {
     public init() {}
 
     public func navigationViewMenuItems(in context: WindowContext) -> [NavigationViewItemBase] {
+        // RsUI 不保存导航样式，每个窗口构建导航菜单时套用一次。
+        context.navigationStyle = NavigationSettings.current
+
         var items: [NavigationViewItemBase] = groupItems(showsInAll: false)
 
         let header = NavigationViewItemHeader()

@@ -2,7 +2,7 @@ import RsUI
 import WinUI
 
 /// 设置页的 Behavior 组，对应上游设置页 "Appearance & behavior" 一节里除主题以外的部分（主题在 RsUI 的外观组里）。
-/// TODO: 上游这一节还有 Navigation style（Left / Top）没做：RsUI 外壳只有左侧窗格。
+/// 上游这一节只有 Navigation style；导航按钮是我们加的第二项——上游标题栏只有后退，用的是 TitleBar 自带的那个。
 func makeBehaviorSettings(context: WindowContext) -> SettingsGroup {
     let clearRecents = makeClearButton(
         "Clear recents", isEnabled: !RecentlyVisited.current.ids.isEmpty,
@@ -27,7 +27,59 @@ func makeBehaviorSettings(context: WindowContext) -> SettingsGroup {
     let manageSamples = SettingsCard(
         headerIconGlyph: "\u{E8A9}", header: tr("Manage samples"),
         description: tr("Clear your recent or favorite samples"), content: buttons)
-    return SettingsGroup(title: tr("Behavior"), cards: [makeSoundSettings(context: context), manageSamples], isExpandable: false)
+    let style = NavigationSettings.current
+    let cards: [UIElement] = [
+        makeStyleChoiceCard(
+            glyph: "\u{F594}", header: "Navigation style", choices: ["Left", "Top"],
+            index: style.orientation == .top ? 1 : 0
+        ) { index in
+            var style = NavigationSettings.current
+            style.orientation = index == 1 ? .top : .left
+            applyStyle(style, context)
+        },
+        makeStyleChoiceCard(
+            glyph: "\u{E72B}", header: "Navigation buttons", choices: ["Back", "Back and Forward"],
+            index: style.buttons == .backAndForward ? 1 : 0
+        ) { index in
+            var style = NavigationSettings.current
+            style.buttons = index == 1 ? .backAndForward : .back
+            applyStyle(style, context)
+        },
+        makeSoundSettings(context: context), manageSamples,
+    ]
+    return SettingsGroup(title: tr("Behavior"), cards: cards, isExpandable: false)
+}
+
+/// 导航样式的两个下拉卡片：header、选项都是字符串表的 key；选中项变化时回调新的下标。
+private func makeStyleChoiceCard(
+    glyph: String, header: String, choices: [String], index: Int, onPick: @escaping @MainActor (Int) -> Void
+) -> SettingsCard {
+    let combo = ComboBox()
+    // 与 RsUI 设置页外观组的两个下拉框同尺寸。
+    combo.minWidth = 160
+    combo.maxWidth = 220
+    combo.fontSize = 14
+    combo.padding = Thickness(left: 12, top: 6, right: 12, bottom: 6)
+    for choice in choices {
+        let item = ComboBoxItem()
+        item.content = tr(choice)
+        combo.items.append(item)
+    }
+    combo.selectedIndex = Int32(index)
+    // ComboBox 无可见文字标签，给 UIA 一个与卡片标题一致的自动化名称。
+    try? AutomationProperties.setName(combo, tr(header))
+    combo.selectionChanged.addHandler { sender, _ in
+        let index = Int((sender as? ComboBox)?.selectedIndex ?? -1)
+        guard index >= 0 else { return }
+        onPick(index)
+    }
+    return SettingsCard(headerIconGlyph: glyph, header: tr(header), content: combo)
+}
+
+/// 样式只套用到当前窗口；每个窗口构建导航菜单时也会套用保存的值（ControlsModule.navigationViewMenuItems）。
+private func applyStyle(_ style: NavigationViewStyle, _ context: WindowContext) {
+    NavigationSettings.save(style)
+    context.navigationStyle = style
 }
 
 /// 上游的 Sound 卡片：ElementSoundPlayer.State 是进程级开关，打开后全部 WinUI 内置控件在交互时自动播放系统音效。
