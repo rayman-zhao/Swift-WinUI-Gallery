@@ -1,0 +1,57 @@
+import Foundation
+import RsUI
+import WinUI
+
+/// 一个示例，对应上游的 ControlExample：标题、演示区、可选的输出与选项栏，以及 Source code 展开显示的源码。
+/// 源码是手写的教学片段，同上游的 .txt 文件；XAML 示例的 XAML 例外，它与演示区是同一份文本。
+/// TODO: 上游的 Substitutions 让显示的源码随选项变化（CalendarView 的 SelectionMode 等）；这里的源码是静态的。
+public struct ControlExample {
+    let header: String
+    let example: UIElement
+    let output: UIElement?
+    let options: UIElement?
+    /// 有源码的语言才有标签页。约定 Swift 片段里 root 是 XAML 的根元素，需要时首行写明它由 XamlReader.load 加载。
+    let xaml: String?
+    let swift: String?
+
+    /// XAML 示例：xaml 既显示又经 XamlReader 加载成演示区，显示的和运行的是同一份文本。
+    /// 根元素缺默认命名空间时补上（XamlReader 要求），显示的也是补全后的文本；wire 在加载后接上事件，
+    /// 它抛出的错误是示例写错了，致命退出（同 requireXaml）。
+    public init(
+        header: String, xaml: String, swift: String? = nil, output: UIElement? = nil, options: UIElement? = nil,
+        wire: (@MainActor (FrameworkElement) throws -> Void)? = nil
+    ) {
+        let xaml = Self.withDefaultNamespace(xaml)
+        let root: FrameworkElement = App.context.requireXaml(withString: xaml)
+        do {
+            try wire?(root)
+        } catch {
+            fatalError("ControlExample: wiring failed with error: \(error)")
+        }
+        self.header = header
+        self.example = root
+        self.output = output
+        self.options = options
+        self.xaml = xaml
+        self.swift = swift
+    }
+
+    /// 纯代码示例：make 构建演示区，swift 是它的简化片段。
+    public init(
+        header: String, swift: String, output: UIElement? = nil, options: UIElement? = nil,
+        make: @MainActor () -> UIElement
+    ) {
+        self.header = header
+        self.example = make()
+        self.output = output
+        self.options = options
+        self.xaml = nil
+        self.swift = swift
+    }
+
+    private static func withDefaultNamespace(_ xaml: String) -> String {
+        guard !xaml.contains(#"xmlns=""#), let open = xaml.firstIndex(of: "<") else { return xaml }
+        let nameEnd = xaml[open...].dropFirst().prefix(while: \.isLetter).endIndex
+        return xaml[..<nameEnd] + #" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation""# + xaml[nameEnd...]
+    }
+}

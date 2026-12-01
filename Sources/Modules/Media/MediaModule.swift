@@ -22,7 +22,7 @@ public final class MediaModule: @MainActor Module {
                         (title: "Lottie Windows - GitHub", url: "https://github.com/CommunityToolkit/Lottie-Windows"),
                     ],
                     sourcePath: "/AnimatedVisualPlayer",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "CaptureElementPreview",
@@ -33,7 +33,7 @@ public final class MediaModule: @MainActor Module {
                         (title: "Camera preview in WinUI 3", url: "https://learn.microsoft.com/windows/apps/develop/camera/camera-quickstart-winui3"),
                     ],
                     isNew: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Image",
@@ -44,7 +44,7 @@ public final class MediaModule: @MainActor Module {
                         (title: "Image - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.image"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/images-imagebrushes"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "MapControl",
@@ -55,7 +55,7 @@ public final class MediaModule: @MainActor Module {
                         (title: "MapControl - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/map-control"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "MediaPlayerElement",
@@ -67,7 +67,7 @@ public final class MediaModule: @MainActor Module {
                         (title: "Media Playback", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/media-playback"),
                     ],
                     sourcePath: "/CommonStyles/MediaTransportControls_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "PersonPicture",
@@ -79,7 +79,7 @@ public final class MediaModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/person-picture"),
                     ],
                     sourcePath: "/PersonPicture",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Sound",
@@ -89,7 +89,7 @@ public final class MediaModule: @MainActor Module {
                         (title: "Sound - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.elementsoundplayer"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/sound"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "WebView2",
@@ -104,7 +104,7 @@ public final class MediaModule: @MainActor Module {
                         (title: "Examples", url: "https://github.com/MicrosoftEdge/WebView2Samples"),
                     ],
                     sourcePath: "/WebView2",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
             ],
             to: .media, table: "MediaModule")

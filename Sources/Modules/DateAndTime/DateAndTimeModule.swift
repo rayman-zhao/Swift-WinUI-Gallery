@@ -2,6 +2,10 @@ import ControlsModule
 import RsUI
 import WinUI
 
+func tr(_ keyAndValue: String) -> String {
+    App.context.tr(keyAndValue, table: "DateAndTimeModule")
+}
+
 public final class DateAndTimeModule: @MainActor Module {
     public let id = "dateandtime"
 
@@ -14,11 +18,15 @@ public final class DateAndTimeModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Control"],
                     docs: [
-                        (title: "CalendarDatePicker - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.calendardatepicker"),
+                        (
+                            title: "CalendarDatePicker - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.calendardatepicker"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/calendar-date-picker"),
                     ],
                     sourcePath: "/CommonStyles/CalendarDatePicker_themeresources.xaml",
-                    sample: { Grid() },
+                    sampleSource: "Samples/CalendarDatePickerSample.swift",
+                    examples: CalendarDatePickerSample.examples
                 ),
                 ControlItem(
                     id: "CalendarView",
@@ -26,11 +34,15 @@ public final class DateAndTimeModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Control"],
                     docs: [
-                        (title: "CalendarView - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.calendarview"),
+                        (
+                            title: "CalendarView - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.calendarview"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/calendar-view"),
                     ],
                     sourcePath: "/CommonStyles/CalendarView_themeresources.xaml",
-                    sample: { Grid() },
+                    sampleSource: "Samples/CalendarViewSample.swift",
+                    examples: CalendarViewSample.examples
                 ),
                 ControlItem(
                     id: "DatePicker",
@@ -42,7 +54,8 @@ public final class DateAndTimeModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/date-picker"),
                     ],
                     sourcePath: "/CommonStyles/DatePicker_themeresources.xaml",
-                    sample: { Grid() },
+                    sampleSource: "Samples/DatePickerSample.swift",
+                    examples: DatePickerSample.examples
                 ),
                 ControlItem(
                     id: "TimePicker",
@@ -54,7 +67,8 @@ public final class DateAndTimeModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/time-picker"),
                     ],
                     sourcePath: "/CommonStyles/TimePicker_themeresources.xaml",
-                    sample: { Grid() },
+                    sampleSource: "Samples/TimePickerSample.swift",
+                    examples: TimePickerSample.examples
                 ),
             ],
             to: .dateAndTime, table: "DateAndTimeModule")

@@ -17,7 +17,7 @@ public final class DesignModule: @MainActor Module {
                         (title: "Windows UI Kit (Figma)", url: "https://aka.ms/WinUI/3.0-figma-toolkit"),
                         (title: "WinUI Theme Resources (GitHub)", url: "https://github.com/microsoft/microsoft-ui-xaml/blob/main/controls/dev/CommonStyles/Common_themeresources_any.xaml"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Geometry",
@@ -27,7 +27,7 @@ public final class DesignModule: @MainActor Module {
                         (title: "Geometry in Windows 11", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/geometry"),
                         (title: "WinUI Theme Resources (GitHub)", url: "https://github.com/microsoft/microsoft-ui-xaml/blob/main/controls/dev/CommonStyles/Common_themeresources_any.xaml"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Iconography",
@@ -39,7 +39,7 @@ public final class DesignModule: @MainActor Module {
                         (title: "Segoe MDL2 Assets font", url: "https://learn.microsoft.com/windows/apps/design/iconography/segoe-ui-symbol-font"),
                     ],
                     isUpdated: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Spacing",
@@ -48,7 +48,7 @@ public final class DesignModule: @MainActor Module {
                     docs: [
                         (title: "Content design basics", url: "https://learn.microsoft.com/windows/apps/design/basics/content-basics"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Typography",
@@ -59,7 +59,7 @@ public final class DesignModule: @MainActor Module {
                         (title: "XAML theme resources", url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-theme-resources#the-xaml-type-ramp"),
                     ],
                     sourcePath: "/CommonStyles/TextBlock_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
             ],
             to: .design, table: "DesignModule")

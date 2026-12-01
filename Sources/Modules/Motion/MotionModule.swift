@@ -17,7 +17,7 @@ public final class MotionModule: @MainActor Module {
                         (title: "Composition Animation - API", url: "https://learn.microsoft.com/windows/apps/develop/composition/visual-layer"),
                         (title: "Guidelines - Xaml Property Animations", url: "https://learn.microsoft.com/windows/apps/develop/motion/xaml-property-animations"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Composition",
@@ -30,7 +30,7 @@ public final class MotionModule: @MainActor Module {
                         (title: "Visual - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.composition.visual"),
                     ],
                     isNew: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "ConnectedAnimation",
@@ -43,7 +43,7 @@ public final class MotionModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/motion/connected-animation"),
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "EasingFunction",
@@ -54,7 +54,7 @@ public final class MotionModule: @MainActor Module {
                         (title: "Timing and Easing", url: "https://learn.microsoft.com/windows/apps/design/motion/timing-and-easing"),
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "ImplicitTransition",
@@ -65,7 +65,7 @@ public final class MotionModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/motion/motion-in-practice#implicit-animations"),
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "PageTransition",
@@ -76,7 +76,7 @@ public final class MotionModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/motion/page-transitions"),
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "ThemeTransition",
@@ -87,7 +87,7 @@ public final class MotionModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/motion/xaml-animation#animations-available-in-the-library"),
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "ParallaxView",
@@ -99,7 +99,7 @@ public final class MotionModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/motion/parallax"),
                     ],
                     sourcePath: "/ParallaxView",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
             ],
             to: .motion, table: "MotionModule")

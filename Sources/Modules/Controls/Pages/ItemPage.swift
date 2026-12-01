@@ -1,11 +1,12 @@
 import RsUI
 import WinUI
 
-/// 单个条目的页面：页头、描述加示例，示例视图由条目登记的构造闭包给出。
+/// 单个条目的页面：页头、描述加一组示例，示例由条目登记的构造闭包给出。
 final class ItemPage: GalleryPage {
     let item: ControlItem
 
-    private var sampleHost: Border?
+    /// 各示例的演示区（makeControlExample 的 ExampleContainer），示例主题只作用于它，源码区跟随应用主题（同上游）。
+    private var exampleContainers: [Grid] = []
     /// 示例区被手动切换过的主题；nil 表示跟随应用。
     private var sampleTheme: ElementTheme?
     /// 视觉树不持有页头对象（它不是 WinUI 子类），页面自己持有，按钮的回调才找得到它。
@@ -29,33 +30,41 @@ final class ItemPage: GalleryPage {
         description.text = item.localizedDescription
         description.visibility = description.text.isEmpty ? .collapsed : .visible
 
-        let host: Border = scroll.requireElement("SampleHost")
-        host.child = item.sample()
-        if let sampleTheme {
-            host.requestedTheme = sampleTheme
+        let examples: StackPanel = scroll.requireElement("Examples")
+        exampleContainers = item.examples().map { example in
+            let view = makeControlExample(example)
+            examples.children.append(view)
+            return view.requireElement("ExampleContainer")
         }
-        sampleHost = host
+        if let sampleTheme {
+            applySampleTheme()
+        }
         return scroll
     }
 
     private func toggleSampleTheme() {
-        let isDark = sampleTheme == .dark || (sampleTheme == nil && sampleHost?.actualTheme == .dark)
+        let isDark =
+            sampleTheme == .dark
+            || (sampleTheme == nil && exampleContainers.first?.actualTheme == .dark)
         sampleTheme = isDark ? .light : .dark
-        if let sampleTheme {
-            sampleHost?.requestedTheme = sampleTheme
+        applySampleTheme()
+    }
+
+    private func applySampleTheme() {
+        guard let sampleTheme else { return }
+        for container in exampleContainers {
+            container.requestedTheme = sampleTheme
         }
     }
 }
 
-// 示例区的底色随自身主题变化（同上游 ControlExample 的显示区），页头的主题切换才看得出效果。
+// 示例之间以及与描述之间的 16 px 间距由示例自己带（同上游 ControlExample 的 Margin）。
 private let xaml = """
-<ScrollView xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-            VerticalScrollBarVisibility="Auto" VerticalScrollMode="Auto">
-    <StackPanel Name="Root" Padding="32,0,32,36" Spacing="24">
-        <TextBlock Name="Description" MaxWidth="1064" HorizontalAlignment="Left" TextWrapping="Wrap"/>
-        <Border Name="SampleHost" Padding="12" CornerRadius="8"
-                Background="{ThemeResource SolidBackgroundFillColorBaseBrush}"
-                BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" BorderThickness="1"/>
-    </StackPanel>
-</ScrollView>
-"""
+    <ScrollView xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                VerticalScrollBarVisibility="Auto" VerticalScrollMode="Auto">
+        <StackPanel Name="Root" Padding="32,0,32,36">
+            <TextBlock Name="Description" MaxWidth="1064" HorizontalAlignment="Left" Margin="0,4,24,0" TextWrapping="Wrap"/>
+            <StackPanel Name="Examples"/>
+        </StackPanel>
+    </ScrollView>
+    """

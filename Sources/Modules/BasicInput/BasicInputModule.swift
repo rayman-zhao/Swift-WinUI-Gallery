@@ -26,7 +26,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons"),
                     ],
                     sourcePath: "/CommonStyles/Button_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "DropDownButton",
@@ -47,7 +47,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons"),
                     ],
                     sourcePath: "/DropDownButton",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "HyperlinkButton",
@@ -67,7 +67,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/hyperlinks"),
                     ],
                     sourcePath: "/CommonStyles/HyperlinkButton_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "RepeatButton",
@@ -87,7 +87,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons"),
                     ],
                     sourcePath: "/CommonStyles/RepeatButton_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "ToggleButton",
@@ -107,7 +107,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons"),
                     ],
                     sourcePath: "/CommonStyles/ToggleButton_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "SplitButton",
@@ -126,7 +126,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons#create-a-split-button"),
                     ],
                     sourcePath: "/SplitButton",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "ToggleSplitButton",
@@ -146,7 +146,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons"),
                     ],
                     sourcePath: "/SplitButton",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "CheckBox",
@@ -168,7 +168,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/checkbox"),
                     ],
                     sourcePath: "/CommonStyles/CheckBox_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "ColorPicker",
@@ -180,7 +180,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/color-picker"),
                     ],
                     sourcePath: "/ColorPicker",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "ComboBox",
@@ -201,7 +201,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/combo-box"),
                     ],
                     sourcePath: "/ComboBox",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "RadioButton",
@@ -223,7 +223,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/radio-button"),
                     ],
                     sourcePath: "/CommonStyles/RadioButton_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "RatingControl",
@@ -235,7 +235,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/rating"),
                     ],
                     sourcePath: "/RatingControl",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Slider",
@@ -254,7 +254,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/slider"),
                     ],
                     sourcePath: "/CommonStyles/Slider_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "ToggleSwitch",
@@ -266,7 +266,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/toggles"),
                     ],
                     sourcePath: "/CommonStyles/ToggleSwitch_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
             ],
             to: .basicInput, table: "BasicInputModule")

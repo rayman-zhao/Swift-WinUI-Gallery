@@ -25,7 +25,7 @@ public final class DialogsAndFlyoutsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/dialogs-and-flyouts/dialogs"),
                     ],
                     sourcePath: "/CommonStyles/ContentDialog_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Flyout",
@@ -37,7 +37,7 @@ public final class DialogsAndFlyoutsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/dialogs-and-flyouts/"),
                     ],
                     sourcePath: "/CommonStyles/FlyoutPresenter_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Popup",
@@ -49,7 +49,7 @@ public final class DialogsAndFlyoutsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/dialogs-and-flyouts/popup"),
                     ],
                     isNew: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "TeachingTip",
@@ -68,7 +68,7 @@ public final class DialogsAndFlyoutsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/dialogs-and-flyouts/teaching-tip"),
                     ],
                     sourcePath: "/TeachingTip",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
             ],
             to: .dialogsAndFlyouts, table: "DialogsAndFlyoutsModule")

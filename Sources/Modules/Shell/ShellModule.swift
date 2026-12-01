@@ -20,7 +20,7 @@ public final class ShellModule: @MainActor Module {
                         (title: "Toast notifications", url: "https://learn.microsoft.com/windows/apps/develop/notifications/app-notifications/"),
                     ],
                     isNew: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "BadgeNotificationManager",
@@ -34,7 +34,7 @@ public final class ShellModule: @MainActor Module {
                         (title: "Badge notifications", url: "https://learn.microsoft.com/windows/apps/develop/notifications/badges#set-a-badge-in-a-windows-app-sdk-app"),
                     ],
                     isNew: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "JumpList",
@@ -47,7 +47,7 @@ public final class ShellModule: @MainActor Module {
                         (title: "Jump lists", url: "https://learn.microsoft.com/windows/apps/develop/windows-integration/jump-list"),
                     ],
                     isNew: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
             ],
             to: .shell, table: "ShellModule")

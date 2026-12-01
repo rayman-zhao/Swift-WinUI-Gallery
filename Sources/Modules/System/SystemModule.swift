@@ -17,7 +17,7 @@ public final class SystemModule: @MainActor Module {
                         (title: "ClipboardContentOptions - API", url: "https://learn.microsoft.com/uwp/api/windows.applicationmodel.datatransfer.clipboardcontentoptions"),
                         (title: "Copy and paste - Guide", url: "https://learn.microsoft.com/windows/apps/develop/communication/copy-and-paste"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "ContentIsland",
@@ -28,7 +28,7 @@ public final class SystemModule: @MainActor Module {
                         (title: "Content islands", url: "https://learn.microsoft.com/windows/apps/develop/composition/content-island"),
                     ],
                     isNew: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "StoragePickers",
@@ -43,7 +43,7 @@ public final class SystemModule: @MainActor Module {
                         (title: "Save a file with a picker", url: "https://learn.microsoft.com/windows/apps/develop/files/pickers-save-file"),
                     ],
                     isUpdated: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
             ],
             to: .system, table: "SystemModule")

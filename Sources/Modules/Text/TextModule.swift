@@ -25,7 +25,7 @@ public final class TextModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/auto-suggest-box"),
                     ],
                     sourcePath: "/AutoSuggestBox",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "NumberBox",
@@ -37,7 +37,7 @@ public final class TextModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/number-box"),
                     ],
                     sourcePath: "/NumberBox",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "PasswordBox",
@@ -49,7 +49,7 @@ public final class TextModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/text-controls"),
                     ],
                     sourcePath: "/CommonStyles/PasswordBox_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "RichEditBox",
@@ -62,7 +62,7 @@ public final class TextModule: @MainActor Module {
                     ],
                     sourcePath: "/CommonStyles/RichEditBox_themeresources.xaml",
                     isUpdated: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "RichTextBlock",
@@ -73,7 +73,7 @@ public final class TextModule: @MainActor Module {
                         (title: "RichTextBlock - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.richtextblock"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/text-controls"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "TextBlock",
@@ -85,7 +85,7 @@ public final class TextModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/text-controls"),
                     ],
                     sourcePath: "/CommonStyles/TextBlock_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "TextBox",
@@ -97,7 +97,7 @@ public final class TextModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/text-controls"),
                     ],
                     sourcePath: "/CommonStyles/TextBox_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
             ],
             to: .text, table: "TextModule")

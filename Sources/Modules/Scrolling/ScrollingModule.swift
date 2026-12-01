@@ -18,7 +18,7 @@ public final class ScrollingModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/annotated-scrollbar"),
                     ],
                     sourcePath: "/AnnotatedScrollBar",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "PipsPager",
@@ -30,7 +30,7 @@ public final class ScrollingModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/pipspager"),
                     ],
                     sourcePath: "/PipsPager",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "ScrollView",
@@ -42,7 +42,7 @@ public final class ScrollingModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/scroll-controls"),
                     ],
                     sourcePath: "/ScrollView",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "ScrollViewer",
@@ -61,7 +61,7 @@ public final class ScrollingModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/scroll-controls"),
                     ],
                     sourcePath: "/CommonStyles/ScrollViewer_themeresources.xaml",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "SemanticZoom",
@@ -72,7 +72,7 @@ public final class ScrollingModule: @MainActor Module {
                         (title: "SemanticZoom - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.semanticzoom"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/semantic-zoom"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
             ],
             to: .scrolling, table: "ScrollingModule")

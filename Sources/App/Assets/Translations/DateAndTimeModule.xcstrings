@@ -1,6 +1,108 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "A basic calendar view." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A basic calendar view."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基本的日历视图。"
+          }
+        }
+      }
+    },
+    "A DatePicker with day formatted and year hidden." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A DatePicker with day formatted and year hidden."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "日期带格式且隐藏年份的 DatePicker。"
+          }
+        }
+      }
+    },
+    "A simple DatePicker with a header." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple DatePicker with a header."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带标题的简单 DatePicker。"
+          }
+        }
+      }
+    },
+    "A simple TimePicker that uses the clock format for the user's region." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple TimePicker that uses the clock format for the user's region."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用用户所在地区时钟格式的简单 TimePicker。"
+          }
+        }
+      }
+    },
+    "A TimePicker with a header and minute increments specified." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A TimePicker with a header and minute increments specified."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带标题并指定分钟增量的 TimePicker。"
+          }
+        }
+      }
+    },
+    "CalendarDatePicker with a header and placeholder text." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CalendarDatePicker with a header and placeholder text."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带标题和占位符文本的 CalendarDatePicker。"
+          }
+        }
+      }
+    },
     "CalendarDatePicker.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -201,6 +303,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "TimePicker"
+          }
+        }
+      }
+    },
+    "Use ClockIdentifier to override the regional clock format." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use ClockIdentifier to override the regional clock format."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 ClockIdentifier 覆盖地区的时钟格式。"
           }
         }
       }

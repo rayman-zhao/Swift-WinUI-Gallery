@@ -17,7 +17,7 @@ public final class LayoutModule: @MainActor Module {
                         (title: "Border - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.border"),
                         (title: "Borders and rectangles", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/shapes#rectangle"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Canvas",
@@ -28,7 +28,7 @@ public final class LayoutModule: @MainActor Module {
                         (title: "Canvas - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.canvas"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Expander",
@@ -47,7 +47,7 @@ public final class LayoutModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/expander"),
                     ],
                     sourcePath: "/Expander",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Grid",
@@ -59,7 +59,7 @@ public final class LayoutModule: @MainActor Module {
                         (title: "Tutorial", url: "https://learn.microsoft.com/windows/apps/design/layout/grid-tutorial"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels#grid"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "RelativePanel",
@@ -70,7 +70,7 @@ public final class LayoutModule: @MainActor Module {
                         (title: "RelativePanel - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.relativepanel"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "SplitView",
@@ -82,7 +82,7 @@ public final class LayoutModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/split-view"),
                     ],
                     sourcePath: "/SplitView",
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "StackPanel",
@@ -93,7 +93,7 @@ public final class LayoutModule: @MainActor Module {
                         (title: "StackPanel - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.stackpanel"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "VariableSizedWrapGrid",
@@ -104,7 +104,7 @@ public final class LayoutModule: @MainActor Module {
                         (title: "VariableSizedWrapGrid - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.variablesizedwrapgrid"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Viewbox",
@@ -115,7 +115,7 @@ public final class LayoutModule: @MainActor Module {
                         (title: "Viewbox - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.Viewbox"),
                         (title: "Constrain a Viewbox to a scroll viewport", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/scroll-controls"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
             ],
             to: .layout, table: "LayoutModule")

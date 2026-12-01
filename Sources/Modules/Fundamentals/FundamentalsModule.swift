@@ -25,7 +25,7 @@ public final class FundamentalsModule: @MainActor Module {
                         (title: "XAML theme resources", url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-theme-resources"),
                     ],
                     isNew: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "XamlStyles",
@@ -38,7 +38,7 @@ public final class FundamentalsModule: @MainActor Module {
                         (title: "XAML styles", url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-styles"),
                     ],
                     isNew: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Binding",
@@ -60,7 +60,7 @@ public final class FundamentalsModule: @MainActor Module {
                         (title: "IValueConverter Interface - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.ivalueconverter"),
                     ],
                     isNew: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "Templates",
@@ -81,7 +81,7 @@ public final class FundamentalsModule: @MainActor Module {
                         (title: "ItemsPanelTemplate - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspaneltemplate"),
                     ],
                     isNew: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "CustomUserControls",
@@ -95,7 +95,7 @@ public final class FundamentalsModule: @MainActor Module {
                         (title: "UserControl - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.usercontrol"),
                     ],
                     isNew: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "CustomXamlConditionals",
@@ -107,7 +107,7 @@ public final class FundamentalsModule: @MainActor Module {
                         (title: "Create custom XAML conditions", url: "https://learn.microsoft.com/windows/apps/develop/testing/conditional-xaml#create-custom-conditions"),
                     ],
                     isNew: true,
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
                 ControlItem(
                     id: "ScratchPad",
@@ -115,7 +115,7 @@ public final class FundamentalsModule: @MainActor Module {
                     docs: [
                         (title: "XamlReader - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.markup.xamlreader"),
                     ],
-                    sample: { Grid() },
+                    examples: { [] },
                 ),
             ],
             to: .fundamentals, table: "FundamentalsModule")
