@@ -698,6 +698,23 @@
         }
       }
     },
+    "No results found for “%@”" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No results found for “%@”"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未找到与“%@”相关的结果"
+          }
+        }
+      }
+    },
     "Privacy & licenses" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -830,6 +847,74 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "滚动"
+          }
+        }
+      }
+    },
+    "Search by concept, for example, Data binding." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search by concept, for example, Data binding."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按概念搜索，例如 Data binding。"
+          }
+        }
+      }
+    },
+    "Search by keyword, for example, Animation." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search by keyword, for example, Animation."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按关键字搜索，例如 Animation。"
+          }
+        }
+      }
+    },
+    "Search by sample name, for example, Button." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search by sample name, for example, Button."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按示例名称搜索，例如 Button。"
+          }
+        }
+      }
+    },
+    "Search tips" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search tips"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "搜索提示"
           }
         }
       }
@@ -1119,6 +1204,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "顶部"
+          }
+        }
+      }
+    },
+    "Try a different search term or browse the samples below." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try a different search term or browse the samples below."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请尝试其他搜索词，或浏览下面的示例。"
+          }
+        }
+      }
+    },
+    "View all samples" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View all samples"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "查看全部示例"
           }
         }
       }

@@ -39,6 +39,24 @@ public final class ControlsModule: @MainActor Module {
         makeAboutItems()
     }
 
+    // 结果页由 RsUI 持有，这里只给数据：分组就是控件分组，磁贴字段取自条目。
+
+    public func searchSuggestions(for query: String, in context: WindowContext) -> [SearchResult] {
+        ControlSearch.suggestions(for: query).map(\.searchResult)
+    }
+
+    public func searchResults(for query: String, in context: WindowContext) async -> [SearchResultGroup] {
+        ControlSearch.results(for: query).map { group, items in
+            SearchResultGroup(title: group.localizedTitle, results: items.map(\.searchResult))
+        }
+    }
+
+    public func searchEmptyView(for query: String, in context: WindowContext) -> SearchEmptyView? {
+        // 只有一个模块给出说明时，RsUI 结果页直接显示它、不显示标签栏，和上游的无结果页一致。
+        SearchEmptyView(
+            title: tr("Controls"), content: makeSearchEmptyView(query: query, context: context))
+    }
+
     public func navigationDidRequest(for url: URL, in context: WindowContext) -> RsUI.Page? {
         guard url.host == controlsHost else { return nil }
 
