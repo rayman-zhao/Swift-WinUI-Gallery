@@ -8,6 +8,10 @@ let GUILinkerSettings: [LinkerSetting] = [
     // for debug/release
     .unsafeFlags(["-Xlinker", "/ENTRY:mainCRTStartup"], .when(configuration: .release)),
     .unsafeFlags(["-Xlinker", "Sources/App/Assets/RC/App.res"]),
+    // Debug 嵌入 supportedOS 声明（输入法需要，见清单文件）；Release 由随包外置的 exe.manifest 负责
+    .unsafeFlags(
+        ["-Xlinker", "/MANIFEST:EMBED", "-Xlinker", "/MANIFESTINPUT:Sources/App/Assets/RC/App.debug.manifest"],
+        .when(configuration: .debug)),
 ]
 
 // 模块目标默认 MainActor 隔离。App 入口不设：defaultIsolation 会为继承的 nonisolated

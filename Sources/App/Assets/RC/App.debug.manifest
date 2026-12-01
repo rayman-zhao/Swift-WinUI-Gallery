@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <!-- 没有 supportedOS 声明的进程按旧版兼容上下文运行，WinUI 文本框里输入法的组串提交不上去（空格不转中文）。
+       Debug 嵌入这份不带 DPI 的清单：swift-windowsappsdk 在 DEBUG 下用 API 设 DPI，清单已设过会让它 E_ACCESSDENY；
+       Release 则用 MSIX/runtimes/SwiftWinUIGallery.exe.manifest（DPI + supportedOS，随包外置）。 -->
+  <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">
+    <application>
+      <supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}" />
+    </application>
+  </compatibility>
+</assembly>
