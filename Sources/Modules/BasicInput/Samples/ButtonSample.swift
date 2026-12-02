@@ -16,8 +16,10 @@ enum ButtonSample {
                     <StackPanel
                         Orientation="Horizontal"
                         Spacing="16">
-                        <Button Style="{StaticResource AccentButtonStyle}" Content="Accent style button"/>
-                        <Button Style="{StaticResource SubtleButtonStyle}" Content="Subtle style button"/>
+                        <Button Style="{StaticResource AccentButtonStyle}" Content="Accent style button"
+                            AutomationProperties.Name="Accent style"/>
+                        <Button Style="{StaticResource SubtleButtonStyle}" Content="Subtle style button"
+                            AutomationProperties.Name="Subtle style"/>
                     </StackPanel>
                     """),
             ControlExample(
@@ -93,9 +95,10 @@ enum ButtonSample {
             xaml: """
                 <Button
                     Name="Button2"
+                    AutomationProperties.Name="Pie"
                     Width="50"
                     Height="50">
-                    <Image Name="Button2Image"/>
+                    <Image Name="Button2Image" AutomationProperties.Name="Slice"/>
                 </Button>
                 """,
             swift: #"""

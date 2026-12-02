@@ -127,6 +127,7 @@ enum SplitButtonSample {
                                         <Setter Property="MinWidth" Value="0"/>
                                         <Setter Property="MinHeight" Value="0"/>
                                         <Setter Property="Margin" Value="6"/>
+                                        <Setter Property="CornerRadius" Value="{StaticResource ControlCornerRadius}"/>
                                     </Style>
                                     <Style TargetType="Rectangle">
                                         <Setter Property="Width" Value="32"/>

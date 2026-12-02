@@ -10,7 +10,7 @@ enum DropDownButtonSample {
                 xaml: """
                     <DropDownButton Content="Email">
                         <DropDownButton.Flyout>
-                            <MenuFlyout Placement="Bottom">
+                            <MenuFlyout Placement="BottomEdgeAlignedLeft">
                                 <MenuFlyoutItem Text="Send"/>
                                 <MenuFlyoutItem Text="Reply"/>
                                 <MenuFlyoutItem Text="Reply All"/>
@@ -26,7 +26,7 @@ enum DropDownButtonSample {
                             <FontIcon Glyph="&#xE715;"/>
                         </DropDownButton.Content>
                         <DropDownButton.Flyout>
-                            <MenuFlyout Placement="Bottom">
+                            <MenuFlyout Placement="BottomEdgeAlignedLeft">
                                 <MenuFlyoutItem Text="Send">
                                     <MenuFlyoutItem.Icon>
                                         <FontIcon Glyph="&#xE725;"/>

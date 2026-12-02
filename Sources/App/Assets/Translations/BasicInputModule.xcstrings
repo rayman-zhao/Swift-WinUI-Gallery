@@ -1,6 +1,40 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "A 2-state CheckBox." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A 2-state CheckBox."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "两态 CheckBox。"
+          }
+        }
+      }
+    },
+    "A 3-state CheckBox." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A 3-state CheckBox."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "三态 CheckBox。"
+          }
+        }
+      }
+    },
     "A Button with graphical content." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -14,6 +48,57 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "带图形内容的 Button。"
+          }
+        }
+      }
+    },
+    "A ComboBox with items defined inline and its width set." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A ComboBox with items defined inline and its width set."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内联定义选项并设置了宽度的 ComboBox。"
+          }
+        }
+      }
+    },
+    "A ComboBox with its ItemsSource set." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A ComboBox with its ItemsSource set."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设置了 ItemsSource 的 ComboBox。"
+          }
+        }
+      }
+    },
+    "A group of RadioButton controls in a RadioButtons group." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A group of RadioButton controls in a RadioButtons group."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RadioButtons 组里的一组 RadioButton。"
           }
         }
       }
@@ -69,6 +154,23 @@
         }
       }
     },
+    "A simple RatingControl" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple RatingControl"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "简单的 RatingControl"
+          }
+        }
+      }
+    },
     "A simple RepeatButton with text content." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -86,6 +188,23 @@
         }
       }
     },
+    "A simple Slider." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple Slider."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "简单的 Slider。"
+          }
+        }
+      }
+    },
     "A simple ToggleButton with text content." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -99,6 +218,57 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "带文本内容的简单 ToggleButton。"
+          }
+        }
+      }
+    },
+    "A simple ToggleSwitch." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple ToggleSwitch."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "简单的 ToggleSwitch。"
+          }
+        }
+      }
+    },
+    "A Slider with range and steps specified." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Slider with range and steps specified."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "指定了范围和步长的 Slider。"
+          }
+        }
+      }
+    },
+    "A Slider with tick marks." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Slider with tick marks."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带刻度线的 Slider。"
           }
         }
       }
@@ -133,6 +303,57 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "带文本的 SplitButton"
+          }
+        }
+      }
+    },
+    "A ToggleSwitch with custom header and content." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A ToggleSwitch with custom header and content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带自定义标题和内容的 ToggleSwitch。"
+          }
+        }
+      }
+    },
+    "A vertical slider with range and tick marks specified." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A vertical slider with range and tick marks specified."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "指定了范围和刻度线的竖向 Slider。"
+          }
+        }
+      }
+    },
+    "An editable ComboBox." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An editable ComboBox."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可编辑的 ComboBox。"
           }
         }
       }
@@ -252,6 +473,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "CheckBox"
+          }
+        }
+      }
+    },
+    "ColorPicker Properties." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ColorPicker Properties."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ColorPicker 的属性。"
           }
         }
       }
@@ -473,6 +711,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "HyperlinkButton"
+          }
+        }
+      }
+    },
+    "PlaceholderValue of RatingControl" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PlaceholderValue of RatingControl"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RatingControl 的 PlaceholderValue"
           }
         }
       }
@@ -898,6 +1153,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ToggleSwitch"
+          }
+        }
+      }
+    },
+    "Two RadioButtons controls with strings as options." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Two RadioButtons controls with strings as options."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "两个以字符串为选项的 RadioButtons 控件。"
+          }
+        }
+      }
+    },
+    "Using a 3-state CheckBox." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Using a 3-state CheckBox."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "三态 CheckBox 的用法。"
           }
         }
       }

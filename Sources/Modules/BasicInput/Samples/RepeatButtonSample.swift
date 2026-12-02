@@ -19,7 +19,8 @@ enum RepeatButtonSample {
             xaml: """
                 <StackPanel Orientation="Horizontal">
                     <RepeatButton Name="Repeat1" Content="Click and hold"/>
-                    <TextBlock Name="ClickCount" Margin="8,0,0,0" VerticalAlignment="Center"/>
+                    <TextBlock Name="ClickCount" Margin="8,0,0,0" VerticalAlignment="Center"
+                               AutomationProperties.LiveSetting="Polite" AutomationProperties.Name="Control output"/>
                 </StackPanel>
                 """,
             swift: """
