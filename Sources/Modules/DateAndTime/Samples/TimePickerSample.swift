@@ -1,11 +1,12 @@
 import ControlsModule
+import RsUI
 import UWP
 import WinUI
 import WindowsFoundation
 
 /// TimePicker 的示例，对应上游 Samples/TimePicker/TimePickerPage.xaml。
 enum TimePickerSample {
-    static func examples() -> [ControlExample] {
+    static func examples(_ context: WindowContext) -> [ControlExample] {
         [
             ControlExample(
                 header: tr("A simple TimePicker that uses the clock format for the user's region."),

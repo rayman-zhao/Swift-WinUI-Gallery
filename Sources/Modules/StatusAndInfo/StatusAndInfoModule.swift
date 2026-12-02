@@ -18,7 +18,7 @@ public final class StatusAndInfoModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/info-badge"),
                     ],
                     sourcePath: "/InfoBadge",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "InfoBar",
@@ -30,7 +30,7 @@ public final class StatusAndInfoModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/infobar"),
                     ],
                     sourcePath: "/InfoBar",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "ProgressBar",
@@ -49,7 +49,7 @@ public final class StatusAndInfoModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/progress-controls"),
                     ],
                     sourcePath: "/ProgressBar",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "ProgressRing",
@@ -61,7 +61,7 @@ public final class StatusAndInfoModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/progress-controls"),
                     ],
                     sourcePath: "/ProgressRing",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "ToolTip",
@@ -80,7 +80,7 @@ public final class StatusAndInfoModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/tooltips"),
                     ],
                     sourcePath: "/CommonStyles/ToolTip_themeresources.xaml",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
             ],
             to: .statusAndInfo, table: "StatusAndInfoModule")

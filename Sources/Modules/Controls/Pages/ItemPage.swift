@@ -31,7 +31,9 @@ final class ItemPage: GalleryPage {
         description.visibility = description.text.isEmpty ? .collapsed : .visible
 
         let examples: StackPanel = scroll.requireElement("Examples")
-        exampleContainers = item.examples().map { example in
+        // 框架在构建视图前投递 WindowContext；示例靠它导航、弹对话框。
+        guard let context else { return scroll }
+        exampleContainers = item.examples(context).map { example in
             let view = makeControlExample(example)
             examples.children.append(view)
             return view.requireElement("ExampleContainer")

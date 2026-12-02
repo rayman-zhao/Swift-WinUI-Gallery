@@ -31,7 +31,7 @@ public final class MenusAndToolbarsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/command-bar"),
                     ],
                     sourcePath: "/CommonStyles/AppBarButton_themeresources.xaml",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "AppBarSeparator",
@@ -43,7 +43,7 @@ public final class MenusAndToolbarsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/command-bar"),
                     ],
                     sourcePath: "/CommonStyles/AppBarSeparator_themeresources.xaml",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "AppBarToggleButton",
@@ -68,7 +68,7 @@ public final class MenusAndToolbarsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/command-bar"),
                     ],
                     sourcePath: "/CommonStyles/AppBarToggleButton_themeresources.xaml",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "CommandBar",
@@ -88,7 +88,7 @@ public final class MenusAndToolbarsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/command-bar"),
                     ],
                     sourcePath: "/CommonStyles/CommandBar_themeresources.xaml",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "CommandBarFlyout",
@@ -100,7 +100,7 @@ public final class MenusAndToolbarsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/command-bar-flyout"),
                     ],
                     sourcePath: "/MenuBar",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "MenuBar",
@@ -112,7 +112,7 @@ public final class MenusAndToolbarsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/menus"),
                     ],
                     sourcePath: "/MenuBar",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "MenuFlyout",
@@ -131,7 +131,7 @@ public final class MenusAndToolbarsModule: @MainActor Module {
                         (title: "Add a split menu item", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/menus#add-a-split-menu-item"),
                     ],
                     sourcePath: "/CommonStyles/MenuFlyout_themeresources.xaml",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "SwipeControl",
@@ -151,7 +151,7 @@ public final class MenusAndToolbarsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/swipe"),
                         (title: "Gesture Actions", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/collection-commanding"),
                     ],
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "StandardUICommand",
@@ -163,7 +163,7 @@ public final class MenusAndToolbarsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/commanding#command-experiences-using-the-standarduicommand-class"),
                         (title: "StandardUICommand - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.standarduicommand"),
                     ],
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "XamlUICommand",
@@ -174,7 +174,7 @@ public final class MenusAndToolbarsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/commanding#command-experiences-using-the-xamluicommand-class"),
                         (title: "XamlUICommand - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand"),
                     ],
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
             ],
             to: .menusAndToolbars, table: "MenusAndToolbarsModule")

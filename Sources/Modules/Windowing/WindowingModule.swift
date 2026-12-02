@@ -24,7 +24,7 @@ public final class WindowingModule: @MainActor Module {
                         (title: "Windowing overview", url: "https://learn.microsoft.com/windows/apps/develop/ui/windowing-overview"),
                     ],
                     isNew: true,
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "AppWindowTitleBar",
@@ -36,7 +36,7 @@ public final class WindowingModule: @MainActor Module {
                         (title: "AppWindowTitleBar - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.appwindowtitlebar"),
                         (title: "Customize the title bar", url: "https://learn.microsoft.com/windows/apps/develop/title-bar"),
                     ],
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "TitleBar",
@@ -51,7 +51,7 @@ public final class WindowingModule: @MainActor Module {
                         (title: "Title bar - design guidelines", url: "https://learn.microsoft.com/windows/apps/design/basics/titlebar-design"),
                     ],
                     isUpdated: true,
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "Windowing",
@@ -77,7 +77,7 @@ public final class WindowingModule: @MainActor Module {
                         (title: "Window - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.window?view=windows-app-sdk-2.0-experimental"),
                     ],
                     isNew: true,
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
             ],
             to: .windowing, table: "WindowingModule")

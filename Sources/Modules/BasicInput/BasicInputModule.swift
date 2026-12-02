@@ -2,6 +2,10 @@ import ControlsModule
 import RsUI
 import WinUI
 
+func tr(_ keyAndValue: String) -> String {
+    App.context.tr(keyAndValue, table: "BasicInputModule")
+}
+
 public final class BasicInputModule: @MainActor Module {
     public let id = "basicinput"
 
@@ -26,7 +30,8 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons"),
                     ],
                     sourcePath: "/CommonStyles/Button_themeresources.xaml",
-                    examples: { [] },
+                    sampleSource: "Samples/ButtonSample.swift",
+                    examples: ButtonSample.examples,
                 ),
                 ControlItem(
                     id: "DropDownButton",
@@ -43,11 +48,15 @@ public final class BasicInputModule: @MainActor Module {
                         "Button",
                     ],
                     docs: [
-                        (title: "DropDownButton - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.dropdownbutton"),
+                        (
+                            title: "DropDownButton - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.dropdownbutton"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons"),
                     ],
                     sourcePath: "/DropDownButton",
-                    examples: { [] },
+                    sampleSource: "Samples/DropDownButtonSample.swift",
+                    examples: DropDownButtonSample.examples,
                 ),
                 ControlItem(
                     id: "HyperlinkButton",
@@ -63,11 +72,15 @@ public final class BasicInputModule: @MainActor Module {
                         "ButtonBase",
                     ],
                     docs: [
-                        (title: "HyperlinkButton - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hyperlinkbutton"),
+                        (
+                            title: "HyperlinkButton - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hyperlinkbutton"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/hyperlinks"),
                     ],
                     sourcePath: "/CommonStyles/HyperlinkButton_themeresources.xaml",
-                    examples: { [] },
+                    sampleSource: "Samples/HyperlinkButtonSample.swift",
+                    examples: HyperlinkButtonSample.examples,
                 ),
                 ControlItem(
                     id: "RepeatButton",
@@ -83,11 +96,15 @@ public final class BasicInputModule: @MainActor Module {
                         "ButtonBase",
                     ],
                     docs: [
-                        (title: "RepeatButton - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.primitives.repeatbutton"),
+                        (
+                            title: "RepeatButton - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.primitives.repeatbutton"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons"),
                     ],
                     sourcePath: "/CommonStyles/RepeatButton_themeresources.xaml",
-                    examples: { [] },
+                    sampleSource: "Samples/RepeatButtonSample.swift",
+                    examples: RepeatButtonSample.examples,
                 ),
                 ControlItem(
                     id: "ToggleButton",
@@ -103,11 +120,15 @@ public final class BasicInputModule: @MainActor Module {
                         "ButtonBase",
                     ],
                     docs: [
-                        (title: "ToggleButton - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.primitives.togglebutton"),
+                        (
+                            title: "ToggleButton - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.primitives.togglebutton"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons"),
                     ],
                     sourcePath: "/CommonStyles/ToggleButton_themeresources.xaml",
-                    examples: { [] },
+                    sampleSource: "Samples/ToggleButtonSample.swift",
+                    examples: ToggleButtonSample.examples,
                 ),
                 ControlItem(
                     id: "SplitButton",
@@ -122,11 +143,15 @@ public final class BasicInputModule: @MainActor Module {
                         "ContentControl",
                     ],
                     docs: [
-                        (title: "SplitButton - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.splitbutton"),
+                        (
+                            title: "SplitButton - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.splitbutton"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons#create-a-split-button"),
                     ],
                     sourcePath: "/SplitButton",
-                    examples: { [] },
+                    sampleSource: "Samples/SplitButtonSample.swift",
+                    examples: SplitButtonSample.examples,
                 ),
                 ControlItem(
                     id: "ToggleSplitButton",
@@ -142,11 +167,15 @@ public final class BasicInputModule: @MainActor Module {
                         "SplitButton",
                     ],
                     docs: [
-                        (title: "ToggleSplitButton - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.togglesplitbutton"),
+                        (
+                            title: "ToggleSplitButton - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.togglesplitbutton"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/buttons"),
                     ],
                     sourcePath: "/SplitButton",
-                    examples: { [] },
+                    sampleSource: "Samples/ToggleSplitButtonSample.swift",
+                    examples: ToggleSplitButtonSample.examples,
                 ),
                 ControlItem(
                     id: "CheckBox",
@@ -168,7 +197,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/checkbox"),
                     ],
                     sourcePath: "/CommonStyles/CheckBox_themeresources.xaml",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "ColorPicker",
@@ -176,11 +205,14 @@ public final class BasicInputModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Control"],
                     docs: [
-                        (title: "ColorPicker - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.ColorPicker"),
+                        (
+                            title: "ColorPicker - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.ColorPicker"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/color-picker"),
                     ],
                     sourcePath: "/ColorPicker",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "ComboBox",
@@ -197,11 +229,14 @@ public final class BasicInputModule: @MainActor Module {
                     ],
                     docs: [
                         (title: "ComboBox - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.combobox"),
-                        (title: "ComboBoxItem - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.comboboxitem"),
+                        (
+                            title: "ComboBoxItem - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.comboboxitem"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/combo-box"),
                     ],
                     sourcePath: "/ComboBox",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "RadioButton",
@@ -218,12 +253,18 @@ public final class BasicInputModule: @MainActor Module {
                         "ToggleButton",
                     ],
                     docs: [
-                        (title: "RadioButton - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.radiobutton"),
-                        (title: "RadioButtons - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.radiobuttons"),
+                        (
+                            title: "RadioButton - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.radiobutton"
+                        ),
+                        (
+                            title: "RadioButtons - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.radiobuttons"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/radio-button"),
                     ],
                     sourcePath: "/CommonStyles/RadioButton_themeresources.xaml",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "RatingControl",
@@ -231,11 +272,14 @@ public final class BasicInputModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Control"],
                     docs: [
-                        (title: "RatingControl - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.RatingControl"),
+                        (
+                            title: "RatingControl - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.RatingControl"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/rating"),
                     ],
                     sourcePath: "/RatingControl",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "Slider",
@@ -254,7 +298,7 @@ public final class BasicInputModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/slider"),
                     ],
                     sourcePath: "/CommonStyles/Slider_themeresources.xaml",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "ToggleSwitch",
@@ -262,11 +306,14 @@ public final class BasicInputModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Control"],
                     docs: [
-                        (title: "ToggleSwitch - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.toggleswitch"),
+                        (
+                            title: "ToggleSwitch - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.toggleswitch"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/toggles"),
                     ],
                     sourcePath: "/CommonStyles/ToggleSwitch_themeresources.xaml",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
             ],
             to: .basicInput, table: "BasicInputModule")

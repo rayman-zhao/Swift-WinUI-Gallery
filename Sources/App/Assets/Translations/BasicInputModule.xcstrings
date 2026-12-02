@@ -1,6 +1,159 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "A Button with graphical content." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Button with graphical content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带图形内容的 Button。"
+          }
+        }
+      }
+    },
+    "A hyperlink button that handles a Click event." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A hyperlink button that handles a Click event."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "处理 Click 事件的超链接按钮。"
+          }
+        }
+      }
+    },
+    "A hyperlink button that navigates to a URI." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A hyperlink button that navigates to a URI."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "导航到 URI 的超链接按钮。"
+          }
+        }
+      }
+    },
+    "A simple Button with text content." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple Button with text content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带文本内容的简单 Button。"
+          }
+        }
+      }
+    },
+    "A simple RepeatButton with text content." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple RepeatButton with text content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带文本内容的简单 RepeatButton。"
+          }
+        }
+      }
+    },
+    "A simple ToggleButton with text content." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple ToggleButton with text content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带文本内容的简单 ToggleButton。"
+          }
+        }
+      }
+    },
+    "A SplitButton controlling text color in a RichEditBox" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A SplitButton controlling text color in a RichEditBox"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 SplitButton 控制 RichEditBox 中的文本颜色"
+          }
+        }
+      }
+    },
+    "A SplitButton with text" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A SplitButton with text"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带文本的 SplitButton"
+          }
+        }
+      }
+    },
+    "Built-in styles applied to Button." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Built-in styles applied to Button."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "应用了内置样式的 Button。"
+          }
+        }
+      }
+    },
     "Button.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -201,6 +354,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ComboBox"
+          }
+        }
+      }
+    },
+    "DropDownButton with Icons" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DropDownButton with Icons"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带图标的 DropDownButton"
           }
         }
       }
@@ -460,6 +630,23 @@
         }
       }
     },
+    "Simple DropDownButton" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Simple DropDownButton"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "简单的 DropDownButton"
+          }
+        }
+      }
+    },
     "Slider.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -711,6 +898,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ToggleSwitch"
+          }
+        }
+      }
+    },
+    "Using ToggleSplitButton to control bulleted list functionality in RichEditBox" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Using ToggleSplitButton to control bulleted list functionality in RichEditBox"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 ToggleSplitButton 控制 RichEditBox 中的项目符号列表功能"
+          }
+        }
+      }
+    },
+    "Wrapping Buttons with large content" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wrapping Buttons with large content"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内容较长时 Button 的折行"
           }
         }
       }

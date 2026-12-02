@@ -26,7 +26,7 @@ public final class CollectionsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/flipview"),
                     ],
                     sourcePath: "/CommonStyles/FlipView_themeresources.xaml",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "GridView",
@@ -47,7 +47,7 @@ public final class CollectionsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/lists"),
                     ],
                     sourcePath: "/CommonStyles/GridViewItem_themeresources.xaml",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "ItemsRepeater",
@@ -61,7 +61,7 @@ public final class CollectionsModule: @MainActor Module {
                         (title: "StackLayout - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.stacklayout"),
                         (title: "UniformGridLayout - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.uniformgridlayout"),
                     ],
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "ItemsView",
@@ -74,7 +74,7 @@ public final class CollectionsModule: @MainActor Module {
                         (title: "CollectionViewSource - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Data.CollectionViewSource"),
                     ],
                     sourcePath: "/ItemsView",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "ListView",
@@ -100,7 +100,7 @@ public final class CollectionsModule: @MainActor Module {
                         (title: "Inverted Lists - Full Sample", url: "https://github.com/Microsoft/Windows-universal-samples/tree/master/Samples/XamlBottomUpList"),
                     ],
                     sourcePath: "/CommonStyles/ListViewItem_themeresources.xaml",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "PullToRefresh",
@@ -112,7 +112,7 @@ public final class CollectionsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/pull-to-refresh"),
                     ],
                     sourcePath: "/PullToRefresh",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "TreeView",
@@ -124,7 +124,7 @@ public final class CollectionsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/tree-view"),
                     ],
                     sourcePath: "/TreeView",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
             ],
             to: .collections, table: "CollectionsModule")

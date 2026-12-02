@@ -1,11 +1,12 @@
 import ControlsModule
+import RsUI
 import UWP
 import WinUI
 
 /// DatePicker 的示例，对应上游 Samples/DatePicker/DatePickerPage.xaml。
 /// 日期运算用 Windows.Globalization.Calendar：Foundation 在 Windows 上 TimeZone.current 是 GMT，拿不到系统时区。
 enum DatePickerSample {
-    static func examples() -> [ControlExample] {
+    static func examples(_ context: WindowContext) -> [ControlExample] {
         [
             ControlExample(
                 header: tr("A simple DatePicker with a header."),

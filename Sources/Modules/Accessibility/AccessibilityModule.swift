@@ -16,7 +16,7 @@ public final class AccessibilityModule: @MainActor Module {
                         (title: "Accessibility overview", url: "https://learn.microsoft.com/windows/apps/design/accessibility/accessibility-overview"),
                         (title: "Automation Properties - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.automation.automationproperties"),
                     ],
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "AccessibilityKeyboard",
@@ -31,7 +31,7 @@ public final class AccessibilityModule: @MainActor Module {
                         (title: "Focus navigation for keyboard, gamepad, remote control, and accessibility tools", url: "https://learn.microsoft.com/windows/apps/develop/input/focus-navigation"),
                         (title: "Automation Properties - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.automation.automationproperties"),
                     ],
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "AccessibilityScreenReader",
@@ -44,7 +44,7 @@ public final class AccessibilityModule: @MainActor Module {
                         (title: "Accessible text requirements", url: "https://learn.microsoft.com/windows/apps/design/accessibility/accessible-text-requirements"),
                         (title: "Complete guide to Narrator", url: "https://support.microsoft.com/windows/complete-guide-to-narrator-e4397a0d-ef4f-b386-d8ae-c172f109bdb1"),
                     ],
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
             ],
             to: .accessibility, table: "AccessibilityModule")

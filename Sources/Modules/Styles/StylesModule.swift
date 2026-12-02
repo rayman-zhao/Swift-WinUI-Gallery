@@ -18,7 +18,7 @@ public final class StylesModule: @MainActor Module {
                     ],
                     sourcePath: "/Materials/Acrylic",
                     isUpdated: true,
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "AnimatedIcon",
@@ -32,7 +32,7 @@ public final class StylesModule: @MainActor Module {
                         (title: "AnimatedVisualPlayer - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer"),
                     ],
                     sourcePath: "/AnimatedIcon",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "CompactSizing",
@@ -41,7 +41,7 @@ public final class StylesModule: @MainActor Module {
                         (title: "Compact sizing", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/compact-sizing"),
                     ],
                     isUpdated: true,
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "IconElement",
@@ -58,7 +58,7 @@ public final class StylesModule: @MainActor Module {
                         (title: "Icon Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/icons"),
                     ],
                     sourcePath: "/ImageIcon",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "Line",
@@ -69,7 +69,7 @@ public final class StylesModule: @MainActor Module {
                         (title: "Lines - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/shapes"),
                     ],
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "Shape",
@@ -80,7 +80,7 @@ public final class StylesModule: @MainActor Module {
                         (title: "Shapes - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/shapes"),
                     ],
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "RadialGradientBrush",
@@ -92,7 +92,7 @@ public final class StylesModule: @MainActor Module {
                         (title: "RadialGradientBrush - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.RadialGradientBrush"),
                         (title: "XAML brushes", url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/brushes"),
                     ],
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "SystemBackdrops",
@@ -109,7 +109,7 @@ public final class StylesModule: @MainActor Module {
                         (title: "System backdrops", url: "https://learn.microsoft.com/windows/apps/develop/ui/system-backdrops"),
                     ],
                     sourcePath: "/Materials",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "SystemBackdropElement",
@@ -129,7 +129,7 @@ public final class StylesModule: @MainActor Module {
                         (title: "Apply a system backdrop to any XAML element", url: "https://learn.microsoft.com/windows/apps/develop/ui/system-backdrops#apply-a-system-backdrop-to-any-xaml-element"),
                     ],
                     isNew: true,
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "ThemeShadow",
@@ -141,7 +141,7 @@ public final class StylesModule: @MainActor Module {
                         (title: "ThemeShadow - API", url: "https://learn.microsoft.com/en-us/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.themeshadow"),
                     ],
                     isNew: true,
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
             ],
             to: .styles, table: "StylesModule")

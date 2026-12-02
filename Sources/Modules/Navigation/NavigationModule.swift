@@ -18,7 +18,7 @@ public final class NavigationModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/breadcrumbbar"),
                     ],
                     sourcePath: "/Breadcrumb",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "NavigationView",
@@ -37,7 +37,7 @@ public final class NavigationModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/navigationview"),
                     ],
                     sourcePath: "/NavigationView",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "Pivot",
@@ -56,7 +56,7 @@ public final class NavigationModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/pivot"),
                     ],
                     sourcePath: "/CommonStyles/Pivot_themeresources.xaml",
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "SelectorBar",
@@ -71,7 +71,7 @@ public final class NavigationModule: @MainActor Module {
                     ],
                     sourcePath: "/SelectorBar/SelectorBar_themeresources.xaml",
                     isNew: true,
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
                 ControlItem(
                     id: "TabView",
@@ -85,7 +85,7 @@ public final class NavigationModule: @MainActor Module {
                     ],
                     sourcePath: "/TabView",
                     isUpdated: true,
-                    examples: { [] },
+                    examples: { _ in [] },
                 ),
             ],
             to: .navigation, table: "NavigationModule")

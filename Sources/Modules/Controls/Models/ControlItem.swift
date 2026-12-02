@@ -22,7 +22,8 @@ public struct ControlItem {
     public let isNew: Bool
     public let isUpdated: Bool
     /// 每次导航都重新调用：示例的元素只能有一个父级，同上游每次导航都是新的页面。
-    public let examples: @MainActor () -> [ControlExample]
+    /// 参数是页面的 WindowContext，示例要导航或弹对话框时用它。
+    public let examples: @MainActor (WindowContext) -> [ControlExample]
 
     /// 登记时由注册表填入：文案按 table 查表，语言切换后页面重建即得新语言。
     var table = "Localizable"
@@ -39,7 +40,7 @@ public struct ControlItem {
         sampleSource: String? = nil,
         isNew: Bool = false,
         isUpdated: Bool = false,
-        examples: @escaping @MainActor () -> [ControlExample]
+        examples: @escaping @MainActor (WindowContext) -> [ControlExample]
     ) {
         self.id = id
         self.image = image ?? id

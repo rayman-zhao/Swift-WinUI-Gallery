@@ -1,4 +1,5 @@
 import ControlsModule
+import RsUI
 import WinUI
 
 /// CalendarView 的示例，对应上游 Samples/CalendarView/CalendarViewPage.xaml：选项栏同上游，
@@ -33,7 +34,7 @@ enum CalendarViewSample {
     ]
     private static let selectionModes: [CalendarViewSelectionMode] = [.none, .single, .multiple]
 
-    static func examples() -> [ControlExample] {
+    static func examples(_ context: WindowContext) -> [ControlExample] {
         let groupLabel = CheckBox()
         groupLabel.content = "IsGroupLabelVisible"
         groupLabel.isChecked = true
