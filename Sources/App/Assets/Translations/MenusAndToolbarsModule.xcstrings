@@ -1,6 +1,329 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "A command bar with labels on the side free floating in a page" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A command bar with labels on the side free floating in a page"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "页面中自由浮动的、标签在侧边的命令栏"
+          }
+        }
+      }
+    },
+    "A MenuFlyout with cascading menus." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A MenuFlyout with cascading menus."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带级联菜单的 MenuFlyout。"
+          }
+        }
+      }
+    },
+    "A MenuFlyout with icons and Keyboard Accelerators." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A MenuFlyout with icons and Keyboard Accelerators."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带图标和键盘快捷键的 MenuFlyout。"
+          }
+        }
+      }
+    },
+    "A MenuFlyout with icons." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A MenuFlyout with icons."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带图标的 MenuFlyout。"
+          }
+        }
+      }
+    },
+    "A MenuFlyout with RadioMenuFlyoutItems" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A MenuFlyout with RadioMenuFlyoutItems"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带 RadioMenuFlyoutItem 的 MenuFlyout"
+          }
+        }
+      }
+    },
+    "A MenuFlyout with SplitMenuFlyoutItems." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A MenuFlyout with SplitMenuFlyoutItems."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带 SplitMenuFlyoutItem 的 MenuFlyout。"
+          }
+        }
+      }
+    },
+    "A MenuFlyout with ToggleMenuFlyoutItems and MenuFlyoutSeparator." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A MenuFlyout with ToggleMenuFlyoutItems and MenuFlyoutSeparator."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带 ToggleMenuFlyoutItem 和 MenuFlyoutSeparator 的 MenuFlyout。"
+          }
+        }
+      }
+    },
+    "A simple MenuBar" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple MenuBar"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "简单的 MenuBar"
+          }
+        }
+      }
+    },
+    "A three-state AppBarToggleButton with a path icon." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A three-state AppBarToggleButton with a path icon."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带路径图标的三态 AppBarToggleButton。"
+          }
+        }
+      }
+    },
+    "An AppBarButton that opens a Flyout containing an input control." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An AppBarButton that opens a Flyout containing an input control."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开含输入控件的 Flyout 的 AppBarButton。"
+          }
+        }
+      }
+    },
+    "An AppBarButton with a bitmap icon." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An AppBarButton with a bitmap icon."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带位图图标的 AppBarButton。"
+          }
+        }
+      }
+    },
+    "An AppBarButton with a font icon." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An AppBarButton with a font icon."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带字体图标的 AppBarButton。"
+          }
+        }
+      }
+    },
+    "An AppBarButton with a KeyboardAccelerator" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An AppBarButton with a KeyboardAccelerator"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带 KeyboardAccelerator 的 AppBarButton"
+          }
+        }
+      }
+    },
+    "An AppBarButton with a MenuFlyout." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An AppBarButton with a MenuFlyout."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带 MenuFlyout 的 AppBarButton。"
+          }
+        }
+      }
+    },
+    "An AppBarButton with a path icon." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An AppBarButton with a path icon."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带路径图标的 AppBarButton。"
+          }
+        }
+      }
+    },
+    "An AppBarButton with a symbol icon." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An AppBarButton with a symbol icon."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带符号图标的 AppBarButton。"
+          }
+        }
+      }
+    },
+    "An AppBarToggleButton with a bitmap icon." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An AppBarToggleButton with a bitmap icon."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带位图图标的 AppBarToggleButton。"
+          }
+        }
+      }
+    },
+    "An AppBarToggleButton with a font icon." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An AppBarToggleButton with a font icon."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带字体图标的 AppBarToggleButton。"
+          }
+        }
+      }
+    },
+    "An AppBarToggleButton with a symbol icon." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An AppBarToggleButton with a symbol icon."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带符号图标的 AppBarToggleButton。"
+          }
+        }
+      }
+    },
     "AppBarButton.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -48,6 +371,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "AppBarButton"
+          }
+        }
+      }
+    },
+    "AppBarButtons separated by AppBarSeparators." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppBarButtons separated by AppBarSeparators."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 AppBarSeparator 分隔的 AppBarButton。"
           }
         }
       }
@@ -205,6 +545,23 @@
         }
       }
     },
+    "CommandBarFlyout for commands on an in-app object" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CommandBarFlyout for commands on an in-app object"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于应用内对象命令的 CommandBarFlyout"
+          }
+        }
+      }
+    },
     "CommandBarFlyout.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -252,6 +609,125 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "CommandBarFlyout"
+          }
+        }
+      }
+    },
+    "Creating a reusable command with XamlUICommand" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creating a reusable command with XamlUICommand"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 XamlUICommand 创建可重用的命令"
+          }
+        }
+      }
+    },
+    "Custom icons" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom icons"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自定义图标"
+          }
+        }
+      }
+    },
+    "Custom Swipe in a ListView" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom Swipe in a ListView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ListView 中的自定义轻扫"
+          }
+        }
+      }
+    },
+    "Exposing a command in multiple controls using StandardUICommand" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exposing a command in multiple controls using StandardUICommand"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 StandardUICommand 在多个控件中公开同一命令"
+          }
+        }
+      }
+    },
+    "Gradient Background" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gradient Background"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "渐变背景"
+          }
+        }
+      }
+    },
+    "MenuBar with keyboard accelerators" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MenuBar with keyboard accelerators"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带键盘快捷键的 MenuBar"
+          }
+        }
+      }
+    },
+    "MenuBar with submenus, separators, and radio items" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MenuBar with submenus, separators, and radio items"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带子菜单、分隔符和单选项的 MenuBar"
           }
         }
       }
@@ -405,6 +881,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "StandardUICommand"
+          }
+        }
+      }
+    },
+    "Swipe left to invoke an execute" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Swipe left to invoke an execute"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "向左轻扫执行操作"
+          }
+        }
+      }
+    },
+    "Swipe right to reveal actions" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Swipe right to reveal actions"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "向右轻扫显示操作"
           }
         }
       }
