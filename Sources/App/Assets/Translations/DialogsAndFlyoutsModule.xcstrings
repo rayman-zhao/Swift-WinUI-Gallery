@@ -1,6 +1,57 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "A basic content dialog with content." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A basic content dialog with content."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带内容的基本内容对话框。"
+          }
+        }
+      }
+    },
+    "A button with a flyout" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A button with a flyout"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带浮出控件的按钮"
+          }
+        }
+      }
+    },
+    "A content dialog without a default button." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A content dialog without a default button."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "没有默认按钮的内容对话框。"
+          }
+        }
+      }
+    },
     "ContentDialog.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -103,6 +154,23 @@
         }
       }
     },
+    "Popup with Offset Positioning" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Popup with Offset Positioning"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带偏移定位的 Popup"
+          }
+        }
+      }
+    },
     "Popup.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -150,6 +218,57 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Popup"
+          }
+        }
+      }
+    },
+    "Show a non-targeted TeachingTip with buttons." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show a non-targeted TeachingTip with buttons."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示带按钮、不带目标的 TeachingTip。"
+          }
+        }
+      }
+    },
+    "Show a targeted TeachingTip on a button." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show a targeted TeachingTip on a button."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在按钮上显示带目标的 TeachingTip。"
+          }
+        }
+      }
+    },
+    "Show a targeted TeachingTip with hero content on a button." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show a targeted TeachingTip with hero content on a button."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在按钮上显示带主图内容的 TeachingTip。"
           }
         }
       }

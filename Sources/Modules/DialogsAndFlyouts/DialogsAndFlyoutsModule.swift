@@ -2,6 +2,10 @@ import ControlsModule
 import RsUI
 import WinUI
 
+func tr(_ keyAndValue: String) -> String {
+    App.context.tr(keyAndValue, table: "DialogsAndFlyoutsModule")
+}
+
 public final class DialogsAndFlyoutsModule: @MainActor Module {
     public let id = "dialogsandflyouts"
 
@@ -21,11 +25,15 @@ public final class DialogsAndFlyoutsModule: @MainActor Module {
                         "ContentControl",
                     ],
                     docs: [
-                        (title: "ContentDialog - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.contentdialog"),
+                        (
+                            title: "ContentDialog - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.contentdialog"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/dialogs-and-flyouts/dialogs"),
                     ],
                     sourcePath: "/CommonStyles/ContentDialog_themeresources.xaml",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ContentDialogSample.swift",
+                    examples: ContentDialogSample.examples,
                 ),
                 ControlItem(
                     id: "Flyout",
@@ -37,7 +45,8 @@ public final class DialogsAndFlyoutsModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/dialogs-and-flyouts/"),
                     ],
                     sourcePath: "/CommonStyles/FlyoutPresenter_themeresources.xaml",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/FlyoutSample.swift",
+                    examples: FlyoutSample.examples,
                 ),
                 ControlItem(
                     id: "Popup",
@@ -45,11 +54,16 @@ public final class DialogsAndFlyoutsModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls.Primitives",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement"],
                     docs: [
-                        (title: "Popup - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.primitives.popup"),
+                        (
+                            title: "Popup - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.primitives.popup"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/dialogs-and-flyouts/popup"),
+
                     ],
+                    sampleSource: "Samples/PopupSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: PopupSample.examples,
                 ),
                 ControlItem(
                     id: "TeachingTip",
@@ -64,11 +78,15 @@ public final class DialogsAndFlyoutsModule: @MainActor Module {
                         "ContentControl",
                     ],
                     docs: [
-                        (title: "TeachingTip - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.teachingtip"),
+                        (
+                            title: "TeachingTip - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.teachingtip"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/dialogs-and-flyouts/teaching-tip"),
                     ],
                     sourcePath: "/TeachingTip",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/TeachingTipSample.swift",
+                    examples: TeachingTipSample.examples,
                 ),
             ],
             to: .dialogsAndFlyouts, table: "DialogsAndFlyoutsModule")
