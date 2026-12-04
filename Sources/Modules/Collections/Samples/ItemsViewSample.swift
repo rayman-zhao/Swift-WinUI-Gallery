@@ -126,15 +126,15 @@ enum ItemsViewSample {
 
                 // One layout, one template and one settings panel per radio button
                 let linedFlowLayout = itemsView.layout as! LinedFlowLayout
-                let linedFlowLayoutItemTemplate = try root.resources.lookup("LinedFlowLayoutItemTemplate") as? DataTemplate
+                let linedFlowLayoutItemTemplate = root.resources.lookup("LinedFlowLayoutItemTemplate") as? DataTemplate
                 let stackLayout = StackLayout()
                 stackLayout.spacing = 5
-                let stackLayoutItemTemplate = try root.resources.lookup("StackLayoutItemTemplate") as? DataTemplate
+                let stackLayoutItemTemplate = root.resources.lookup("StackLayoutItemTemplate") as? DataTemplate
                 let uniformGridLayout = UniformGridLayout()
                 uniformGridLayout.minRowSpacing = 5
                 uniformGridLayout.minColumnSpacing = 5
                 uniformGridLayout.maximumRowsOrColumns = 3
-                let uniformGridLayoutItemTemplate = try root.resources.lookup("UniformGridLayoutItemTemplate") as? DataTemplate
+                let uniformGridLayoutItemTemplate = root.resources.lookup("UniformGridLayoutItemTemplate") as? DataTemplate
                 let layouts: [(layout: Layout, template: DataTemplate?, settings: StackPanel)] = [
                     (linedFlowLayout, linedFlowLayoutItemTemplate, linedFlowLayoutOptions),
                     (uniformGridLayout, uniformGridLayoutItemTemplate, uniformGridLayoutOptions),
@@ -154,16 +154,16 @@ enum ItemsViewSample {
                 // scroll view is at the top. Else the view is scrolled there and the changes wait for ViewChanged.
                 var changesAtTop: [() -> Void] = []
                 let changeLinedFlowLayout = { (change: @escaping () -> Void) in
-                    if ((try? itemsView.scrollView?.verticalOffset) ?? 0) != 0 {
+                    if (itemsView.scrollView?.verticalOffset ?? 0) != 0 {
                         let options = ScrollingScrollOptions(.disabled, .ignore)
-                        try? itemsView.scrollView?.scrollTo(0, 0, options)
+                        _ = try? itemsView.scrollView?.scrollTo(0, 0, options)
                         changesAtTop.append(change)
                     } else {
                         change()
                     }
                 }
                 itemsView.scrollView?.viewChanged.addHandler { sender, _ in
-                    guard ((try? (sender as? ScrollView)?.verticalOffset) ?? 1) == 0, !changesAtTop.isEmpty else { return }
+                    guard (sender?.verticalOffset ?? 1) == 0, !changesAtTop.isEmpty else { return }
                     let pending = changesAtTop
                     changesAtTop = []
                     for change in pending { change() }
@@ -175,14 +175,14 @@ enum ItemsViewSample {
                     changeLinedFlowLayout { linedFlowLayout.lineHeight = 160 }
                 }
                 lineSpacing.valueChanged.addHandler { sender, _ in
-                    let lineSpacing = (sender as? NumberBox)?.value ?? 0
+                    let lineSpacing = sender?.value ?? 0
                     changeLinedFlowLayout {
                         linedFlowLayout.lineSpacing = lineSpacing
                         linedFlowLayout.minItemSpacing = minItemSpacing.value
                     }
                 }
                 minItemSpacing.valueChanged.addHandler { sender, _ in
-                    let minItemSpacing = (sender as? NumberBox)?.value ?? 0
+                    let minItemSpacing = sender?.value ?? 0
                     changeLinedFlowLayout {
                         linedFlowLayout.minItemSpacing = minItemSpacing
                         linedFlowLayout.lineSpacing = lineSpacing.value
@@ -191,16 +191,16 @@ enum ItemsViewSample {
 
                 // The other two layouts change their settings right away
                 spacing.valueChanged.addHandler { sender, _ in
-                    stackLayout.spacing = (sender as? NumberBox)?.value ?? 0
+                    stackLayout.spacing = sender?.value ?? 0
                 }
                 minColumnSpacing.valueChanged.addHandler { sender, _ in
-                    uniformGridLayout.minColumnSpacing = (sender as? NumberBox)?.value ?? 0
+                    uniformGridLayout.minColumnSpacing = sender?.value ?? 0
                 }
                 minRowSpacing.valueChanged.addHandler { sender, _ in
-                    uniformGridLayout.minRowSpacing = (sender as? NumberBox)?.value ?? 0
+                    uniformGridLayout.minRowSpacing = sender?.value ?? 0
                 }
                 maximumRowsOrColumns.valueChanged.addHandler { sender, _ in
-                    uniformGridLayout.maximumRowsOrColumns = Int32((sender as? NumberBox)?.value ?? 0)
+                    uniformGridLayout.maximumRowsOrColumns = Int32(sender?.value ?? 0)
                 }
                 """,
             options: options,
@@ -223,15 +223,15 @@ enum ItemsViewSample {
                     itemsView.itemsSource = items(CustomDataObject.getDataObjects(includeAllItems: true))
                 }
                 let linedFlowLayout = itemsView.layout as! LinedFlowLayout
-                let linedFlowLayoutItemTemplate = try root.resources.lookup("LinedFlowLayoutItemTemplate") as? DataTemplate
+                let linedFlowLayoutItemTemplate = root.resources.lookup("LinedFlowLayoutItemTemplate") as? DataTemplate
                 let stackLayout = StackLayout()
                 stackLayout.spacing = 5
-                let stackLayoutItemTemplate = try root.resources.lookup("StackLayoutItemTemplate") as? DataTemplate
+                let stackLayoutItemTemplate = root.resources.lookup("StackLayoutItemTemplate") as? DataTemplate
                 let uniformGridLayout = UniformGridLayout()
                 uniformGridLayout.minRowSpacing = 5
                 uniformGridLayout.minColumnSpacing = 5
                 uniformGridLayout.maximumRowsOrColumns = 3
-                let uniformGridLayoutItemTemplate = try root.resources.lookup("UniformGridLayoutItemTemplate") as? DataTemplate
+                let uniformGridLayoutItemTemplate = root.resources.lookup("UniformGridLayoutItemTemplate") as? DataTemplate
                 let layouts: [(layout: Layout, template: DataTemplate?, settings: StackPanel)] = [
                     (linedFlowLayout, linedFlowLayoutItemTemplate, linedFlowLayoutOptions),
                     (uniformGridLayout, uniformGridLayoutItemTemplate, uniformGridLayoutOptions),
@@ -248,16 +248,16 @@ enum ItemsViewSample {
                 }
                 var changesAtTop: [() -> Void] = []
                 let changeLinedFlowLayout = { (change: @escaping () -> Void) in
-                    if ((try? itemsView.scrollView?.verticalOffset) ?? 0) != 0 {
+                    if (itemsView.scrollView?.verticalOffset ?? 0) != 0 {
                         let options = ScrollingScrollOptions(.disabled, .ignore)
-                        try? itemsView.scrollView?.scrollTo(0, 0, options)
+                        _ = try? itemsView.scrollView?.scrollTo(0, 0, options)
                         changesAtTop.append(change)
                     } else {
                         change()
                     }
                 }
                 itemsView.scrollView?.viewChanged.addHandler { sender, _ in
-                    guard ((try? (sender as? ScrollView)?.verticalOffset) ?? 1) == 0, !changesAtTop.isEmpty else { return }
+                    guard (sender?.verticalOffset ?? 1) == 0, !changesAtTop.isEmpty else { return }
                     let pending = changesAtTop
                     changesAtTop = []
                     for change in pending { change() }
@@ -269,30 +269,30 @@ enum ItemsViewSample {
                     changeLinedFlowLayout { linedFlowLayout.lineHeight = 160 }
                 }
                 lineSpacing.valueChanged.addHandler { sender, _ in
-                    let lineSpacing = (sender as? NumberBox)?.value ?? 0
+                    let lineSpacing = sender?.value ?? 0
                     changeLinedFlowLayout {
                         linedFlowLayout.lineSpacing = lineSpacing
                         linedFlowLayout.minItemSpacing = minItemSpacing.value
                     }
                 }
                 minItemSpacing.valueChanged.addHandler { sender, _ in
-                    let minItemSpacing = (sender as? NumberBox)?.value ?? 0
+                    let minItemSpacing = sender?.value ?? 0
                     changeLinedFlowLayout {
                         linedFlowLayout.minItemSpacing = minItemSpacing
                         linedFlowLayout.lineSpacing = lineSpacing.value
                     }
                 }
                 spacing.valueChanged.addHandler { sender, _ in
-                    stackLayout.spacing = (sender as? NumberBox)?.value ?? 0
+                    stackLayout.spacing = sender?.value ?? 0
                 }
                 minColumnSpacing.valueChanged.addHandler { sender, _ in
-                    uniformGridLayout.minColumnSpacing = (sender as? NumberBox)?.value ?? 0
+                    uniformGridLayout.minColumnSpacing = sender?.value ?? 0
                 }
                 minRowSpacing.valueChanged.addHandler { sender, _ in
-                    uniformGridLayout.minRowSpacing = (sender as? NumberBox)?.value ?? 0
+                    uniformGridLayout.minRowSpacing = sender?.value ?? 0
                 }
                 maximumRowsOrColumns.valueChanged.addHandler { sender, _ in
-                    uniformGridLayout.maximumRowsOrColumns = Int32((sender as? NumberBox)?.value ?? 0)
+                    uniformGridLayout.maximumRowsOrColumns = Int32(sender?.value ?? 0)
                 }
             })
     }
@@ -374,7 +374,7 @@ enum ItemsViewSample {
                     invocationOutput.text = "You invoked " + item.title + "."
                 }
                 itemsView.selectionChanged.addHandler { sender, _ in
-                    let count = (sender as? ItemsView)?.selectedItems.count ?? 0
+                    let count = sender?.selectedItems.count ?? 0
                     selectionOutput.text = "You have selected \\(count) item(s)."
                 }
                 """,
@@ -402,7 +402,7 @@ enum ItemsViewSample {
                     invocationOutput.text = "You invoked " + item.title + "."
                 }
                 itemsView.selectionChanged.addHandler { sender, _ in
-                    let count = (sender as? ItemsView)?.selectedItems.count ?? 0
+                    let count = sender?.selectedItems.count ?? 0
                     selectionOutput.text = "You have selected \(count) item(s)."
                 }
             })
@@ -412,7 +412,7 @@ enum ItemsViewSample {
     /// ItemsView 没有逐项的准备事件，内部的 ItemsRepeater 有。那个 repeater 是控件模板里 ScrollView 的 Content；
     /// ScrollView 自己的模板要到布局时才套上，所以从 Content 取，不走视觉树。
     private static func prepare(_ itemsView: ItemsView) {
-        try? itemsView.applyTemplate()
+        _ = try? itemsView.applyTemplate()
         let repeater = itemsView.scrollView?.content as! ItemsRepeater
         repeater.prepareElements { item, element in
             guard let item = item as? CustomDataObject else { return }

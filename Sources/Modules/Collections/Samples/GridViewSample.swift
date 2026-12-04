@@ -280,7 +280,7 @@ enum GridViewSample {
                     let index = Int((sender as? RadioButtons)?.selectedIndex ?? 0)
                     // A click raises SelectionChanged once with -1 before the new selection
                     guard templates.indices.contains(index) else { return }
-                    gridView.itemTemplate = try? root.resources.lookup(templates[index]) as? DataTemplate
+                    gridView.itemTemplate = root.resources.lookup(templates[index]) as? DataTemplate
                 }
                 reverseFlow.click.addHandler { _, _ in
                     gridView.flowDirection = gridView.flowDirection == .leftToRight ? .rightToLeft : .leftToRight
@@ -331,7 +331,7 @@ enum GridViewSample {
                     let index = Int((sender as? RadioButtons)?.selectedIndex ?? 0)
                     // A click raises SelectionChanged once with -1 before the new selection
                     guard templates.indices.contains(index) else { return }
-                    gridView.itemTemplate = try? root.resources.lookup(templates[index]) as? DataTemplate
+                    gridView.itemTemplate = root.resources.lookup(templates[index]) as? DataTemplate
                 }
                 reverseFlow.click.addHandler { _, _ in
                     gridView.flowDirection = gridView.flowDirection == .leftToRight ? .rightToLeft : .leftToRight

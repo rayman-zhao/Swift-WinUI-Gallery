@@ -49,13 +49,13 @@ enum TreeViewSample {
 
                 // Sample data: Models/SampleData.swift. A node is created for each item and its children
                 for item in ExplorerItem.getData() {
-                    try treeView.rootNodes.append(nodes(of: item))
+                    treeView.rootNodes.append(nodes(of: item))
                 }
                 """,
             wire: { root in
                 let treeView = try root.findName("TreeView1") as! TreeView
                 for item in ExplorerItem.getData() {
-                    try treeView.rootNodes.append(nodes(of: item))
+                    treeView.rootNodes.append(nodes(of: item))
                 }
             })
     }
@@ -105,22 +105,22 @@ enum TreeViewSample {
 
                 // Same data as the ItemsSource example, as nodes named after the items
                 for item in data {
-                    try treeView.rootNodes.append(nodes(of: item))
+                    treeView.rootNodes.append(nodes(of: item))
                 }
                 let selector = ExplorerItemTemplateSelector()
-                selector.folderTemplate = try root.resources.lookup("FolderTemplate") as? DataTemplate
-                selector.fileTemplate = try root.resources.lookup("FileTemplate") as? DataTemplate
+                selector.folderTemplate = root.resources.lookup("FolderTemplate") as? DataTemplate
+                selector.fileTemplate = root.resources.lookup("FileTemplate") as? DataTemplate
                 treeView.itemTemplateSelector = selector
                 """,
             wire: { root in
                 let treeView = try root.findName("FileTree") as! TreeView
                 let data = ExplorerItem.getData()
                 for item in data {
-                    try treeView.rootNodes.append(nodes(of: item))
+                    treeView.rootNodes.append(nodes(of: item))
                 }
                 let selector = ExplorerItemTemplateSelector()
-                selector.folderTemplate = try root.resources.lookup("FolderTemplate") as? DataTemplate
-                selector.fileTemplate = try root.resources.lookup("FileTemplate") as? DataTemplate
+                selector.folderTemplate = root.resources.lookup("FolderTemplate") as? DataTemplate
+                selector.fileTemplate = root.resources.lookup("FileTemplate") as? DataTemplate
                 treeView.itemTemplateSelector = selector
             })
     }
@@ -153,16 +153,16 @@ enum TreeViewSample {
         let treeView = try root.findName("\\(name)") as! TreeView
 
         let remodel = node("Home Remodel", [node("Contractor Contact Info"), node("Paint Color Scheme")])
-        try treeView.rootNodes.append(node("Work Documents", [node("XYZ Functional Spec"), node("Feature Schedule")]))
-        try treeView.rootNodes.append(node("Personal Documents", [remodel]))
+        treeView.rootNodes.append(node("Work Documents", [node("XYZ Functional Spec"), node("Feature Schedule")]))
+        treeView.rootNodes.append(node("Personal Documents", [remodel]))
         """
     }
 
     /// 上游 InitializeSampleTreeView 的节点树。
     private static func addDocumentNodes(to treeView: TreeView) {
         let remodel = node("Home Remodel", [node("Contractor Contact Info"), node("Paint Color Scheme")])
-        try treeView.rootNodes.append(node("Work Documents", [node("XYZ Functional Spec"), node("Feature Schedule")]))
-        try treeView.rootNodes.append(node("Personal Documents", [remodel]))
+        treeView.rootNodes.append(node("Work Documents", [node("XYZ Functional Spec"), node("Feature Schedule")]))
+        treeView.rootNodes.append(node("Personal Documents", [remodel]))
     }
 
     /// 内容为 text 的节点，有子节点时展开。
@@ -170,7 +170,7 @@ enum TreeViewSample {
         let node = TreeViewNode()
         node.content = text
         node.isExpanded = !children.isEmpty
-        for child in children { try node.children.append(child) }
+        for child in children { node.children.append(child) }
         return node
     }
 

@@ -65,7 +65,7 @@ enum ToggleSplitButtonSample {
                     icon.symbol = .bullets
                 }
                 button.isCheckedChanged.addHandler { sender, _ in
-                    let isOn = (sender as? ToggleSplitButton)?.isChecked == true
+                    let isOn = sender?.isChecked == true
                     editor.document.selection.paragraphFormat.listType = isOn ? listType : .none
                 }
                 """#,
@@ -93,7 +93,7 @@ enum ToggleSplitButtonSample {
                     choose(.uppercaseRoman, .bullets, "Roman Numerals")
                 }
                 button.isCheckedChanged.addHandler { sender, _ in
-                    let isOn = (sender as? ToggleSplitButton)?.isChecked == true
+                    let isOn = sender?.isChecked == true
                     editor.document.selection.paragraphFormat.listType = isOn ? listType : MarkerType.none
                 }
             })

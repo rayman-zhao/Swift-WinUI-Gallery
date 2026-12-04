@@ -181,12 +181,12 @@ enum ListViewSample {
                 target.showContacts(contacts2)
 
                 // The dragged contacts travel in the data package; both lists take drops from each other
-                for (list, contacts, other, otherContacts) in [
+                for (list, contacts, _, otherContacts) in [
                     (source, contacts1, target, contacts2), (target, contacts2, source, contacts1),
                 ] {
                     list.dragItemsStarting.addHandler { _, args in
                         guard let args, let data = args.data else { return }
-                        let moving = (0..<args.items.count).compactMap { try? args.items.getAt(UInt32($0)) as? Contact }
+                        let moving = (0..<args.items.count).compactMap { args.items.getAt(UInt32($0)) as? Contact }
                         _ = data.properties.insert("contacts", moving)
                         data.requestedOperation = .move
                     }
@@ -209,12 +209,12 @@ enum ListViewSample {
                 ])!
                 source.showContacts(contacts1)
                 target.showContacts(contacts2)
-                for (list, contacts, other, otherContacts) in [
+                for (list, contacts, _, otherContacts) in [
                     (source, contacts1, target, contacts2), (target, contacts2, source, contacts1),
                 ] {
                     list.dragItemsStarting.addHandler { _, args in
                         guard let args, let data = args.data else { return }
-                        let moving = (0..<args.items.count).compactMap { try? args.items.getAt(UInt32($0)) as? Contact }
+                        let moving = (0..<args.items.count).compactMap { args.items.getAt(UInt32($0)) as? Contact }
                         _ = data.properties.insert("contacts", moving)
                         data.requestedOperation = .move
                     }
@@ -312,7 +312,7 @@ enum ListViewSample {
             swift: """
                 let root = try XamlReader.load(xaml) as! StackPanel
                 let listView = try root.findName("GroupedListView") as! ListView
-                let contacts: CollectionViewSource = try root.resources.lookup("ContactsCVS") as! CollectionViewSource
+                let contacts: CollectionViewSource = root.resources.lookup("ContactsCVS") as! CollectionViewSource
                 let stickySwitch: ToggleSwitch = options.requireElement("StickySwitch")
 
                 // Sample data: Models/SampleData.swift
@@ -345,7 +345,7 @@ enum ListViewSample {
             options: options,
             wire: { root in
                 let listView = try root.findName("GroupedListView") as! ListView
-                let contacts: CollectionViewSource = try root.resources.lookup("ContactsCVS") as! CollectionViewSource
+                let contacts: CollectionViewSource = root.resources.lookup("ContactsCVS") as! CollectionViewSource
                 let stickySwitch: ToggleSwitch = options.requireElement("StickySwitch")
                 contacts.source = items(Contact.getContactsGrouped())
                 listView.itemsSource = contacts.view
@@ -418,10 +418,10 @@ enum ListViewSample {
                         let matching = contacts.filter(matches)
                         // Remove the contacts that no longer match, then add back the ones that do
                         for (index, contact) in shown.objects(as: Contact.self).enumerated().reversed()
-                        where !matching.contains { $0 === contact } {
+                        where !matching.contains(where: { $0 === contact }) {
                             try? shown.RemoveAt(UInt32(index))
                         }
-                        for contact in matching where !shown.objects(as: Contact.self).contains { $0 === contact } {
+                        for contact in matching where !shown.objects(as: Contact.self).contains(where: { $0 === contact }) {
                             try? shown.Append(contact)
                         }
                     }
@@ -445,10 +445,10 @@ enum ListViewSample {
                     box.textChanged.addHandler { _, _ in
                         let matching = contacts.filter(matches)
                         for (index, contact) in shown.objects(as: Contact.self).enumerated().reversed()
-                        where !matching.contains { $0 === contact } {
+                        where !matching.contains(where: { $0 === contact }) {
                             try? shown.RemoveAt(UInt32(index))
                         }
-                        for contact in matching where !shown.objects(as: Contact.self).contains { $0 === contact } {
+                        for contact in matching where !shown.objects(as: Contact.self).contains(where: { $0 === contact }) {
                             try? shown.Append(contact)
                         }
                     }
@@ -629,7 +629,7 @@ enum ListViewSample {
                     let description = root.textBlock("Description")
                     description.whenFirstPrepared {
                         description.isTextTrimmedChanged.addHandler { sender, _ in
-                            guard let description = sender as? TextBlock else { return }
+                            guard let description = sender else { return }
                             try? ToolTipService.setToolTip(description, description.isTextTrimmed ? description.text : "")
                         }
                     }
@@ -647,7 +647,7 @@ enum ListViewSample {
                     let description = root.textBlock("Description")
                     description.whenFirstPrepared {
                         description.isTextTrimmedChanged.addHandler { sender, _ in
-                            guard let description = sender as? TextBlock else { return }
+                            guard let description = sender else { return }
                             try? ToolTipService.setToolTip(description, description.isTextTrimmed ? description.text : "")
                         }
                     }
@@ -779,7 +779,7 @@ enum ListViewSample {
                 let itemToKey: ListViewItemToKeyHandler = { boxedString($0) ?? "" }
                 saveButton.click.addHandler { _, _ in
                     if let position = try? ListViewPersistenceHelper.getRelativeScrollPosition(listView, itemToKey) {
-                        savedPosition = position ?? ""
+                        savedPosition = position
                     }
                     restoreButton.isEnabled = true
                 }
@@ -808,7 +808,7 @@ enum ListViewSample {
                 let itemToKey: ListViewItemToKeyHandler = { boxedString($0) ?? "" }
                 saveButton.click.addHandler { _, _ in
                     if let position = try? ListViewPersistenceHelper.getRelativeScrollPosition(listView, itemToKey) {
-                        savedPosition = position ?? ""
+                        savedPosition = position
                     }
                     restoreButton.isEnabled = true
                 }

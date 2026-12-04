@@ -110,8 +110,8 @@ enum ItemsRepeaterSample {
                     // A click raises SelectionChanged once with -1 before the new selection
                     guard styles.indices.contains(index) else { return }
                     let (layout, template, maxWidth) = styles[index]
-                    repeater.layout = try? root.resources.lookup(layout) as? Layout
-                    repeater.itemTemplate = try? root.resources.lookup(template) as? DataTemplate
+                    repeater.layout = root.resources.lookup(layout) as? Layout
+                    repeater.itemTemplate = root.resources.lookup(template) as? DataTemplate
                     repeater.maxWidth = maxWidth
                 }
                 """,
@@ -151,8 +151,8 @@ enum ItemsRepeaterSample {
                     // A click raises SelectionChanged once with -1 before the new selection
                     guard styles.indices.contains(index) else { return }
                     let (layout, template, maxWidth) = styles[index]
-                    repeater.layout = try? root.resources.lookup(layout) as? Layout
-                    repeater.itemTemplate = try? root.resources.lookup(template) as? DataTemplate
+                    repeater.layout = root.resources.lookup(layout) as? Layout
+                    repeater.itemTemplate = root.resources.lookup(template) as? DataTemplate
                     repeater.maxWidth = maxWidth
                 }
             })
@@ -200,8 +200,8 @@ enum ItemsRepeaterSample {
                 // ItemTemplate takes a template or a selector: NumberTemplateSelector returns the normal template for even numbers,
                 // the accent one for odd ones
                 let selector = NumberTemplateSelector()
-                selector.normal = try root.resources.lookup("NormalItemTemplate") as? DataTemplate
-                selector.accent = try root.resources.lookup("AccentItemTemplate") as? DataTemplate
+                selector.normal = root.resources.lookup("NormalItemTemplate") as? DataTemplate
+                selector.accent = root.resources.lookup("AccentItemTemplate") as? DataTemplate
                 repeater.itemTemplate = selector
                 repeater.prepareElements { item, element in
                     element.textBlock("Text").text = String(boxedInt32(item) ?? 0)
@@ -235,8 +235,8 @@ enum ItemsRepeaterSample {
                 let numbers = items((0..<500).map(Int32.init))
                 repeater.itemsSource = numbers
                 let selector = NumberTemplateSelector()
-                selector.normal = try root.resources.lookup("NormalItemTemplate") as? DataTemplate
-                selector.accent = try root.resources.lookup("AccentItemTemplate") as? DataTemplate
+                selector.normal = root.resources.lookup("NormalItemTemplate") as? DataTemplate
+                selector.accent = root.resources.lookup("AccentItemTemplate") as? DataTemplate
                 repeater.itemTemplate = selector
                 repeater.prepareElements { item, element in
                     element.textBlock("Text").text = String(boxedInt32(item) ?? 0)
@@ -323,8 +323,8 @@ enum ItemsRepeaterSample {
                 repeater.itemsSource = items(data)
                 // ItemTemplate takes a template or a selector: StringOrIntTemplateSelector picks one by the item's type
                 let selector = StringOrIntTemplateSelector()
-                selector.stringTemplate = try root.resources.lookup("StringDataTemplate") as? DataTemplate
-                selector.intTemplate = try root.resources.lookup("IntDataTemplate") as? DataTemplate
+                selector.stringTemplate = root.resources.lookup("StringDataTemplate") as? DataTemplate
+                selector.intTemplate = root.resources.lookup("IntDataTemplate") as? DataTemplate
                 repeater.itemTemplate = selector
                 repeater.prepareElements { item, element in
                     element.textBlock("Text").text = boxedInt32(item).map { String($0) } ?? boxedString(item) ?? ""
@@ -345,8 +345,8 @@ enum ItemsRepeaterSample {
                 ]
                 repeater.itemsSource = items(data)
                 let selector = StringOrIntTemplateSelector()
-                selector.stringTemplate = try root.resources.lookup("StringDataTemplate") as? DataTemplate
-                selector.intTemplate = try root.resources.lookup("IntDataTemplate") as? DataTemplate
+                selector.stringTemplate = root.resources.lookup("StringDataTemplate") as? DataTemplate
+                selector.intTemplate = root.resources.lookup("IntDataTemplate") as? DataTemplate
                 repeater.itemTemplate = selector
                 repeater.prepareElements { item, element in
                     element.textBlock("Text").text = boxedInt32(item).map { String($0) } ?? boxedString(item) ?? ""
@@ -494,7 +494,7 @@ enum ItemsRepeaterSample {
                 var lastSelected: Button?
                 var focusedIndex: Int32 = -1
 
-                // The template has no bindings: each element gets its color, its handlers and its scale animation.
+                // The template has no bindings: each element gets its color, its click handler and its scale animation.
                 // whenFirstPrepared: elements are recycled, the handlers go on once per element.
                 repeater.prepareElements { item, element in
                     guard let button = element as? Button, let color = boxedString(item) else { return }
@@ -502,15 +502,6 @@ enum ItemsRepeaterSample {
                     button.background = brush(named: color)
                     button.whenFirstPrepared {
                         scaleWithViewportCenter(button, in: scrollViewer)
-                        button.gotFocus.addHandler { [weak repeater] sender, _ in
-                            guard let repeater, let button = sender as? Button else { return }
-                            focusedIndex = (try? repeater.getElementIndex(button)) ?? -1
-                            // Bring the focused button to the middle of the viewport
-                            let options = BringIntoViewOptions()
-                            options.verticalAlignmentRatio = 0.5
-                            options.animationDesired = true
-                            try? button.startBringIntoView(options)
-                        }
                         button.click.addHandler { sender, _ in
                             // The element is recycled for other colors: read the color back from the button
                             guard let button = sender as? Button, let color = boxedString(button.content) else { return }
@@ -523,6 +514,18 @@ enum ItemsRepeaterSample {
                             lastSelected = button
                         }
                     }
+                }
+
+                // GotFocus bubbles from the focused button up to the repeater: one handler for all elements,
+                // and the repeater comes from sender
+                repeater.gotFocus.addHandler { sender, args in
+                    guard let repeater = sender as? ItemsRepeater, let button = args?.originalSource as? Button else { return }
+                    focusedIndex = (try? repeater.getElementIndex(button)) ?? -1
+                    // Bring the focused button to the middle of the viewport
+                    let options = BringIntoViewOptions()
+                    options.verticalAlignmentRatio = 0.5
+                    options.animationDesired = true
+                    try? button.startBringIntoView(options)
                 }
 
                 // Focus coming back into the repeater from outside lands on the button that was focused last
@@ -544,7 +547,7 @@ enum ItemsRepeaterSample {
                     }
                     guard let target, let element = try? repeater.getOrCreateElement(target) else { return }
                     try? element.startBringIntoView()
-                    try? (element as? Control)?.focus(.programmatic)
+                    _ = try? (element as? Control)?.focus(.programmatic)
                     args.handled = true
                 }
                 """,
@@ -566,14 +569,6 @@ enum ItemsRepeaterSample {
                     button.background = brush(named: color)
                     button.whenFirstPrepared {
                         scaleWithViewportCenter(button, in: scrollViewer)
-                        button.gotFocus.addHandler { [weak repeater] sender, _ in
-                            guard let repeater, let button = sender as? Button else { return }
-                            focusedIndex = (try? repeater.getElementIndex(button)) ?? -1
-                            let options = BringIntoViewOptions()
-                            options.verticalAlignmentRatio = 0.5
-                            options.animationDesired = true
-                            try? button.startBringIntoView(options)
-                        }
                         button.click.addHandler { sender, _ in
                             // The element is recycled for other colors: read the color back from the button
                             guard let button = sender as? Button, let color = boxedString(button.content) else { return }
@@ -585,6 +580,16 @@ enum ItemsRepeaterSample {
                             lastSelected = button
                         }
                     }
+                }
+                // GotFocus bubbles from the focused button up to the repeater: one handler for all elements,
+                // and the repeater comes from sender
+                repeater.gotFocus.addHandler { sender, args in
+                    guard let repeater = sender as? ItemsRepeater, let button = args?.originalSource as? Button else { return }
+                    focusedIndex = (try? repeater.getElementIndex(button)) ?? -1
+                    let options = BringIntoViewOptions()
+                    options.verticalAlignmentRatio = 0.5
+                    options.animationDesired = true
+                    try? button.startBringIntoView(options)
                 }
                 repeater.gettingFocus.addHandler { sender, args in
                     guard let repeater = sender as? ItemsRepeater, let args, focusedIndex != -1,
@@ -605,7 +610,7 @@ enum ItemsRepeaterSample {
                         }
                     guard let target, let element = try? repeater.getOrCreateElement(target) else { return }
                     try? element.startBringIntoView()
-                    try? (element as? Control)?.focus(.programmatic)
+                    _ = try? (element as? Control)?.focus(.programmatic)
                     args.handled = true
                 }
             })

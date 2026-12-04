@@ -38,7 +38,7 @@ final class ItemPage: GalleryPage {
             examples.children.append(view)
             return view.requireElement("ExampleContainer")
         }
-        if let sampleTheme {
+        if sampleTheme != nil {
             applySampleTheme()
         }
         return scroll

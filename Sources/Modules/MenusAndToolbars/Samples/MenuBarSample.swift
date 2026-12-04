@@ -39,7 +39,7 @@ enum MenuBarSample {
             swift: """
                 let menuBar = try XamlReader.load(xaml) as! MenuBar
                 let output = TextBlock()
-                for case let menu as MenuBarItem in menuBar.items {
+                for case let menu? in menuBar.items {
                     for case let item as MenuFlyoutItem in menu.items {
                         item.click.addHandler { _, _ in output.text = "You clicked: " + item.text }
                     }
@@ -48,7 +48,7 @@ enum MenuBarSample {
             output: output,
             wire: { root in
                 let menuBar = root as! MenuBar
-                for case let menu as MenuBarItem in menuBar.items {
+                for case let menu? in menuBar.items {
                     for case let item as MenuFlyoutItem in menu.items {
                         item.click.addHandler { _, _ in output.text = "You clicked: " + item.text }
                     }
@@ -118,7 +118,7 @@ enum MenuBarSample {
             swift: """
                 let menuBar = try XamlReader.load(xaml) as! MenuBar
                 let output = TextBlock()
-                for case let menu as MenuBarItem in menuBar.items {
+                for case let menu? in menuBar.items {
                     for case let item as MenuFlyoutItem in menu.items {
                         item.click.addHandler { _, _ in output.text = "You clicked: " + item.text }
                     }
@@ -127,7 +127,7 @@ enum MenuBarSample {
             output: output,
             wire: { root in
                 let menuBar = root as! MenuBar
-                for case let menu as MenuBarItem in menuBar.items {
+                for case let menu? in menuBar.items {
                     for case let item as MenuFlyoutItem in menu.items {
                         item.click.addHandler { _, _ in output.text = "You clicked: " + item.text }
                     }
@@ -176,10 +176,10 @@ enum MenuBarSample {
             swift: """
                 let menuBar = try XamlReader.load(xaml) as! MenuBar
                 let output = TextBlock()
-                let clicked = { (item: MenuFlyoutItem) in
+                let clicked: (MenuFlyoutItem) -> Void = { item in
                     item.click.addHandler { _, _ in output.text = "You clicked: " + item.text }
                 }
-                for case let menu as MenuBarItem in menuBar.items {
+                for case let menu? in menuBar.items {
                     for item in menu.items {
                         if let sub = item as? MenuFlyoutSubItem {
                             for case let child as MenuFlyoutItem in sub.items { clicked(child) }
@@ -192,10 +192,10 @@ enum MenuBarSample {
             output: output,
             wire: { root in
                 let menuBar = root as! MenuBar
-                let clicked = { (item: MenuFlyoutItem) in
+                let clicked: (MenuFlyoutItem) -> Void = { item in
                     item.click.addHandler { _, _ in output.text = "You clicked: " + item.text }
                 }
-                for case let menu as MenuBarItem in menuBar.items {
+                for case let menu? in menuBar.items {
                     for item in menu.items {
                         if let sub = item as? MenuFlyoutSubItem {
                             for case let child as MenuFlyoutItem in sub.items { clicked(child) }

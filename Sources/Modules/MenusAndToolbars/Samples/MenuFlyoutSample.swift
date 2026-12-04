@@ -192,7 +192,7 @@ enum MenuFlyoutSample {
                 let button = try XamlReader.load(xaml) as! Button
                 let output = TextBlock()
                 let menu = button.flyout as! MenuFlyout
-                let clicked = { (item: MenuFlyoutItem) in
+                let clicked: (MenuFlyoutItem) -> Void = { item in
                     item.click.addHandler { _, _ in output.text = "Clicked: " + item.text }
                 }
                 for case let split as SplitMenuFlyoutItem in menu.items {
@@ -204,7 +204,7 @@ enum MenuFlyoutSample {
             wire: { root in
                 let button = root as! Button
                 let menu = button.flyout as! MenuFlyout
-                let clicked = { (item: MenuFlyoutItem) in
+                let clicked: (MenuFlyoutItem) -> Void = { item in
                     item.click.addHandler { _, _ in output.text = "Clicked: " + item.text }
                 }
                 for case let split as SplitMenuFlyoutItem in menu.items {
