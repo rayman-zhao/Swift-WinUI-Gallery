@@ -14,7 +14,10 @@ public final class ScrollingModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Control"],
                     docs: [
-                        (title: "AnnotatedScrollBar - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.annotatedscrollbar"),
+                        (
+                            title: "AnnotatedScrollBar - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.annotatedscrollbar"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/annotated-scrollbar"),
                     ],
                     sourcePath: "/AnnotatedScrollBar",
@@ -57,7 +60,10 @@ public final class ScrollingModule: @MainActor Module {
                         "ContentControl",
                     ],
                     docs: [
-                        (title: "ScrollViewer - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollviewer"),
+                        (
+                            title: "ScrollViewer - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollviewer"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/scroll-controls"),
                     ],
                     sourcePath: "/CommonStyles/ScrollViewer_themeresources.xaml",
@@ -69,7 +75,10 @@ public final class ScrollingModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Control"],
                     docs: [
-                        (title: "SemanticZoom - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.semanticzoom"),
+                        (
+                            title: "SemanticZoom - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.semanticzoom"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/semantic-zoom"),
                     ],
                     examples: { _ in [] },

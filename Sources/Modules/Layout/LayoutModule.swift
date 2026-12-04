@@ -67,7 +67,10 @@ public final class LayoutModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Panel"],
                     docs: [
-                        (title: "RelativePanel - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.relativepanel"),
+                        (
+                            title: "RelativePanel - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.relativepanel"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels"),
                     ],
                     examples: { _ in [] },
@@ -101,7 +104,10 @@ public final class LayoutModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Panel"],
                     docs: [
-                        (title: "VariableSizedWrapGrid - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.variablesizedwrapgrid"),
+                        (
+                            title: "VariableSizedWrapGrid - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.variablesizedwrapgrid"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels"),
                     ],
                     examples: { _ in [] },
@@ -113,7 +119,10 @@ public final class LayoutModule: @MainActor Module {
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement"],
                     docs: [
                         (title: "Viewbox - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.Viewbox"),
-                        (title: "Constrain a Viewbox to a scroll viewport", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/scroll-controls"),
+                        (
+                            title: "Constrain a Viewbox to a scroll viewport",
+                            url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/scroll-controls"
+                        ),
                     ],
                     examples: { _ in [] },
                 ),

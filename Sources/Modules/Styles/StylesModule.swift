@@ -13,7 +13,10 @@ public final class StylesModule: @MainActor Module {
                     tags: ["acrylic", "material", "translucent", "blur", "AcrylicBrush"],
                     apiNamespace: "Microsoft.UI.Xaml.Media",
                     docs: [
-                        (title: "AcrylicBrush - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.acrylicbrush"),
+                        (
+                            title: "AcrylicBrush - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.acrylicbrush"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/design/style/acrylic"),
                     ],
                     sourcePath: "/Materials/Acrylic",
@@ -26,10 +29,16 @@ public final class StylesModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "IconElement"],
                     docs: [
-                        (title: "AnimatedIcon - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedicon"),
+                        (
+                            title: "AnimatedIcon - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedicon"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/animated-icon"),
                         (title: "Lottie Overview", url: "https://learn.microsoft.com/windows/communitytoolkit/animations/lottie"),
-                        (title: "AnimatedVisualPlayer - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer"),
+                        (
+                            title: "AnimatedVisualPlayer - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer"
+                        ),
                     ],
                     sourcePath: "/AnimatedIcon",
                     examples: { _ in [] },
@@ -38,7 +47,7 @@ public final class StylesModule: @MainActor Module {
                     id: "CompactSizing",
                     tags: ["density", "compact sizing"],
                     docs: [
-                        (title: "Compact sizing", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/compact-sizing"),
+                        (title: "Compact sizing", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/compact-sizing")
                     ],
                     isUpdated: true,
                     examples: { _ in [] },
@@ -89,7 +98,10 @@ public final class StylesModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Media",
                     baseClasses: ["Object", "DependencyObject", "Brush", "XamlCompositionBrushBase"],
                     docs: [
-                        (title: "RadialGradientBrush - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.RadialGradientBrush"),
+                        (
+                            title: "RadialGradientBrush - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.RadialGradientBrush"
+                        ),
                         (title: "XAML brushes", url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/brushes"),
                     ],
                     examples: { _ in [] },
@@ -101,11 +113,27 @@ public final class StylesModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Composition.SystemBackdrops",
                     baseClasses: ["Object", "DependencyObject"],
                     docs: [
-                        (title: "SystemBackdrop - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.systembackdrop"),
-                        (title: "MicaBackdrop - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.micabackdrop"),
-                        (title: "DesktopAcrylicBackdrop - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.desktopacrylicbackdrop"),
-                        (title: "MicaController - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.composition.systembackdrops.micacontroller"),
-                        (title: "DesktopAcrylicController - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.composition.systembackdrops.desktopacryliccontroller"),
+                        (
+                            title: "SystemBackdrop - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.systembackdrop"
+                        ),
+                        (
+                            title: "MicaBackdrop - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.micabackdrop"
+                        ),
+                        (
+                            title: "DesktopAcrylicBackdrop - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.desktopacrylicbackdrop"
+                        ),
+                        (
+                            title: "MicaController - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.composition.systembackdrops.micacontroller"
+                        ),
+                        (
+                            title: "DesktopAcrylicController - API",
+                            url:
+                                "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.composition.systembackdrops.desktopacryliccontroller"
+                        ),
                         (title: "System backdrops", url: "https://learn.microsoft.com/windows/apps/develop/ui/system-backdrops"),
                     ],
                     sourcePath: "/Materials",
@@ -125,8 +153,14 @@ public final class StylesModule: @MainActor Module {
                         "ContentControl",
                     ],
                     docs: [
-                        (title: "SystemBackdropElement - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.systembackdropelement"),
-                        (title: "Apply a system backdrop to any XAML element", url: "https://learn.microsoft.com/windows/apps/develop/ui/system-backdrops#apply-a-system-backdrop-to-any-xaml-element"),
+                        (
+                            title: "SystemBackdropElement - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.systembackdropelement"
+                        ),
+                        (
+                            title: "Apply a system backdrop to any XAML element",
+                            url: "https://learn.microsoft.com/windows/apps/develop/ui/system-backdrops#apply-a-system-backdrop-to-any-xaml-element"
+                        ),
                     ],
                     isNew: true,
                     examples: { _ in [] },
@@ -138,7 +172,10 @@ public final class StylesModule: @MainActor Module {
                     baseClasses: ["Object", "DependencyObject", "Shadow"],
                     docs: [
                         (title: "Z-depth and shadow design guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/shadows"),
-                        (title: "ThemeShadow - API", url: "https://learn.microsoft.com/en-us/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.themeshadow"),
+                        (
+                            title: "ThemeShadow - API",
+                            url: "https://learn.microsoft.com/en-us/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.themeshadow"
+                        ),
                     ],
                     isNew: true,
                     examples: { _ in [] },

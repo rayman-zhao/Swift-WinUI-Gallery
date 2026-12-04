@@ -122,167 +122,167 @@ private var favoritesXAML: String {
 // TODO: 上游两个面板用 Community Toolkit 的隐式动画（出现时位移 0.4 秒加淡入 0.2 秒，消失也有动画）；
 // 这里只有 WinUI 内置的进入动画，没有消失动画。
 private let xaml = """
-<ScrollViewer xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-              VerticalScrollBarVisibility="Auto" CornerRadius="0">
-    <Grid>
-        <Grid.Resources>
-            <ResourceDictionary>
-                <Style x:Key="TokenSelectorBarStyle" TargetType="SelectorBar">
-                    <Setter Property="HorizontalAlignment" Value="Left"/>
-                    <Setter Property="VerticalAlignment" Value="Top"/>
-                    <Setter Property="IsTabStop" Value="False"/>
-                    <Setter Property="TabNavigation" Value="Once"/>
-                    <Setter Property="Padding" Value="{ThemeResource SelectorBarPadding}"/>
-                    <Setter Property="Template">
-                        <Setter.Value>
-                            <ControlTemplate TargetType="SelectorBar">
-                                <Grid Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
-                                      ColumnDefinitions="Auto" CornerRadius="{TemplateBinding CornerRadius}" RowDefinitions="Auto">
-                                    <Grid.ChildrenTransitions>
-                                        <TransitionCollection>
-                                            <RepositionThemeTransition/>
-                                        </TransitionCollection>
-                                    </Grid.ChildrenTransitions>
-                                    <ItemsView Name="PART_ItemsView" MaxWidth="{TemplateBinding MaxWidth}" MaxHeight="{TemplateBinding MaxHeight}"
-                                               Padding="{TemplateBinding Padding}" ItemsSource="{TemplateBinding Items}"
-                                               TabNavigation="{TemplateBinding TabNavigation}">
-                                        <ItemsView.Layout>
-                                            <StackLayout Orientation="Horizontal" Spacing="8"/>
-                                        </ItemsView.Layout>
-                                    </ItemsView>
-                                </Grid>
-                            </ControlTemplate>
-                        </Setter.Value>
-                    </Setter>
-                </Style>
-                <Style x:Key="TokenSelectorBarItemStyle" TargetType="SelectorBarItem">
-                    <Setter Property="BackgroundSizing" Value="OuterBorderEdge"/>
-                    <Setter Property="Background" Value="{ThemeResource ControlFillColorDefaultBrush}"/>
-                    <Setter Property="Foreground" Value="{ThemeResource TextFillColorPrimaryBrush}"/>
-                    <Setter Property="BorderBrush" Value="{ThemeResource ControlStrokeColorDefaultBrush}"/>
-                    <Setter Property="BorderThickness" Value="1"/>
-                    <Setter Property="Padding" Value="23,5,23,6"/>
-                    <Setter Property="CornerRadius" Value="16"/>
-                    <Setter Property="HorizontalAlignment" Value="Left"/>
-                    <Setter Property="VerticalAlignment" Value="Center"/>
-                    <Setter Property="FocusVisualMargin" Value="{ThemeResource SelectorBarItemFocusVisualMargin}"/>
-                    <Setter Property="FontFamily" Value="{ThemeResource ContentControlThemeFontFamily}"/>
-                    <Setter Property="FontWeight" Value="Normal"/>
-                    <Setter Property="FontSize" Value="{ThemeResource ControlContentThemeFontSize}"/>
-                    <Setter Property="UseSystemFocusVisuals" Value="{StaticResource UseSystemFocusVisuals}"/>
-                    <Setter Property="Template">
-                        <Setter.Value>
-                            <ControlTemplate TargetType="SelectorBarItem">
-                                <Grid Name="PART_ContainerRoot" Background="{TemplateBinding Background}"
-                                      BackgroundSizing="{TemplateBinding BackgroundSizing}" BorderBrush="{TemplateBinding BorderBrush}"
-                                      BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{TemplateBinding CornerRadius}">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto"/>
-                                        <ColumnDefinition Width="Auto"/>
-                                    </Grid.ColumnDefinitions>
-                                    <Grid.RowDefinitions>
-                                        <RowDefinition Height="Auto"/>
-                                        <RowDefinition Height="Auto"/>
-                                    </Grid.RowDefinitions>
-                                    <Grid.BackgroundTransition>
-                                        <BrushTransition Duration="0:0:0.083"/>
-                                    </Grid.BackgroundTransition>
-                                    <StackPanel Grid.Column="1" Margin="{TemplateBinding Padding}"
-                                                HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
-                                                VerticalAlignment="{TemplateBinding VerticalContentAlignment}" Orientation="Horizontal"
-                                                Spacing="{ThemeResource SelectorBarItemSpacing}">
-                                        <ContentPresenter Name="PART_IconVisual" Margin="{ThemeResource SelectorBarItemIconVisualMargin}"
-                                                          Content="{TemplateBinding Icon}" Foreground="{TemplateBinding Foreground}"
-                                                          RenderTransformOrigin="0.5,0.5">
-                                            <ContentPresenter.RenderTransform>
-                                                <ScaleTransform ScaleX="{ThemeResource SelectorBarItemIconScale}"
-                                                                ScaleY="{ThemeResource SelectorBarItemIconScale}"/>
-                                            </ContentPresenter.RenderTransform>
-                                        </ContentPresenter>
-                                        <TextBlock Name="PART_TextVisual" Margin="{ThemeResource SelectorBarItemTextVisualMargin}"
-                                                   FontFamily="{TemplateBinding FontFamily}" FontSize="{TemplateBinding FontSize}"
-                                                   FontWeight="{TemplateBinding FontWeight}" Foreground="{TemplateBinding Foreground}"
-                                                   Text="{TemplateBinding Text}" TextWrapping="Wrap"/>
-                                    </StackPanel>
-                                    <VisualStateManager.VisualStateGroups>
-                                        <VisualStateGroup x:Name="CombinedStates">
-                                            <VisualState x:Name="UnselectedNormal"/>
-                                            <VisualState x:Name="UnselectedPointerOver">
-                                                <VisualState.Setters>
-                                                    <Setter Target="PART_TextVisual.Foreground" Value="{ThemeResource TextFillColorPrimaryBrush}"/>
-                                                    <Setter Target="PART_IconVisual.Foreground" Value="{ThemeResource TextFillColorPrimaryBrush}"/>
-                                                    <Setter Target="PART_ContainerRoot.Background" Value="{ThemeResource ControlFillColorSecondaryBrush}"/>
-                                                    <Setter Target="PART_ContainerRoot.BorderBrush" Value="{ThemeResource ControlStrokeColorDefaultBrush}"/>
-                                                </VisualState.Setters>
-                                            </VisualState>
-                                            <VisualState x:Name="UnselectedPressed">
-                                                <VisualState.Setters>
-                                                    <Setter Target="PART_TextVisual.Foreground" Value="{ThemeResource TextFillColorSecondaryBrush}"/>
-                                                    <Setter Target="PART_IconVisual.Foreground" Value="{ThemeResource TextFillColorSecondaryBrush}"/>
-                                                    <Setter Target="PART_ContainerRoot.Background" Value="{ThemeResource ControlFillColorSecondaryBrush}"/>
-                                                    <Setter Target="PART_ContainerRoot.BorderBrush" Value="{ThemeResource ControlStrokeColorDefaultBrush}"/>
-                                                </VisualState.Setters>
-                                            </VisualState>
-                                            <VisualState x:Name="SelectedNormal">
-                                                <VisualState.Setters>
-                                                    <Setter Target="PART_TextVisual.Foreground" Value="{ThemeResource TextOnAccentFillColorPrimaryBrush}"/>
-                                                    <Setter Target="PART_IconVisual.Foreground" Value="{ThemeResource TextOnAccentFillColorPrimaryBrush}"/>
-                                                    <Setter Target="PART_ContainerRoot.Background" Value="{ThemeResource AccentFillColorDefaultBrush}"/>
-                                                    <Setter Target="PART_ContainerRoot.BorderBrush" Value="{ThemeResource AccentFillColorDefaultBrush}"/>
-                                                </VisualState.Setters>
-                                            </VisualState>
-                                            <VisualState x:Name="SelectedPointerOver">
-                                                <VisualState.Setters>
-                                                    <Setter Target="PART_TextVisual.Foreground" Value="{ThemeResource TextOnAccentFillColorPrimaryBrush}"/>
-                                                    <Setter Target="PART_IconVisual.Foreground" Value="{ThemeResource TextOnAccentFillColorPrimaryBrush}"/>
-                                                    <Setter Target="PART_ContainerRoot.Background" Value="{ThemeResource AccentFillColorSecondaryBrush}"/>
-                                                    <Setter Target="PART_ContainerRoot.BorderBrush" Value="{ThemeResource AccentFillColorSecondaryBrush}"/>
-                                                </VisualState.Setters>
-                                            </VisualState>
-                                            <VisualState x:Name="SelectedPressed">
-                                                <VisualState.Setters>
-                                                    <Setter Target="PART_TextVisual.Foreground" Value="{ThemeResource TextOnAccentFillColorSecondaryBrush}"/>
-                                                    <Setter Target="PART_IconVisual.Foreground" Value="{ThemeResource TextOnAccentFillColorSecondaryBrush}"/>
-                                                    <Setter Target="PART_ContainerRoot.Background" Value="{ThemeResource AccentFillColorTertiaryBrush}"/>
-                                                    <Setter Target="PART_ContainerRoot.BorderBrush" Value="{ThemeResource AccentFillColorTertiaryBrush}"/>
-                                                </VisualState.Setters>
-                                            </VisualState>
-                                        </VisualStateGroup>
-                                    </VisualStateManager.VisualStateGroups>
-                                </Grid>
-                            </ControlTemplate>
-                        </Setter.Value>
-                    </Setter>
-                </Style>
-            </ResourceDictionary>
-        </Grid.Resources>
-        <Grid.RowDefinitions>
-            <RowDefinition Height="Auto"/>
-            <RowDefinition Height="Auto"/>
-            <RowDefinition Height="*"/>
-        </Grid.RowDefinitions>
-        <Grid Name="HeaderHost"/>
-        <SelectorBar Name="FilterBar" Grid.Row="1" Margin="36,24,0,16" HorizontalAlignment="Center"
-                     Style="{StaticResource TokenSelectorBarStyle}">
-            <SelectorBarItem Text="{x:Tr Recent}" IsSelected="True" Style="{StaticResource TokenSelectorBarItemStyle}">
-                <SelectorBarItem.Icon>
-                    <FontIcon Glyph="&#xE823;"/>
-                </SelectorBarItem.Icon>
-            </SelectorBarItem>
-            <SelectorBarItem Name="FavoritesFilter" Text="{x:Tr Favorites}" Style="{StaticResource TokenSelectorBarItemStyle}">
-                <SelectorBarItem.Icon>
-                    <FontIcon Glyph="&#xE734;"/>
-                </SelectorBarItem.Icon>
-            </SelectorBarItem>
-        </SelectorBar>
-        <Border Name="SwitchHost" Grid.Row="2" Margin="36,0,36,36">
-            <Border.ChildTransitions>
-                <TransitionCollection>
-                    <EntranceThemeTransition FromVerticalOffset="24" IsStaggeringEnabled="False"/>
-                </TransitionCollection>
-            </Border.ChildTransitions>
-        </Border>
-    </Grid>
-</ScrollViewer>
-"""
+    <ScrollViewer xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                  VerticalScrollBarVisibility="Auto" CornerRadius="0">
+        <Grid>
+            <Grid.Resources>
+                <ResourceDictionary>
+                    <Style x:Key="TokenSelectorBarStyle" TargetType="SelectorBar">
+                        <Setter Property="HorizontalAlignment" Value="Left"/>
+                        <Setter Property="VerticalAlignment" Value="Top"/>
+                        <Setter Property="IsTabStop" Value="False"/>
+                        <Setter Property="TabNavigation" Value="Once"/>
+                        <Setter Property="Padding" Value="{ThemeResource SelectorBarPadding}"/>
+                        <Setter Property="Template">
+                            <Setter.Value>
+                                <ControlTemplate TargetType="SelectorBar">
+                                    <Grid Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                                          ColumnDefinitions="Auto" CornerRadius="{TemplateBinding CornerRadius}" RowDefinitions="Auto">
+                                        <Grid.ChildrenTransitions>
+                                            <TransitionCollection>
+                                                <RepositionThemeTransition/>
+                                            </TransitionCollection>
+                                        </Grid.ChildrenTransitions>
+                                        <ItemsView Name="PART_ItemsView" MaxWidth="{TemplateBinding MaxWidth}" MaxHeight="{TemplateBinding MaxHeight}"
+                                                   Padding="{TemplateBinding Padding}" ItemsSource="{TemplateBinding Items}"
+                                                   TabNavigation="{TemplateBinding TabNavigation}">
+                                            <ItemsView.Layout>
+                                                <StackLayout Orientation="Horizontal" Spacing="8"/>
+                                            </ItemsView.Layout>
+                                        </ItemsView>
+                                    </Grid>
+                                </ControlTemplate>
+                            </Setter.Value>
+                        </Setter>
+                    </Style>
+                    <Style x:Key="TokenSelectorBarItemStyle" TargetType="SelectorBarItem">
+                        <Setter Property="BackgroundSizing" Value="OuterBorderEdge"/>
+                        <Setter Property="Background" Value="{ThemeResource ControlFillColorDefaultBrush}"/>
+                        <Setter Property="Foreground" Value="{ThemeResource TextFillColorPrimaryBrush}"/>
+                        <Setter Property="BorderBrush" Value="{ThemeResource ControlStrokeColorDefaultBrush}"/>
+                        <Setter Property="BorderThickness" Value="1"/>
+                        <Setter Property="Padding" Value="23,5,23,6"/>
+                        <Setter Property="CornerRadius" Value="16"/>
+                        <Setter Property="HorizontalAlignment" Value="Left"/>
+                        <Setter Property="VerticalAlignment" Value="Center"/>
+                        <Setter Property="FocusVisualMargin" Value="{ThemeResource SelectorBarItemFocusVisualMargin}"/>
+                        <Setter Property="FontFamily" Value="{ThemeResource ContentControlThemeFontFamily}"/>
+                        <Setter Property="FontWeight" Value="Normal"/>
+                        <Setter Property="FontSize" Value="{ThemeResource ControlContentThemeFontSize}"/>
+                        <Setter Property="UseSystemFocusVisuals" Value="{StaticResource UseSystemFocusVisuals}"/>
+                        <Setter Property="Template">
+                            <Setter.Value>
+                                <ControlTemplate TargetType="SelectorBarItem">
+                                    <Grid Name="PART_ContainerRoot" Background="{TemplateBinding Background}"
+                                          BackgroundSizing="{TemplateBinding BackgroundSizing}" BorderBrush="{TemplateBinding BorderBrush}"
+                                          BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{TemplateBinding CornerRadius}">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto"/>
+                                            <ColumnDefinition Width="Auto"/>
+                                        </Grid.ColumnDefinitions>
+                                        <Grid.RowDefinitions>
+                                            <RowDefinition Height="Auto"/>
+                                            <RowDefinition Height="Auto"/>
+                                        </Grid.RowDefinitions>
+                                        <Grid.BackgroundTransition>
+                                            <BrushTransition Duration="0:0:0.083"/>
+                                        </Grid.BackgroundTransition>
+                                        <StackPanel Grid.Column="1" Margin="{TemplateBinding Padding}"
+                                                    HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                                    VerticalAlignment="{TemplateBinding VerticalContentAlignment}" Orientation="Horizontal"
+                                                    Spacing="{ThemeResource SelectorBarItemSpacing}">
+                                            <ContentPresenter Name="PART_IconVisual" Margin="{ThemeResource SelectorBarItemIconVisualMargin}"
+                                                              Content="{TemplateBinding Icon}" Foreground="{TemplateBinding Foreground}"
+                                                              RenderTransformOrigin="0.5,0.5">
+                                                <ContentPresenter.RenderTransform>
+                                                    <ScaleTransform ScaleX="{ThemeResource SelectorBarItemIconScale}"
+                                                                    ScaleY="{ThemeResource SelectorBarItemIconScale}"/>
+                                                </ContentPresenter.RenderTransform>
+                                            </ContentPresenter>
+                                            <TextBlock Name="PART_TextVisual" Margin="{ThemeResource SelectorBarItemTextVisualMargin}"
+                                                       FontFamily="{TemplateBinding FontFamily}" FontSize="{TemplateBinding FontSize}"
+                                                       FontWeight="{TemplateBinding FontWeight}" Foreground="{TemplateBinding Foreground}"
+                                                       Text="{TemplateBinding Text}" TextWrapping="Wrap"/>
+                                        </StackPanel>
+                                        <VisualStateManager.VisualStateGroups>
+                                            <VisualStateGroup x:Name="CombinedStates">
+                                                <VisualState x:Name="UnselectedNormal"/>
+                                                <VisualState x:Name="UnselectedPointerOver">
+                                                    <VisualState.Setters>
+                                                        <Setter Target="PART_TextVisual.Foreground" Value="{ThemeResource TextFillColorPrimaryBrush}"/>
+                                                        <Setter Target="PART_IconVisual.Foreground" Value="{ThemeResource TextFillColorPrimaryBrush}"/>
+                                                        <Setter Target="PART_ContainerRoot.Background" Value="{ThemeResource ControlFillColorSecondaryBrush}"/>
+                                                        <Setter Target="PART_ContainerRoot.BorderBrush" Value="{ThemeResource ControlStrokeColorDefaultBrush}"/>
+                                                    </VisualState.Setters>
+                                                </VisualState>
+                                                <VisualState x:Name="UnselectedPressed">
+                                                    <VisualState.Setters>
+                                                        <Setter Target="PART_TextVisual.Foreground" Value="{ThemeResource TextFillColorSecondaryBrush}"/>
+                                                        <Setter Target="PART_IconVisual.Foreground" Value="{ThemeResource TextFillColorSecondaryBrush}"/>
+                                                        <Setter Target="PART_ContainerRoot.Background" Value="{ThemeResource ControlFillColorSecondaryBrush}"/>
+                                                        <Setter Target="PART_ContainerRoot.BorderBrush" Value="{ThemeResource ControlStrokeColorDefaultBrush}"/>
+                                                    </VisualState.Setters>
+                                                </VisualState>
+                                                <VisualState x:Name="SelectedNormal">
+                                                    <VisualState.Setters>
+                                                        <Setter Target="PART_TextVisual.Foreground" Value="{ThemeResource TextOnAccentFillColorPrimaryBrush}"/>
+                                                        <Setter Target="PART_IconVisual.Foreground" Value="{ThemeResource TextOnAccentFillColorPrimaryBrush}"/>
+                                                        <Setter Target="PART_ContainerRoot.Background" Value="{ThemeResource AccentFillColorDefaultBrush}"/>
+                                                        <Setter Target="PART_ContainerRoot.BorderBrush" Value="{ThemeResource AccentFillColorDefaultBrush}"/>
+                                                    </VisualState.Setters>
+                                                </VisualState>
+                                                <VisualState x:Name="SelectedPointerOver">
+                                                    <VisualState.Setters>
+                                                        <Setter Target="PART_TextVisual.Foreground" Value="{ThemeResource TextOnAccentFillColorPrimaryBrush}"/>
+                                                        <Setter Target="PART_IconVisual.Foreground" Value="{ThemeResource TextOnAccentFillColorPrimaryBrush}"/>
+                                                        <Setter Target="PART_ContainerRoot.Background" Value="{ThemeResource AccentFillColorSecondaryBrush}"/>
+                                                        <Setter Target="PART_ContainerRoot.BorderBrush" Value="{ThemeResource AccentFillColorSecondaryBrush}"/>
+                                                    </VisualState.Setters>
+                                                </VisualState>
+                                                <VisualState x:Name="SelectedPressed">
+                                                    <VisualState.Setters>
+                                                        <Setter Target="PART_TextVisual.Foreground" Value="{ThemeResource TextOnAccentFillColorSecondaryBrush}"/>
+                                                        <Setter Target="PART_IconVisual.Foreground" Value="{ThemeResource TextOnAccentFillColorSecondaryBrush}"/>
+                                                        <Setter Target="PART_ContainerRoot.Background" Value="{ThemeResource AccentFillColorTertiaryBrush}"/>
+                                                        <Setter Target="PART_ContainerRoot.BorderBrush" Value="{ThemeResource AccentFillColorTertiaryBrush}"/>
+                                                    </VisualState.Setters>
+                                                </VisualState>
+                                            </VisualStateGroup>
+                                        </VisualStateManager.VisualStateGroups>
+                                    </Grid>
+                                </ControlTemplate>
+                            </Setter.Value>
+                        </Setter>
+                    </Style>
+                </ResourceDictionary>
+            </Grid.Resources>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Grid Name="HeaderHost"/>
+            <SelectorBar Name="FilterBar" Grid.Row="1" Margin="36,24,0,16" HorizontalAlignment="Center"
+                         Style="{StaticResource TokenSelectorBarStyle}">
+                <SelectorBarItem Text="{x:Tr Recent}" IsSelected="True" Style="{StaticResource TokenSelectorBarItemStyle}">
+                    <SelectorBarItem.Icon>
+                        <FontIcon Glyph="&#xE823;"/>
+                    </SelectorBarItem.Icon>
+                </SelectorBarItem>
+                <SelectorBarItem Name="FavoritesFilter" Text="{x:Tr Favorites}" Style="{StaticResource TokenSelectorBarItemStyle}">
+                    <SelectorBarItem.Icon>
+                        <FontIcon Glyph="&#xE734;"/>
+                    </SelectorBarItem.Icon>
+                </SelectorBarItem>
+            </SelectorBar>
+            <Border Name="SwitchHost" Grid.Row="2" Margin="36,0,36,36">
+                <Border.ChildTransitions>
+                    <TransitionCollection>
+                        <EntranceThemeTransition FromVerticalOffset="24" IsStaggeringEnabled="False"/>
+                    </TransitionCollection>
+                </Border.ChildTransitions>
+            </Border>
+        </Grid>
+    </ScrollViewer>
+    """

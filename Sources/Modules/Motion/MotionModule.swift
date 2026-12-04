@@ -15,7 +15,10 @@ public final class MotionModule: @MainActor Module {
                     docs: [
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                         (title: "Composition Animation - API", url: "https://learn.microsoft.com/windows/apps/develop/composition/visual-layer"),
-                        (title: "Guidelines - Xaml Property Animations", url: "https://learn.microsoft.com/windows/apps/develop/motion/xaml-property-animations"),
+                        (
+                            title: "Guidelines - Xaml Property Animations",
+                            url: "https://learn.microsoft.com/windows/apps/develop/motion/xaml-property-animations"
+                        ),
                     ],
                     examples: { _ in [] },
                 ),
@@ -26,7 +29,10 @@ public final class MotionModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Composition",
                     docs: [
                         (title: "Composition overview", url: "https://learn.microsoft.com/windows/apps/windows-app-sdk/composition"),
-                        (title: "ElementCompositionPreview - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.hosting.elementcompositionpreview"),
+                        (
+                            title: "ElementCompositionPreview - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.hosting.elementcompositionpreview"
+                        ),
                         (title: "Visual - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.composition.visual"),
                     ],
                     isNew: true,
@@ -38,8 +44,14 @@ public final class MotionModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Media.Animation",
                     baseClasses: ["Object"],
                     docs: [
-                        (title: "ConnectedAnimation - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.animation.connectedanimation"),
-                        (title: "ConnectedAnimationService - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.animation.connectedanimationservice"),
+                        (
+                            title: "ConnectedAnimation - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.animation.connectedanimation"
+                        ),
+                        (
+                            title: "ConnectedAnimationService - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.animation.connectedanimationservice"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/motion/connected-animation"),
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                     ],
@@ -50,7 +62,10 @@ public final class MotionModule: @MainActor Module {
                     tags: ["animation curve", "velocity"],
                     apiNamespace: "Microsoft.UI.Xaml.Media.Animation",
                     docs: [
-                        (title: "EasingFunctionBase - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.animation.easingfunctionbase"),
+                        (
+                            title: "EasingFunctionBase - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.animation.easingfunctionbase"
+                        ),
                         (title: "Timing and Easing", url: "https://learn.microsoft.com/windows/apps/design/motion/timing-and-easing"),
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                     ],
@@ -61,7 +76,10 @@ public final class MotionModule: @MainActor Module {
                     tags: ["implicit animation", "transition", "property animation"],
                     apiNamespace: "Microsoft.UI.Xaml",
                     docs: [
-                        (title: "Transitions - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.uielement.transitions"),
+                        (
+                            title: "Transitions - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.uielement.transitions"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/motion/motion-in-practice#implicit-animations"),
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                     ],
@@ -72,7 +90,10 @@ public final class MotionModule: @MainActor Module {
                     tags: ["page transition", "navigation transition", "NavigationTransitionInfo"],
                     apiNamespace: "Microsoft.UI.Xaml.Media.Animation",
                     docs: [
-                        (title: "NavigationThemeTransition - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Media.Animation.NavigationThemeTransition"),
+                        (
+                            title: "NavigationThemeTransition - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Media.Animation.NavigationThemeTransition"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/motion/page-transitions"),
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                     ],
@@ -83,8 +104,14 @@ public final class MotionModule: @MainActor Module {
                     tags: ["theme transition", "entrance animation", "EntranceThemeTransition"],
                     apiNamespace: "Microsoft.UI.Xaml",
                     docs: [
-                        (title: "Transitions - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.uielement.transitions"),
-                        (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/motion/xaml-animation#animations-available-in-the-library"),
+                        (
+                            title: "Transitions - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.uielement.transitions"
+                        ),
+                        (
+                            title: "Guidelines",
+                            url: "https://learn.microsoft.com/windows/apps/develop/motion/xaml-animation#animations-available-in-the-library"
+                        ),
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                     ],
                     examples: { _ in [] },
@@ -95,7 +122,10 @@ public final class MotionModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement"],
                     docs: [
-                        (title: "ParallaxView - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.Parallaxview"),
+                        (
+                            title: "ParallaxView - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.Parallaxview"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/motion/parallax"),
                     ],
                     sourcePath: "/ParallaxView",

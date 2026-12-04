@@ -24,33 +24,33 @@ func makeSearchEmptyView(query: String, context: WindowContext) -> UIElement {
 }
 
 private let emptyXAML = """
-<Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
-    <StackPanel VerticalAlignment="Center" Spacing="12">
-        <Image Name="NoResultsImage" Height="160" HorizontalAlignment="Center"/>
-        <TextBlock Name="NoResultsText" Style="{StaticResource TitleTextBlockStyle}" HorizontalAlignment="Center"/>
-        <TextBlock Style="{StaticResource BodyTextBlockStyle}" Text="{x:Tr Try a different search term or browse the samples below.}"
-                   HorizontalAlignment="Center" TextWrapping="Wrap" MaxWidth="500"/>
-        <InfoBar Title="{x:Tr Search tips}" IsOpen="True" IsClosable="False" MaxWidth="500"
-                 Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}">
-            <InfoBar.IconSource>
-                <FontIconSource Glyph="&#xEA80;"/>
-            </InfoBar.IconSource>
-            <InfoBar.Content>
-                <RichTextBlock Margin="0,-16,16,16" Foreground="{ThemeResource TextFillColorPrimaryBrush}">
-                    <Paragraph>• {x:Tr Search by sample name, for example, Button.}</Paragraph>
-                    <Paragraph>• {x:Tr Search by concept, for example, Data binding.}</Paragraph>
-                    <Paragraph>• {x:Tr Search by keyword, for example, Animation.}</Paragraph>
-                </RichTextBlock>
-            </InfoBar.Content>
-        </InfoBar>
-        <Button Name="ViewAllButton" Margin="0,12,0,0" Padding="15,9,15,10" HorizontalAlignment="Center"
-                Style="{StaticResource AccentButtonStyle}" CornerRadius="20"
-                AutomationProperties.Name="{x:Tr View all samples}">
-            <StackPanel Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
-                <FontIcon FontSize="14" Glyph="&#xF0E2;" VerticalAlignment="Center"/>
-                <TextBlock Text="{x:Tr View all samples}" VerticalAlignment="Center"/>
-            </StackPanel>
-        </Button>
-    </StackPanel>
-</Grid>
-"""
+    <Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+        <StackPanel VerticalAlignment="Center" Spacing="12">
+            <Image Name="NoResultsImage" Height="160" HorizontalAlignment="Center"/>
+            <TextBlock Name="NoResultsText" Style="{StaticResource TitleTextBlockStyle}" HorizontalAlignment="Center"/>
+            <TextBlock Style="{StaticResource BodyTextBlockStyle}" Text="{x:Tr Try a different search term or browse the samples below.}"
+                       HorizontalAlignment="Center" TextWrapping="Wrap" MaxWidth="500"/>
+            <InfoBar Title="{x:Tr Search tips}" IsOpen="True" IsClosable="False" MaxWidth="500"
+                     Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}">
+                <InfoBar.IconSource>
+                    <FontIconSource Glyph="&#xEA80;"/>
+                </InfoBar.IconSource>
+                <InfoBar.Content>
+                    <RichTextBlock Margin="0,-16,16,16" Foreground="{ThemeResource TextFillColorPrimaryBrush}">
+                        <Paragraph>• {x:Tr Search by sample name, for example, Button.}</Paragraph>
+                        <Paragraph>• {x:Tr Search by concept, for example, Data binding.}</Paragraph>
+                        <Paragraph>• {x:Tr Search by keyword, for example, Animation.}</Paragraph>
+                    </RichTextBlock>
+                </InfoBar.Content>
+            </InfoBar>
+            <Button Name="ViewAllButton" Margin="0,12,0,0" Padding="15,9,15,10" HorizontalAlignment="Center"
+                    Style="{StaticResource AccentButtonStyle}" CornerRadius="20"
+                    AutomationProperties.Name="{x:Tr View all samples}">
+                <StackPanel Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+                    <FontIcon FontSize="14" Glyph="&#xF0E2;" VerticalAlignment="Center"/>
+                    <TextBlock Text="{x:Tr View all samples}" VerticalAlignment="Center"/>
+                </StackPanel>
+            </Button>
+        </StackPanel>
+    </Grid>
+    """

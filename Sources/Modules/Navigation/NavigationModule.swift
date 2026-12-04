@@ -14,7 +14,10 @@ public final class NavigationModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Control"],
                     docs: [
-                        (title: "BreadcrumbBar - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.breadcrumbbar"),
+                        (
+                            title: "BreadcrumbBar - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.breadcrumbbar"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/breadcrumbbar"),
                     ],
                     sourcePath: "/Breadcrumb",
@@ -33,7 +36,10 @@ public final class NavigationModule: @MainActor Module {
                         "ContentControl",
                     ],
                     docs: [
-                        (title: "NavigationView - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.NavigationView"),
+                        (
+                            title: "NavigationView - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.NavigationView"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/navigationview"),
                     ],
                     sourcePath: "/NavigationView",
@@ -65,8 +71,14 @@ public final class NavigationModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Control"],
                     docs: [
-                        (title: "SelectorBar - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.selectorbar"),
-                        (title: "SelectorBarItem - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.selectorbaritem"),
+                        (
+                            title: "SelectorBar - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.selectorbar"
+                        ),
+                        (
+                            title: "SelectorBarItem - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.selectorbaritem"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/selector-bar"),
                     ],
                     sourcePath: "/SelectorBar/SelectorBar_themeresources.xaml",

@@ -15,7 +15,10 @@ public final class DesignModule: @MainActor Module {
                     docs: [
                         (title: "Colors in Windows 11", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/color"),
                         (title: "Windows UI Kit (Figma)", url: "https://aka.ms/WinUI/3.0-figma-toolkit"),
-                        (title: "WinUI Theme Resources (GitHub)", url: "https://github.com/microsoft/microsoft-ui-xaml/blob/main/controls/dev/CommonStyles/Common_themeresources_any.xaml"),
+                        (
+                            title: "WinUI Theme Resources (GitHub)",
+                            url: "https://github.com/microsoft/microsoft-ui-xaml/blob/main/controls/dev/CommonStyles/Common_themeresources_any.xaml"
+                        ),
                     ],
                     examples: { _ in [] },
                 ),
@@ -25,7 +28,10 @@ public final class DesignModule: @MainActor Module {
                     tags: ["path", "vector", "figures"],
                     docs: [
                         (title: "Geometry in Windows 11", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/geometry"),
-                        (title: "WinUI Theme Resources (GitHub)", url: "https://github.com/microsoft/microsoft-ui-xaml/blob/main/controls/dev/CommonStyles/Common_themeresources_any.xaml"),
+                        (
+                            title: "WinUI Theme Resources (GitHub)",
+                            url: "https://github.com/microsoft/microsoft-ui-xaml/blob/main/controls/dev/CommonStyles/Common_themeresources_any.xaml"
+                        ),
                     ],
                     examples: { _ in [] },
                 ),
@@ -46,7 +52,7 @@ public final class DesignModule: @MainActor Module {
                     image: "CompactSizing",
                     tags: ["margin", "padding", "layout spacing"],
                     docs: [
-                        (title: "Content design basics", url: "https://learn.microsoft.com/windows/apps/design/basics/content-basics"),
+                        (title: "Content design basics", url: "https://learn.microsoft.com/windows/apps/design/basics/content-basics")
                     ],
                     examples: { _ in [] },
                 ),
@@ -56,7 +62,10 @@ public final class DesignModule: @MainActor Module {
                     tags: ["font", "text style", "TitleTextBlockStyle", "BodyTextBlockStyle", "font size"],
                     docs: [
                         (title: "Typography in Windows Apps", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/typography"),
-                        (title: "XAML theme resources", url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-theme-resources#the-xaml-type-ramp"),
+                        (
+                            title: "XAML theme resources",
+                            url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-theme-resources#the-xaml-type-ramp"
+                        ),
                     ],
                     sourcePath: "/CommonStyles/TextBlock_themeresources.xaml",
                     examples: { _ in [] },

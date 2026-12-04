@@ -45,7 +45,10 @@ public final class StatusAndInfoModule: @MainActor Module {
                         "RangeBase",
                     ],
                     docs: [
-                        (title: "ProgressBar - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.ProgressBar"),
+                        (
+                            title: "ProgressBar - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.ProgressBar"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/progress-controls"),
                     ],
                     sourcePath: "/ProgressBar",
@@ -57,7 +60,10 @@ public final class StatusAndInfoModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Control"],
                     docs: [
-                        (title: "ProgressRing - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.progressring"),
+                        (
+                            title: "ProgressRing - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.progressring"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/progress-controls"),
                     ],
                     sourcePath: "/ProgressRing",

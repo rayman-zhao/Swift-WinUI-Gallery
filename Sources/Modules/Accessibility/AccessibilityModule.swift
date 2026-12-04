@@ -14,7 +14,10 @@ public final class AccessibilityModule: @MainActor Module {
                     tags: ["high contrast", "WCAG", "accessibility"],
                     docs: [
                         (title: "Accessibility overview", url: "https://learn.microsoft.com/windows/apps/design/accessibility/accessibility-overview"),
-                        (title: "Automation Properties - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.automation.automationproperties"),
+                        (
+                            title: "Automation Properties - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.automation.automationproperties"
+                        ),
                     ],
                     examples: { _ in [] },
                 ),
@@ -28,8 +31,14 @@ public final class AccessibilityModule: @MainActor Module {
                         (title: "Keyboard interactions", url: "https://learn.microsoft.com/windows/apps/develop/input/keyboard-interactions"),
                         (title: "Access keys", url: "https://learn.microsoft.com/windows/apps/develop/input/access-keys"),
                         (title: "Keyboard accelerators", url: "https://learn.microsoft.com/windows/apps/develop/input/keyboard-accelerators"),
-                        (title: "Focus navigation for keyboard, gamepad, remote control, and accessibility tools", url: "https://learn.microsoft.com/windows/apps/develop/input/focus-navigation"),
-                        (title: "Automation Properties - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.automation.automationproperties"),
+                        (
+                            title: "Focus navigation for keyboard, gamepad, remote control, and accessibility tools",
+                            url: "https://learn.microsoft.com/windows/apps/develop/input/focus-navigation"
+                        ),
+                        (
+                            title: "Automation Properties - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.automation.automationproperties"
+                        ),
                     ],
                     examples: { _ in [] },
                 ),
@@ -39,10 +48,19 @@ public final class AccessibilityModule: @MainActor Module {
                     tags: ["Narrator", "AutomationProperties", "assistive technology", "accessibility"],
                     docs: [
                         (title: "Accessibility overview", url: "https://learn.microsoft.com/windows/apps/design/accessibility/accessibility-overview"),
-                        (title: "Expose basic accessibility information", url: "https://learn.microsoft.com/windows/apps/design/accessibility/basic-accessibility-information"),
+                        (
+                            title: "Expose basic accessibility information",
+                            url: "https://learn.microsoft.com/windows/apps/design/accessibility/basic-accessibility-information"
+                        ),
                         (title: "Landmarks and Headings", url: "https://learn.microsoft.com/windows/apps/design/accessibility/landmarks-and-headings"),
-                        (title: "Accessible text requirements", url: "https://learn.microsoft.com/windows/apps/design/accessibility/accessible-text-requirements"),
-                        (title: "Complete guide to Narrator", url: "https://support.microsoft.com/windows/complete-guide-to-narrator-e4397a0d-ef4f-b386-d8ae-c172f109bdb1"),
+                        (
+                            title: "Accessible text requirements",
+                            url: "https://learn.microsoft.com/windows/apps/design/accessibility/accessible-text-requirements"
+                        ),
+                        (
+                            title: "Complete guide to Narrator",
+                            url: "https://support.microsoft.com/windows/complete-guide-to-narrator-e4397a0d-ef4f-b386-d8ae-c172f109bdb1"
+                        ),
                     ],
                     examples: { _ in [] },
                 ),

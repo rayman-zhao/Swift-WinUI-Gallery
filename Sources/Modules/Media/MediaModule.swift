@@ -14,7 +14,10 @@ public final class MediaModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement"],
                     docs: [
-                        (title: "AnimatedVisualPlayer - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer"),
+                        (
+                            title: "AnimatedVisualPlayer - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/animated-visual-player"),
                         (title: "Full Samples", url: "ms-windows-store://pdp/?productid=9N3J5TG8FF7F"),
                         (title: "Tutorials", url: "https://learn.microsoft.com/windows/communitytoolkit/animations/lottie#tutorials"),
@@ -63,7 +66,10 @@ public final class MediaModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Control"],
                     docs: [
-                        (title: "MediaPlayerElement - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.MediaPlayerElement"),
+                        (
+                            title: "MediaPlayerElement - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.MediaPlayerElement"
+                        ),
                         (title: "Media Playback", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/media-playback"),
                     ],
                     sourcePath: "/CommonStyles/MediaTransportControls_themeresources.xaml",
@@ -75,7 +81,10 @@ public final class MediaModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Xaml.Controls",
                     baseClasses: ["Object", "DependencyObject", "UIElement", "FrameworkElement", "Control"],
                     docs: [
-                        (title: "PersonPicture - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.PersonPicture"),
+                        (
+                            title: "PersonPicture - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.Controls.PersonPicture"
+                        ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/person-picture"),
                     ],
                     sourcePath: "/PersonPicture",

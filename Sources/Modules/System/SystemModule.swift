@@ -14,7 +14,10 @@ public final class SystemModule: @MainActor Module {
                     apiNamespace: "Windows.ApplicationModel.DataTransfer",
                     docs: [
                         (title: "Clipboard - API", url: "https://learn.microsoft.com/uwp/api/windows.applicationmodel.datatransfer.clipboard"),
-                        (title: "ClipboardContentOptions - API", url: "https://learn.microsoft.com/uwp/api/windows.applicationmodel.datatransfer.clipboardcontentoptions"),
+                        (
+                            title: "ClipboardContentOptions - API",
+                            url: "https://learn.microsoft.com/uwp/api/windows.applicationmodel.datatransfer.clipboardcontentoptions"
+                        ),
                         (title: "Copy and paste - Guide", url: "https://learn.microsoft.com/windows/apps/develop/communication/copy-and-paste"),
                     ],
                     examples: { _ in [] },
@@ -36,9 +39,18 @@ public final class SystemModule: @MainActor Module {
                     apiNamespace: "Microsoft.Windows.Storage.Pickers",
                     baseClasses: ["Object"],
                     docs: [
-                        (title: "FileOpenPicker - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.storage.pickers.fileopenpicker"),
-                        (title: "FileSavePicker - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.storage.pickers.filesavepicker"),
-                        (title: "FolderPicker - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.storage.pickers.folderpicker"),
+                        (
+                            title: "FileOpenPicker - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.storage.pickers.fileopenpicker"
+                        ),
+                        (
+                            title: "FileSavePicker - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.storage.pickers.filesavepicker"
+                        ),
+                        (
+                            title: "FolderPicker - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.storage.pickers.folderpicker"
+                        ),
                         (title: "Open files and folders with pickers", url: "https://learn.microsoft.com/windows/apps/develop/files/using-file-folder-pickers"),
                         (title: "Save a file with a picker", url: "https://learn.microsoft.com/windows/apps/develop/files/pickers-save-file"),
                     ],

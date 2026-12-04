@@ -14,9 +14,19 @@ public final class ShellModule: @MainActor Module {
                     apiNamespace: "Microsoft.Windows.Notifications",
                     baseClasses: ["Object"],
                     docs: [
-                        (title: "AppNotification - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.appnotifications.appnotification"),
-                        (title: "AppNotificationManager - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.appnotifications.appnotificationmanager"),
-                        (title: "AppNotificationBuilder - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.appnotifications.builder.appnotificationbuilder"),
+                        (
+                            title: "AppNotification - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.appnotifications.appnotification"
+                        ),
+                        (
+                            title: "AppNotificationManager - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.appnotifications.appnotificationmanager"
+                        ),
+                        (
+                            title: "AppNotificationBuilder - API",
+                            url:
+                                "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.appnotifications.builder.appnotificationbuilder"
+                        ),
                         (title: "Toast notifications", url: "https://learn.microsoft.com/windows/apps/develop/notifications/app-notifications/"),
                     ],
                     isNew: true,
@@ -29,9 +39,18 @@ public final class ShellModule: @MainActor Module {
                     apiNamespace: "Microsoft.Windows.BadgeNotifications",
                     baseClasses: ["Object"],
                     docs: [
-                        (title: "BadgeNotificationManager - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.badgenotifications.badgenotificationmanager"),
-                        (title: "BadgeNotificationGlyph Enum", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.badgenotifications.badgenotificationglyph"),
-                        (title: "Badge notifications", url: "https://learn.microsoft.com/windows/apps/develop/notifications/badges#set-a-badge-in-a-windows-app-sdk-app"),
+                        (
+                            title: "BadgeNotificationManager - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.badgenotifications.badgenotificationmanager"
+                        ),
+                        (
+                            title: "BadgeNotificationGlyph Enum",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.windows.badgenotifications.badgenotificationglyph"
+                        ),
+                        (
+                            title: "Badge notifications",
+                            url: "https://learn.microsoft.com/windows/apps/develop/notifications/badges#set-a-badge-in-a-windows-app-sdk-app"
+                        ),
                     ],
                     isNew: true,
                     examples: { _ in [] },

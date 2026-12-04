@@ -20,8 +20,14 @@ public final class FundamentalsModule: @MainActor Module {
                         "lightweight styling",
                     ],
                     docs: [
-                        (title: "ResourceDictionary and XAML resource references", url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-resource-dictionary"),
-                        (title: "ResourceDictionary - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.resourcedictionary"),
+                        (
+                            title: "ResourceDictionary and XAML resource references",
+                            url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-resource-dictionary"
+                        ),
+                        (
+                            title: "ResourceDictionary - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.resourcedictionary"
+                        ),
                         (title: "XAML theme resources", url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-theme-resources"),
                     ],
                     isNew: true,
@@ -57,7 +63,10 @@ public final class FundamentalsModule: @MainActor Module {
                         (title: "{x:Bind} markup extension", url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/x-bind-markup-extension"),
                         (title: "{Binding} markup extension", url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/binding-markup-extension"),
                         (title: "Binding - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.binding"),
-                        (title: "IValueConverter Interface - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.ivalueconverter"),
+                        (
+                            title: "IValueConverter Interface - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.ivalueconverter"
+                        ),
                     ],
                     isNew: true,
                     examples: { _ in [] },
@@ -76,9 +85,15 @@ public final class FundamentalsModule: @MainActor Module {
                     baseClasses: ["Object", "DependencyObject", "FrameworkTemplate"],
                     docs: [
                         (title: "XAML Control Templates", url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-control-templates"),
-                        (title: "ControlTemplate - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.controltemplate"),
+                        (
+                            title: "ControlTemplate - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.controltemplate"
+                        ),
                         (title: "DataTemplate - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.datatemplate"),
-                        (title: "ItemsPanelTemplate - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspaneltemplate"),
+                        (
+                            title: "ItemsPanelTemplate - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspaneltemplate"
+                        ),
                     ],
                     isNew: true,
                     examples: { _ in [] },
@@ -92,7 +107,10 @@ public final class FundamentalsModule: @MainActor Module {
                     docs: [
                         (title: "Build XAML controls", url: "https://learn.microsoft.com/windows/apps/winui/winui3/xaml-templated-controls-winui-3"),
                         (title: "Control - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.control"),
-                        (title: "UserControl - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.usercontrol"),
+                        (
+                            title: "UserControl - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.usercontrol"
+                        ),
                     ],
                     isNew: true,
                     examples: { _ in [] },
@@ -103,8 +121,14 @@ public final class FundamentalsModule: @MainActor Module {
                     tags: ["IXamlCondition", "conditional XAML", "markup extension"],
                     apiNamespace: "Microsoft.UI.Xaml.Markup",
                     docs: [
-                        (title: "IXamlCondition - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.markup.ixamlcondition"),
-                        (title: "Create custom XAML conditions", url: "https://learn.microsoft.com/windows/apps/develop/testing/conditional-xaml#create-custom-conditions"),
+                        (
+                            title: "IXamlCondition - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.markup.ixamlcondition"
+                        ),
+                        (
+                            title: "Create custom XAML conditions",
+                            url: "https://learn.microsoft.com/windows/apps/develop/testing/conditional-xaml#create-custom-conditions"
+                        ),
                     ],
                     isNew: true,
                     examples: { _ in [] },
@@ -113,7 +137,7 @@ public final class FundamentalsModule: @MainActor Module {
                     id: "ScratchPad",
                     tags: ["playground", "sandbox", "test markup"],
                     docs: [
-                        (title: "XamlReader - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.markup.xamlreader"),
+                        (title: "XamlReader - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.markup.xamlreader")
                     ],
                     examples: { _ in [] },
                 ),

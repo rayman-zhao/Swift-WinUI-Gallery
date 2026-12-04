@@ -45,91 +45,91 @@ final class HorizontalScroller {
 // 各状态的 Storyboard 换成等价的离散 Setter。
 // TODO: 上游按钮图标是随状态变化的 AnimatedIcon，这里是静态的 FontIcon。
 private let xaml = """
-<Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-    <Grid.Resources>
-        <ResourceDictionary>
-            <Style x:Key="ScrollButtonStyle" TargetType="Button">
-                <Setter Property="Background" Value="{ThemeResource FlipViewNextPreviousButtonBackground}"/>
-                <Setter Property="BackgroundSizing" Value="InnerBorderEdge"/>
-                <Setter Property="Foreground" Value="{ThemeResource ButtonForeground}"/>
-                <Setter Property="BorderBrush" Value="{ThemeResource FlipViewNextPreviousButtonBorderBrush}"/>
-                <Setter Property="BorderThickness" Value="1"/>
-                <Setter Property="Padding" Value="0"/>
-                <Setter Property="HorizontalAlignment" Value="Left"/>
-                <Setter Property="VerticalAlignment" Value="Center"/>
-                <Setter Property="FontFamily" Value="{ThemeResource ContentControlThemeFontFamily}"/>
-                <Setter Property="FontWeight" Value="Normal"/>
-                <Setter Property="FontSize" Value="{ThemeResource ControlContentThemeFontSize}"/>
-                <Setter Property="UseSystemFocusVisuals" Value="{StaticResource UseSystemFocusVisuals}"/>
-                <Setter Property="FocusVisualMargin" Value="-3"/>
-                <Setter Property="CornerRadius" Value="{ThemeResource ControlCornerRadius}"/>
-                <Setter Property="Template">
-                    <Setter.Value>
-                        <ControlTemplate TargetType="Button">
-                            <ContentPresenter Name="ContentPresenter" Padding="{TemplateBinding Padding}"
-                                              HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
-                                              VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}"
-                                              AutomationProperties.AccessibilityView="Raw"
-                                              Background="{TemplateBinding Background}" BackgroundSizing="{TemplateBinding BackgroundSizing}"
-                                              BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}"
-                                              Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}"
-                                              ContentTransitions="{TemplateBinding ContentTransitions}" CornerRadius="{TemplateBinding CornerRadius}">
-                                <ContentPresenter.BackgroundTransition>
-                                    <BrushTransition Duration="0:0:0.083"/>
-                                </ContentPresenter.BackgroundTransition>
-                                <VisualStateManager.VisualStateGroups>
-                                    <VisualStateGroup x:Name="CommonStates">
-                                        <VisualState x:Name="Normal"/>
-                                        <VisualState x:Name="PointerOver">
-                                            <VisualState.Setters>
-                                                <Setter Target="ContentPresenter.Background"
-                                                        Value="{ThemeResource FlipViewNextPreviousButtonBackgroundPointerOver}"/>
-                                                <Setter Target="ContentPresenter.BorderBrush"
-                                                        Value="{ThemeResource FlipViewNextPreviousButtonBorderBrushPointerOver}"/>
-                                                <Setter Target="ContentPresenter.Foreground"
-                                                        Value="{ThemeResource FlipViewNextPreviousArrowForegroundPointerOver}"/>
-                                            </VisualState.Setters>
-                                        </VisualState>
-                                        <VisualState x:Name="Pressed">
-                                            <VisualState.Setters>
-                                                <Setter Target="ContentPresenter.Background"
-                                                        Value="{ThemeResource FlipViewNextPreviousButtonBackgroundPressed}"/>
-                                                <Setter Target="ContentPresenter.BorderBrush"
-                                                        Value="{ThemeResource FlipViewNextPreviousButtonBorderBrushPressed}"/>
-                                                <Setter Target="ContentPresenter.Foreground"
-                                                        Value="{ThemeResource FlipViewNextPreviousArrowForegroundPressed}"/>
-                                            </VisualState.Setters>
-                                        </VisualState>
-                                        <VisualState x:Name="Disabled">
-                                            <VisualState.Setters>
-                                                <Setter Target="ContentPresenter.Background" Value="{ThemeResource ButtonBackgroundDisabled}"/>
-                                                <Setter Target="ContentPresenter.BorderBrush" Value="{ThemeResource ButtonBorderBrushDisabled}"/>
-                                                <Setter Target="ContentPresenter.Foreground" Value="{ThemeResource ButtonForegroundDisabled}"/>
-                                            </VisualState.Setters>
-                                        </VisualState>
-                                    </VisualStateGroup>
-                                </VisualStateManager.VisualStateGroups>
-                            </ContentPresenter>
-                        </ControlTemplate>
-                    </Setter.Value>
-                </Setter>
-            </Style>
-        </ResourceDictionary>
-    </Grid.Resources>
-    <ScrollViewer Name="Scroller" HorizontalScrollBarVisibility="Hidden" HorizontalScrollMode="Enabled"
-                  VerticalScrollBarVisibility="Hidden" VerticalScrollMode="Disabled">
-        <ContentPresenter Name="ContentHost" Margin="36,0,36,0"/>
-    </ScrollViewer>
-    <Button Name="ScrollBackButton" Width="16" Height="38" Margin="8,-16,0,0" Visibility="Collapsed"
-            AutomationProperties.Name="{x:Tr Scroll left}" Style="{StaticResource ScrollButtonStyle}"
-            ToolTipService.ToolTip="{x:Tr Scroll left}">
-        <FontIcon FontSize="{ThemeResource FlipViewButtonFontSize}" Glyph="&#xEDD9;"/>
-    </Button>
-    <Button Name="ScrollForwardButton" Width="16" Height="38" Margin="0,-16,8,0" HorizontalAlignment="Right"
-            AutomationProperties.Name="{x:Tr Scroll right}" Style="{StaticResource ScrollButtonStyle}"
-            ToolTipService.ToolTip="{x:Tr Scroll right}">
-        <FontIcon FontSize="{ThemeResource FlipViewButtonFontSize}" Glyph="&#xEDDA;"/>
-    </Button>
-</Grid>
-"""
+    <Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+          xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+        <Grid.Resources>
+            <ResourceDictionary>
+                <Style x:Key="ScrollButtonStyle" TargetType="Button">
+                    <Setter Property="Background" Value="{ThemeResource FlipViewNextPreviousButtonBackground}"/>
+                    <Setter Property="BackgroundSizing" Value="InnerBorderEdge"/>
+                    <Setter Property="Foreground" Value="{ThemeResource ButtonForeground}"/>
+                    <Setter Property="BorderBrush" Value="{ThemeResource FlipViewNextPreviousButtonBorderBrush}"/>
+                    <Setter Property="BorderThickness" Value="1"/>
+                    <Setter Property="Padding" Value="0"/>
+                    <Setter Property="HorizontalAlignment" Value="Left"/>
+                    <Setter Property="VerticalAlignment" Value="Center"/>
+                    <Setter Property="FontFamily" Value="{ThemeResource ContentControlThemeFontFamily}"/>
+                    <Setter Property="FontWeight" Value="Normal"/>
+                    <Setter Property="FontSize" Value="{ThemeResource ControlContentThemeFontSize}"/>
+                    <Setter Property="UseSystemFocusVisuals" Value="{StaticResource UseSystemFocusVisuals}"/>
+                    <Setter Property="FocusVisualMargin" Value="-3"/>
+                    <Setter Property="CornerRadius" Value="{ThemeResource ControlCornerRadius}"/>
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="Button">
+                                <ContentPresenter Name="ContentPresenter" Padding="{TemplateBinding Padding}"
+                                                  HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                                  VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}"
+                                                  AutomationProperties.AccessibilityView="Raw"
+                                                  Background="{TemplateBinding Background}" BackgroundSizing="{TemplateBinding BackgroundSizing}"
+                                                  BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}"
+                                                  Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}"
+                                                  ContentTransitions="{TemplateBinding ContentTransitions}" CornerRadius="{TemplateBinding CornerRadius}">
+                                    <ContentPresenter.BackgroundTransition>
+                                        <BrushTransition Duration="0:0:0.083"/>
+                                    </ContentPresenter.BackgroundTransition>
+                                    <VisualStateManager.VisualStateGroups>
+                                        <VisualStateGroup x:Name="CommonStates">
+                                            <VisualState x:Name="Normal"/>
+                                            <VisualState x:Name="PointerOver">
+                                                <VisualState.Setters>
+                                                    <Setter Target="ContentPresenter.Background"
+                                                            Value="{ThemeResource FlipViewNextPreviousButtonBackgroundPointerOver}"/>
+                                                    <Setter Target="ContentPresenter.BorderBrush"
+                                                            Value="{ThemeResource FlipViewNextPreviousButtonBorderBrushPointerOver}"/>
+                                                    <Setter Target="ContentPresenter.Foreground"
+                                                            Value="{ThemeResource FlipViewNextPreviousArrowForegroundPointerOver}"/>
+                                                </VisualState.Setters>
+                                            </VisualState>
+                                            <VisualState x:Name="Pressed">
+                                                <VisualState.Setters>
+                                                    <Setter Target="ContentPresenter.Background"
+                                                            Value="{ThemeResource FlipViewNextPreviousButtonBackgroundPressed}"/>
+                                                    <Setter Target="ContentPresenter.BorderBrush"
+                                                            Value="{ThemeResource FlipViewNextPreviousButtonBorderBrushPressed}"/>
+                                                    <Setter Target="ContentPresenter.Foreground"
+                                                            Value="{ThemeResource FlipViewNextPreviousArrowForegroundPressed}"/>
+                                                </VisualState.Setters>
+                                            </VisualState>
+                                            <VisualState x:Name="Disabled">
+                                                <VisualState.Setters>
+                                                    <Setter Target="ContentPresenter.Background" Value="{ThemeResource ButtonBackgroundDisabled}"/>
+                                                    <Setter Target="ContentPresenter.BorderBrush" Value="{ThemeResource ButtonBorderBrushDisabled}"/>
+                                                    <Setter Target="ContentPresenter.Foreground" Value="{ThemeResource ButtonForegroundDisabled}"/>
+                                                </VisualState.Setters>
+                                            </VisualState>
+                                        </VisualStateGroup>
+                                    </VisualStateManager.VisualStateGroups>
+                                </ContentPresenter>
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </ResourceDictionary>
+        </Grid.Resources>
+        <ScrollViewer Name="Scroller" HorizontalScrollBarVisibility="Hidden" HorizontalScrollMode="Enabled"
+                      VerticalScrollBarVisibility="Hidden" VerticalScrollMode="Disabled">
+            <ContentPresenter Name="ContentHost" Margin="36,0,36,0"/>
+        </ScrollViewer>
+        <Button Name="ScrollBackButton" Width="16" Height="38" Margin="8,-16,0,0" Visibility="Collapsed"
+                AutomationProperties.Name="{x:Tr Scroll left}" Style="{StaticResource ScrollButtonStyle}"
+                ToolTipService.ToolTip="{x:Tr Scroll left}">
+            <FontIcon FontSize="{ThemeResource FlipViewButtonFontSize}" Glyph="&#xEDD9;"/>
+        </Button>
+        <Button Name="ScrollForwardButton" Width="16" Height="38" Margin="0,-16,8,0" HorizontalAlignment="Right"
+                AutomationProperties.Name="{x:Tr Scroll right}" Style="{StaticResource ScrollButtonStyle}"
+                ToolTipService.ToolTip="{x:Tr Scroll right}">
+            <FontIcon FontSize="{ThemeResource FlipViewButtonFontSize}" Glyph="&#xEDDA;"/>
+        </Button>
+    </Grid>
+    """

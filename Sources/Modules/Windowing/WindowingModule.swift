@@ -16,10 +16,22 @@ public final class WindowingModule: @MainActor Module {
                     docs: [
                         (title: "AppWindow - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.appwindow"),
                         (title: "Window - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.window"),
-                        (title: "AppWindowPresenter - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.appwindowpresenter"),
-                        (title: "OverlappedPresenter - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.overlappedpresenter"),
-                        (title: "FullScreenPresenter - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.fullscreenpresenter"),
-                        (title: "CompactOverlayPresenter - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.compactoverlaypresenter"),
+                        (
+                            title: "AppWindowPresenter - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.appwindowpresenter"
+                        ),
+                        (
+                            title: "OverlappedPresenter - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.overlappedpresenter"
+                        ),
+                        (
+                            title: "FullScreenPresenter - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.fullscreenpresenter"
+                        ),
+                        (
+                            title: "CompactOverlayPresenter - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.compactoverlaypresenter"
+                        ),
                         (title: "Manage app windows", url: "https://learn.microsoft.com/windows/apps/develop/ui/manage-app-windows"),
                         (title: "Windowing overview", url: "https://learn.microsoft.com/windows/apps/develop/ui/windowing-overview"),
                     ],
@@ -33,7 +45,10 @@ public final class WindowingModule: @MainActor Module {
                     apiNamespace: "Microsoft.UI.Windowing",
                     baseClasses: ["Object"],
                     docs: [
-                        (title: "AppWindowTitleBar - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.appwindowtitlebar"),
+                        (
+                            title: "AppWindowTitleBar - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.windowing.appwindowtitlebar"
+                        ),
                         (title: "Customize the title bar", url: "https://learn.microsoft.com/windows/apps/develop/title-bar"),
                     ],
                     examples: { _ in [] },
@@ -74,7 +89,10 @@ public final class WindowingModule: @MainActor Module {
                     docs: [
                         (title: "Windowing overview", url: "https://learn.microsoft.com/windows/apps/develop/ui/windowing-overview"),
                         (title: "Manage app windows", url: "https://learn.microsoft.com/windows/apps/develop/ui/manage-app-windows"),
-                        (title: "Window - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.window?view=windows-app-sdk-2.0-experimental"),
+                        (
+                            title: "Window - API",
+                            url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.window?view=windows-app-sdk-2.0-experimental"
+                        ),
                     ],
                     isNew: true,
                     examples: { _ in [] },
