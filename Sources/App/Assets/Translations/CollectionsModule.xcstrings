@@ -357,6 +357,533 @@
           }
         }
       }
+    },
+    "A simple FlipView with items declared inline." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple FlipView with items declared inline."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内联声明项的简单 FlipView。"
+          }
+        }
+      }
+    },
+    "A FlipView showing bound data with a data template." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A FlipView showing bound data with a data template."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用数据模板显示绑定数据的 FlipView。"
+          }
+        }
+      }
+    },
+    "Vertical FlipView" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vertical FlipView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "垂直 FlipView"
+          }
+        }
+      }
+    },
+    "Basic GridView with Simple DataTemplate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basic GridView with Simple DataTemplate"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带简单 DataTemplate 的基本 GridView"
+          }
+        }
+      }
+    },
+    "GridView with Layout Customization" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GridView with Layout Customization"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自定义布局的 GridView"
+          }
+        }
+      }
+    },
+    "Content inside of a GridView." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Content inside of a GridView."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GridView 中的内容。"
+          }
+        }
+      }
+    },
+    "Basic ListView with Simple DataTemplate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basic ListView with Simple DataTemplate"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带简单 DataTemplate 的基本 ListView"
+          }
+        }
+      }
+    },
+    "ListView with Selection Support" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ListView with Selection Support"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "支持选择的 ListView"
+          }
+        }
+      }
+    },
+    "ListViews with Drag, Drop, and Reordering Support" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ListViews with Drag, Drop, and Reordering Support"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "支持拖放和重新排序的 ListView"
+          }
+        }
+      }
+    },
+    "ListView with filtering" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ListView with filtering"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带筛选的 ListView"
+          }
+        }
+      }
+    },
+    "ListView for Messaging or Data Logging" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ListView for Messaging or Data Logging"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于消息或数据日志的 ListView"
+          }
+        }
+      }
+    },
+    "ListView with Images" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ListView with Images"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带图像的 ListView"
+          }
+        }
+      }
+    },
+    "ListView with context menus" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ListView with context menus"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带上下文菜单的 ListView"
+          }
+        }
+      }
+    },
+    "Save and restore the scroll position using ListViewPersistenceHelper." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save and restore the scroll position using ListViewPersistenceHelper."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 ListViewPersistenceHelper 保存和还原滚动位置。"
+          }
+        }
+      }
+    },
+    "Scroll a ListView programmatically with ScrollIntoView." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scroll a ListView programmatically with ScrollIntoView."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 ScrollIntoView 以编程方式滚动 ListView。"
+          }
+        }
+      }
+    },
+    "A simple TreeView with drag and drop support" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple TreeView with drag and drop support"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "支持拖放的简单 TreeView"
+          }
+        }
+      }
+    },
+    "A TreeView with Multi-selection enabled" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A TreeView with Multi-selection enabled"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "启用了多选的 TreeView"
+          }
+        }
+      }
+    },
+    "A TreeView with DataBinding Using ItemSource" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A TreeView with DataBinding Using ItemSource"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 ItemSource 进行数据绑定的 TreeView"
+          }
+        }
+      }
+    },
+    "A TreeView with ItemTemplateSelector" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A TreeView with ItemTemplateSelector"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带 ItemTemplateSelector 的 TreeView"
+          }
+        }
+      }
+    },
+    "Basic PullToRefresh" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basic PullToRefresh"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基本 PullToRefresh"
+          }
+        }
+      }
+    },
+    "Custom Icon PullToRefresh" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom Icon PullToRefresh"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带自定义图标的 PullToRefresh"
+          }
+        }
+      }
+    },
+    "Basic, non-interactive items laid out by ItemsRepeater" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basic, non-interactive items laid out by ItemsRepeater"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "由 ItemsRepeater 排列的基本非交互项"
+          }
+        }
+      }
+    },
+    "Virtualizing, scrollable list of items laid out by ItemsRepeater" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Virtualizing, scrollable list of items laid out by ItemsRepeater"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "由 ItemsRepeater 排列的虚拟化可滚动项列表"
+          }
+        }
+      }
+    },
+    "ItemsRepeater with mixed-type collection" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ItemsRepeater with mixed-type collection"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带混合类型集合的 ItemsRepeater"
+          }
+        }
+      }
+    },
+    "Laying out nested ItemsRepeaters" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laying out nested ItemsRepeaters"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "排列嵌套的 ItemsRepeater"
+          }
+        }
+      }
+    },
+    "Animated Scrolling and Content Display" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Animated Scrolling and Content Display"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带动画的滚动和内容显示"
+          }
+        }
+      }
+    },
+    "Virtualized, Content-Heavy Layout with Filtering and Sorting" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Virtualized, Content-Heavy Layout with Filtering and Sorting"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带筛选和排序的虚拟化重内容布局"
+          }
+        }
+      }
+    },
+    "Basic ItemsView" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basic ItemsView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基本 ItemsView"
+          }
+        }
+      }
+    },
+    "ItemsView with swappable layouts" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ItemsView with swappable layouts"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可切换布局的 ItemsView"
+          }
+        }
+      }
+    },
+    "ItemsView item invocation and selection" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ItemsView item invocation and selection"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ItemsView 的项调用和选择"
+          }
+        }
+      }
+    },
+    "ListView with Grouped Headers" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ListView with Grouped Headers"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带分组表头的 ListView"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"
