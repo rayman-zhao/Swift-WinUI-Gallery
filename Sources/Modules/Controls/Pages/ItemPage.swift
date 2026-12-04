@@ -25,7 +25,7 @@ final class ItemPage: GalleryPage {
     }
 
     override var content: UIElement? {
-        let scroll: ScrollView = App.context.requireXaml(withString: xaml)
+        let scroll: ScrollViewer = App.context.requireXaml(withString: xaml)
         let description: TextBlock = scroll.requireElement("Description")
         description.text = item.localizedDescription
         description.visibility = description.text.isEmpty ? .collapsed : .visible
@@ -61,12 +61,14 @@ final class ItemPage: GalleryPage {
 }
 
 // 示例之间以及与描述之间的 16 px 间距由示例自己带（同上游 ControlExample 的 Margin）。
+// 页面滚动用 ScrollViewer 而不是 ScrollView（同上游）：ScrollView 在合成层直接接管滚轮，内层不吃的滚轮链给外层去滚页面，
+// 绕过了 FlipView 这类靠 PointerWheelChanged 类处理器翻页的控件；ScrollViewer 走路由事件，按冒泡顺序和它们配合。
 private let xaml = """
-    <ScrollView xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-                VerticalScrollBarVisibility="Auto" VerticalScrollMode="Auto">
+    <ScrollViewer xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                  VerticalScrollBarVisibility="Auto" VerticalScrollMode="Auto">
         <StackPanel Name="Root" Padding="32,0,32,36">
             <TextBlock Name="Description" MaxWidth="1064" HorizontalAlignment="Left" Margin="0,4,24,0" TextWrapping="Wrap"/>
             <StackPanel Name="Examples"/>
         </StackPanel>
-    </ScrollView>
+    </ScrollViewer>
     """
