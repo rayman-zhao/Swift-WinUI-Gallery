@@ -14,6 +14,9 @@ info.plist
 /*.ico
 /*.png
 /*.h
+/*.jpg
+/*.txt
+/*.manifest
 
 # MSIX 打包的暂存目录与产物
 MSIX/package
