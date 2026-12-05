@@ -134,7 +134,8 @@ enum GridViewSample {
                     fill(item, in: root)
                 }
                 let applySpacing = { (gridView: GridView) in
-                    let spacing = Thickness(left: columnSpace.value, top: rowSpace.value, right: columnSpace.value, bottom: rowSpace.value)
+                    let column = Double(int32(columnSpace.value)), row = Double(int32(rowSpace.value))
+                    let spacing = Thickness(left: column, top: row, right: column, bottom: column)
                     for index in 0..<gridView.items.count {
                         (try? gridView.containerFromIndex(Int32(index)) as? GridViewItem)?.margin = spacing
                     }
@@ -144,7 +145,7 @@ enum GridViewSample {
                     guard let gridView = sender as? GridView else { return }
                     applySpacing(gridView)
                     let wrapGrid = gridView.itemsPanelRoot as? ItemsWrapGrid
-                    wrapItemCount.valueChanged.addHandler { _, args in wrapGrid?.maximumRowsOrColumns = Int32(args?.newValue ?? 0) }
+                    wrapItemCount.valueChanged.addHandler { _, args in wrapGrid?.maximumRowsOrColumns = int32(args?.newValue ?? 0) }
                 }
                 columnSpace.valueChanged.addHandler { _, _ in applySpacing(gridView) }
                 rowSpace.valueChanged.addHandler { _, _ in applySpacing(gridView) }
@@ -161,9 +162,9 @@ enum GridViewSample {
                     fill(item, in: root)
                 }
                 let applySpacing = { (gridView: GridView) in
-                    let spacing = Thickness(
-                        left: columnSpace.value, top: rowSpace.value, right: columnSpace.value, bottom: rowSpace.value
-                    )
+                    let column = Double(int32(columnSpace.value))
+                    let row = Double(int32(rowSpace.value))
+                    let spacing = Thickness(left: column, top: row, right: column, bottom: column)
                     for index in 0..<gridView.items.count {
                         (try? gridView.containerFromIndex(Int32(index)) as? GridViewItem)?.margin = spacing
                     }
@@ -173,7 +174,7 @@ enum GridViewSample {
                     applySpacing(gridView)
                     let wrapGrid = gridView.itemsPanelRoot as? ItemsWrapGrid
                     wrapItemCount.valueChanged.addHandler { _, args in
-                        wrapGrid?.maximumRowsOrColumns = Int32(args?.newValue ?? 0)
+                        wrapGrid?.maximumRowsOrColumns = int32(args?.newValue ?? 0)
                     }
                 }
                 columnSpace.valueChanged.addHandler { _, _ in applySpacing(gridView) }

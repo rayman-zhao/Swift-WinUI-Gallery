@@ -177,30 +177,30 @@ enum ItemsViewSample {
                 lineSpacing.valueChanged.addHandler { sender, _ in
                     let lineSpacing = sender?.value ?? 0
                     changeLinedFlowLayout {
-                        linedFlowLayout.lineSpacing = lineSpacing
-                        linedFlowLayout.minItemSpacing = minItemSpacing.value
+                        if lineSpacing.isFinite { linedFlowLayout.lineSpacing = lineSpacing }
+                        if minItemSpacing.value.isFinite { linedFlowLayout.minItemSpacing = minItemSpacing.value }
                     }
                 }
                 minItemSpacing.valueChanged.addHandler { sender, _ in
                     let minItemSpacing = sender?.value ?? 0
                     changeLinedFlowLayout {
-                        linedFlowLayout.minItemSpacing = minItemSpacing
-                        linedFlowLayout.lineSpacing = lineSpacing.value
+                        if minItemSpacing.isFinite { linedFlowLayout.minItemSpacing = minItemSpacing }
+                        if lineSpacing.value.isFinite { linedFlowLayout.lineSpacing = lineSpacing.value }
                     }
                 }
 
                 // The other two layouts change their settings right away
                 spacing.valueChanged.addHandler { sender, _ in
-                    stackLayout.spacing = sender?.value ?? 0
+                    if let spacing = sender?.value, spacing.isFinite { stackLayout.spacing = spacing }
                 }
                 minColumnSpacing.valueChanged.addHandler { sender, _ in
-                    uniformGridLayout.minColumnSpacing = sender?.value ?? 0
+                    if let spacing = sender?.value, spacing.isFinite { uniformGridLayout.minColumnSpacing = spacing }
                 }
                 minRowSpacing.valueChanged.addHandler { sender, _ in
-                    uniformGridLayout.minRowSpacing = sender?.value ?? 0
+                    if let spacing = sender?.value, spacing.isFinite { uniformGridLayout.minRowSpacing = spacing }
                 }
                 maximumRowsOrColumns.valueChanged.addHandler { sender, _ in
-                    uniformGridLayout.maximumRowsOrColumns = Int32(sender?.value ?? 0)
+                    uniformGridLayout.maximumRowsOrColumns = int32(sender?.value ?? 0)
                 }
                 """,
             options: options,
@@ -268,31 +268,32 @@ enum ItemsViewSample {
                 largeLineHeight.checked.addHandler { _, _ in
                     changeLinedFlowLayout { linedFlowLayout.lineHeight = 160 }
                 }
+                // 清空的 NumberBox 报告 NaN，布局的间距属性拒绝它：非有限值不套用，保留上一个有效值。
                 lineSpacing.valueChanged.addHandler { sender, _ in
                     let lineSpacing = sender?.value ?? 0
                     changeLinedFlowLayout {
-                        linedFlowLayout.lineSpacing = lineSpacing
-                        linedFlowLayout.minItemSpacing = minItemSpacing.value
+                        if lineSpacing.isFinite { linedFlowLayout.lineSpacing = lineSpacing }
+                        if minItemSpacing.value.isFinite { linedFlowLayout.minItemSpacing = minItemSpacing.value }
                     }
                 }
                 minItemSpacing.valueChanged.addHandler { sender, _ in
                     let minItemSpacing = sender?.value ?? 0
                     changeLinedFlowLayout {
-                        linedFlowLayout.minItemSpacing = minItemSpacing
-                        linedFlowLayout.lineSpacing = lineSpacing.value
+                        if minItemSpacing.isFinite { linedFlowLayout.minItemSpacing = minItemSpacing }
+                        if lineSpacing.value.isFinite { linedFlowLayout.lineSpacing = lineSpacing.value }
                     }
                 }
                 spacing.valueChanged.addHandler { sender, _ in
-                    stackLayout.spacing = sender?.value ?? 0
+                    if let spacing = sender?.value, spacing.isFinite { stackLayout.spacing = spacing }
                 }
                 minColumnSpacing.valueChanged.addHandler { sender, _ in
-                    uniformGridLayout.minColumnSpacing = sender?.value ?? 0
+                    if let spacing = sender?.value, spacing.isFinite { uniformGridLayout.minColumnSpacing = spacing }
                 }
                 minRowSpacing.valueChanged.addHandler { sender, _ in
-                    uniformGridLayout.minRowSpacing = sender?.value ?? 0
+                    if let spacing = sender?.value, spacing.isFinite { uniformGridLayout.minRowSpacing = spacing }
                 }
                 maximumRowsOrColumns.valueChanged.addHandler { sender, _ in
-                    uniformGridLayout.maximumRowsOrColumns = Int32(sender?.value ?? 0)
+                    uniformGridLayout.maximumRowsOrColumns = int32(sender?.value ?? 0)
                 }
             })
     }

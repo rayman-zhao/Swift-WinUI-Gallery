@@ -63,10 +63,15 @@ enum SliderSample {
 
                 let minimum = NumberBox()
                 minimum.value = 500
-                minimum.valueChanged.addHandler { _, _ in slider.minimum = minimum.value }
+                minimum.valueChanged.addHandler { _, _ in
+                    // 清空的 NumberBox 报告 NaN，Slider 拒绝它：保留上一个有效值。
+                    if minimum.value.isFinite { slider.minimum = minimum.value }
+                }
                 let maximum = NumberBox()
                 maximum.value = 1000
-                maximum.valueChanged.addHandler { _, _ in slider.maximum = maximum.value }
+                maximum.valueChanged.addHandler { _, _ in
+                    if maximum.value.isFinite { slider.maximum = maximum.value }
+                }
                 """#,
             output: output,
             options: options,
@@ -76,10 +81,19 @@ enum SliderSample {
                 let maximum: NumberBox = options.requireElement("Maximum")
                 let stepFrequency: NumberBox = options.requireElement("StepFrequency")
                 let smallChange: NumberBox = options.requireElement("SmallChange")
-                minimum.valueChanged.addHandler { _, _ in slider.minimum = minimum.value }
-                maximum.valueChanged.addHandler { _, _ in slider.maximum = maximum.value }
-                stepFrequency.valueChanged.addHandler { _, _ in slider.stepFrequency = stepFrequency.value }
-                smallChange.valueChanged.addHandler { _, _ in slider.smallChange = smallChange.value }
+                // 清空的 NumberBox 报告 NaN，Slider 拒绝它：保留上一个有效值。
+                minimum.valueChanged.addHandler { _, _ in
+                    if minimum.value.isFinite { slider.minimum = minimum.value }
+                }
+                maximum.valueChanged.addHandler { _, _ in
+                    if maximum.value.isFinite { slider.maximum = maximum.value }
+                }
+                stepFrequency.valueChanged.addHandler { _, _ in
+                    if stepFrequency.value.isFinite { slider.stepFrequency = stepFrequency.value }
+                }
+                smallChange.valueChanged.addHandler { _, _ in
+                    if smallChange.value.isFinite { slider.smallChange = smallChange.value }
+                }
                 showValue(slider, in: output)
             })
     }

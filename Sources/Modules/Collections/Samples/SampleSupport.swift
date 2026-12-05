@@ -22,6 +22,12 @@ func sampleImage(_ name: String, type: String = "jpg") -> BitmapImage {
     return source
 }
 
+/// NumberBox 的值转成整数，对应上游的 (int) 强转：输入框清空时 NumberBox 报告 NaN，C# 的强转不抛异常，
+/// Swift 的 Int32(_:) 会陷阱，这里按 0 处理。
+func int32(_ value: Double) -> Int32 {
+    value.isFinite && abs(value) < Double(Int32.max) ? Int32(value) : 0
+}
+
 // 列表示例的 DataTemplate 不带绑定：XamlReader 没有 x:Bind，带属性路径的 {Binding} 在当前投影下也不能用
 // （模型实现 ICustomPropertyProvider 后 XAML 取值即崩溃）。模板里的元素起名字，容器就绪后在代码里按条目填值。
 extension FrameworkElement {

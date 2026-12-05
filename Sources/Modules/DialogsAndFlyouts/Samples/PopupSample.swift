@@ -64,11 +64,12 @@ enum PopupSample {
                 lightDismiss.toggled.addHandler { _, _ in
                     popup.isLightDismissEnabled = lightDismiss.isOn
                 }
+                // 清空的 NumberBox 报告 NaN，Popup 的偏移量拒绝它：保留上一个有效值。
                 verticalOffset.valueChanged.addHandler { _, _ in
-                    popup.verticalOffset = verticalOffset.value
+                    if verticalOffset.value.isFinite { popup.verticalOffset = verticalOffset.value }
                 }
                 horizontalOffset.valueChanged.addHandler { _, _ in
-                    popup.horizontalOffset = horizontalOffset.value
+                    if horizontalOffset.value.isFinite { popup.horizontalOffset = horizontalOffset.value }
                 }
             })
     }

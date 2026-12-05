@@ -81,10 +81,16 @@ enum RadioButtonSample {
                     SolidColorBrush(Color(a: 0xFF, r: 0xFF, g: 0xFF, b: 0xFF)),  // White
                 ]
                 background.selectionChanged.addHandler { _, _ in
-                    output.background = fills[Int(background.selectedIndex)]
+                    let index = Int(background.selectedIndex)
+                    // A click raises SelectionChanged once with -1 before the new selection
+                    guard fills.indices.contains(index) else { return }
+                    output.background = fills[index]
                 }
                 border.selectionChanged.addHandler { _, _ in
-                    output.borderBrush = strokes[Int(border.selectedIndex)]
+                    let index = Int(border.selectedIndex)
+                    // A click raises SelectionChanged once with -1 before the new selection
+                    guard strokes.indices.contains(index) else { return }
+                    output.borderBrush = strokes[index]
                 }
                 """#,
             wire: { root in
@@ -102,10 +108,16 @@ enum RadioButtonSample {
                     SolidColorBrush(Color(a: 0xFF, r: 0xFF, g: 0xFF, b: 0xFF)),  // White
                 ]
                 background.selectionChanged.addHandler { _, _ in
-                    output.background = fills[Int(background.selectedIndex)]
+                    let index = Int(background.selectedIndex)
+                    // A click raises SelectionChanged once with -1 before the new selection
+                    guard fills.indices.contains(index) else { return }
+                    output.background = fills[index]
                 }
                 border.selectionChanged.addHandler { _, _ in
-                    output.borderBrush = strokes[Int(border.selectedIndex)]
+                    let index = Int(border.selectedIndex)
+                    // A click raises SelectionChanged once with -1 before the new selection
+                    guard strokes.indices.contains(index) else { return }
+                    output.borderBrush = strokes[index]
                 }
             })
     }

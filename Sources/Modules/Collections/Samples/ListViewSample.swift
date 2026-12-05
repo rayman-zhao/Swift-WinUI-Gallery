@@ -842,8 +842,9 @@ enum ListViewSample {
                 showNames(listView, (1...(names.count * 10)).map { "\\($0). \\(names[($0 - 1) % names.count])" })
 
                 scrollButton.click.addHandler { _, _ in
+                    // 清空的 NumberBox 报告 NaN，Int(NaN) 会陷阱；NaN 的比较恒为假，先按范围筛掉再转换。
+                    guard (0..<Double(listView.items.count)).contains(indexBox.value) else { return }
                     let index = Int(indexBox.value)
-                    guard index >= 0, index < listView.items.count else { return }
                     let alignment: ScrollIntoViewAlignment = alignmentBox.selectedIndex == 1 ? .leading : .default
                     try? listView.scrollIntoView(listView.items.getAt(UInt32(index)), alignment)
                 }
@@ -857,8 +858,9 @@ enum ListViewSample {
                 let names = Contact.getContacts().map(\.name)
                 showNames(listView, (1...(names.count * 10)).map { "\($0). \(names[($0 - 1) % names.count])" })
                 scrollButton.click.addHandler { _, _ in
+                    // 清空的 NumberBox 报告 NaN，Int(NaN) 会陷阱；NaN 的比较恒为假，先按范围筛掉再转换。
+                    guard (0..<Double(listView.items.count)).contains(indexBox.value) else { return }
                     let index = Int(indexBox.value)
-                    guard index >= 0, index < listView.items.count else { return }
                     let alignment: ScrollIntoViewAlignment = alignmentBox.selectedIndex == 1 ? .leading : .default
                     try? listView.scrollIntoView(listView.items.getAt(UInt32(index)), alignment)
                 }
