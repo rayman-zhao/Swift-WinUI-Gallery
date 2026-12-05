@@ -281,9 +281,9 @@ enum CaptureElementPreviewSample {
             }
         }
 
-        /// 离开页面时释放设备。推迟到离开页面的处理结束之后再关，导航不被它挡住。
-        /// 上游把 Dispose 放到后台线程；TODO: 这里不行——投影的接口视图在首次使用时才 QI，只能在创建它的线程上做，
-        /// MediaCapture 换线程调用报 RPC_E_WRONG_THREAD，所以在主线程关（约 0.36 秒）。
+        /// 离开页面时释放设备。推迟到卸载处理结束之后再关。
+        /// 上游把 Dispose 放到后台线程，这里不行：投影的接口视图在首次使用时才 QI，只能在创建它的线程上做，
+        /// MediaCapture 换线程调用报 RPC_E_WRONG_THREAD，所以只能在主线程关（约 0.36 秒）。
         func dispose() {
             guard let capture = mediaCapture else { return }
             mediaCapture = nil

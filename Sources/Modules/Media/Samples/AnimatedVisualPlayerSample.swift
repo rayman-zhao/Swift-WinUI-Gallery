@@ -5,7 +5,6 @@ import WinUI
 /// AnimatedVisualPlayer 的示例，对应上游 Samples/AnimatedVisualPlayer/AnimatedVisualPlayerPage.xaml。
 /// 上游的动画源是 Lottie-Windows 代码生成的 LottieLogo1（五千行 C#，依赖 Win2D 几何），搬不到 Swift；
 /// 这里改用 WinUI 内置的动画源（AnimatedIcon 用的那一组），播放和按钮的用法与上游相同。
-/// TODO: 上游四个按钮的 SymbolButtonStyle 是应用资源里的具名样式，松散 XAML 取不到，这里是按钮的默认样式。
 enum AnimatedVisualPlayerSample {
     static func examples(_ context: WindowContext) -> [ControlExample] {
         [
