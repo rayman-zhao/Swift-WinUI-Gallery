@@ -1,6 +1,142 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "A basic image from a local file." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A basic image from a local file."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "来自本地文件的基本图像。"
+          }
+        }
+      }
+    },
+    "A MediaCapture preview displayed via a MediaPlayerElement." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A MediaCapture preview displayed via a MediaPlayerElement."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通过 MediaPlayerElement 显示的 MediaCapture 预览。"
+          }
+        }
+      }
+    },
+    "A MediaPlayerElement that autoplays the video." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A MediaPlayerElement that autoplays the video."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动播放视频的 MediaPlayerElement。"
+          }
+        }
+      }
+    },
+    "A MediaPlayerElement with transport controls." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A MediaPlayerElement with transport controls."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带传输控件的 MediaPlayerElement。"
+          }
+        }
+      }
+    },
+    "A simple WebView2" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple WebView2"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一个简单的 WebView2"
+          }
+        }
+      }
+    },
+    "An image decoded to the rendering size" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An image decoded to the rendering size"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按渲染大小解码的图像"
+          }
+        }
+      }
+    },
+    "An SVG image." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An SVG image."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SVG 图像。"
+          }
+        }
+      }
+    },
+    "Animated GIF playback." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Animated GIF playback."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "动画 GIF 播放。"
+          }
+        }
+      }
+    },
     "AnimatedVisualPlayer.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -99,6 +235,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "捕获元素 / 相机预览"
+          }
+        }
+      }
+    },
+    "Image stretching." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Image stretching."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "图像拉伸。"
           }
         }
       }
@@ -256,6 +409,23 @@
         }
       }
     },
+    "Nine grid images." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nine grid images."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "九宫格图像。"
+          }
+        }
+      }
+    },
     "PersonPicture.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -307,6 +477,74 @@
         }
       }
     },
+    "Play Specific System Sound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play Specific System Sound"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "播放指定的系统声音"
+          }
+        }
+      }
+    },
+    "Playback of an animated visual." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playback of an animated visual."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "播放动画视觉对象。"
+          }
+        }
+      }
+    },
+    "Select different looks for the person picture." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select different looks for the person picture."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "为联系人图片选择不同的外观。"
+          }
+        }
+      }
+    },
+    "Showing a pin on the map" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Showing a pin on the map"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在地图上显示图钉"
+          }
+        }
+      }
+    },
     "Sound.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -354,6 +592,74 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sound"
+          }
+        }
+      }
+    },
+    "The WebView2 control loads WebView2Loader.dll from the app's folder, and this build doesn't have it. Copy it from the repository's MSIX/runtimes folder into %@, then restart the app. The Store package ships with it." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The WebView2 control loads WebView2Loader.dll from the app's folder, and this build doesn't have it. Copy it from the repository's MSIX/runtimes folder into %@, then restart the app. The Store package ships with it."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebView2 控件从应用所在的文件夹加载 WebView2Loader.dll，此构建里没有这个文件。请从仓库的 MSIX/runtimes 文件夹把它复制到 %@，然后重启应用。商店包里带有这个文件。"
+          }
+        }
+      }
+    },
+    "Toggling Sound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toggling Sound"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "切换声音"
+          }
+        }
+      }
+    },
+    "Toggling Spatial Audio" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toggling Spatial Audio"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "切换空间音频"
+          }
+        }
+      }
+    },
+    "WebView2 can't be shown in this build" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebView2 can't be shown in this build"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此构建中无法显示 WebView2"
           }
         }
       }

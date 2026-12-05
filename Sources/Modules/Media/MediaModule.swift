@@ -2,6 +2,10 @@ import ControlsModule
 import RsUI
 import WinUI
 
+func tr(_ keyAndValue: String) -> String {
+    App.context.tr(keyAndValue, table: "MediaModule")
+}
+
 public final class MediaModule: @MainActor Module {
     public let id = "media"
 
@@ -25,7 +29,8 @@ public final class MediaModule: @MainActor Module {
                         (title: "Lottie Windows - GitHub", url: "https://github.com/CommunityToolkit/Lottie-Windows"),
                     ],
                     sourcePath: "/AnimatedVisualPlayer",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/AnimatedVisualPlayerSample.swift",
+                    examples: AnimatedVisualPlayerSample.examples,
                 ),
                 ControlItem(
                     id: "CaptureElementPreview",
@@ -35,8 +40,9 @@ public final class MediaModule: @MainActor Module {
                         (title: "MediaCapture - API", url: "https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture"),
                         (title: "Camera preview in WinUI 3", url: "https://learn.microsoft.com/windows/apps/develop/camera/camera-quickstart-winui3"),
                     ],
+                    sampleSource: "Samples/CaptureElementPreviewSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: CaptureElementPreviewSample.examples,
                 ),
                 ControlItem(
                     id: "Image",
@@ -47,7 +53,8 @@ public final class MediaModule: @MainActor Module {
                         (title: "Image - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.image"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/images-imagebrushes"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ImageSample.swift",
+                    examples: ImageSample.examples,
                 ),
                 ControlItem(
                     id: "MapControl",
@@ -58,7 +65,8 @@ public final class MediaModule: @MainActor Module {
                         (title: "MapControl - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/map-control"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/MapControlSample.swift",
+                    examples: MapControlSample.examples,
                 ),
                 ControlItem(
                     id: "MediaPlayerElement",
@@ -73,7 +81,8 @@ public final class MediaModule: @MainActor Module {
                         (title: "Media Playback", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/media-playback"),
                     ],
                     sourcePath: "/CommonStyles/MediaTransportControls_themeresources.xaml",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/MediaPlayerElementSample.swift",
+                    examples: MediaPlayerElementSample.examples,
                 ),
                 ControlItem(
                     id: "PersonPicture",
@@ -88,7 +97,8 @@ public final class MediaModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/person-picture"),
                     ],
                     sourcePath: "/PersonPicture",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/PersonPictureSample.swift",
+                    examples: PersonPictureSample.examples,
                 ),
                 ControlItem(
                     id: "Sound",
@@ -98,7 +108,8 @@ public final class MediaModule: @MainActor Module {
                         (title: "Sound - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.elementsoundplayer"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/sound"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/SoundSample.swift",
+                    examples: SoundSample.examples,
                 ),
                 ControlItem(
                     id: "WebView2",
@@ -113,8 +124,10 @@ public final class MediaModule: @MainActor Module {
                         (title: "Examples", url: "https://github.com/MicrosoftEdge/WebView2Samples"),
                     ],
                     sourcePath: "/WebView2",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/WebView2Sample.swift",
+                    examples: WebView2Sample.examples,
                 ),
+                // TODO: 上游 Media 分组里的 Chart 和 InkCanvas 是实验性 API（IsExperimental），稳定版 WinAppSDK 提供后再加
             ],
             to: .media, table: "MediaModule")
     }

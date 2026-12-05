@@ -13,13 +13,18 @@ public struct ControlExample {
     /// 有源码的语言才有标签页。约定 Swift 片段里 root 是 XAML 的根元素，需要时首行写明它由 XamlReader.load 加载。
     let xaml: String?
     let swift: String?
+    /// 演示区是否横向撑满卡片。同上游 ControlExample 的 HorizontalContentAlignment：默认 Left，WebView2、MapControl 页设了 Stretch。
+    let stretches: Bool
+    /// 示例是否独占页面、撑满页头以下的剩余高度。同上游把 ControlExample 直接当作页面根元素的 WebView2 页；
+    /// 其它页面的根是 StackPanel，示例上下叠放、各按内容高度。
+    let fillsPage: Bool
 
     /// XAML 示例：xaml 既显示又经 XamlReader 加载成演示区，显示的和运行的是同一份文本。
     /// 根元素缺默认命名空间时补上（XamlReader 要求），显示的也是补全后的文本；wire 在加载后接上事件，
     /// 它抛出的错误是示例写错了，致命退出（同 requireXaml）。
     public init(
         header: String, xaml: String, swift: String? = nil, output: UIElement? = nil, options: UIElement? = nil,
-        wire: (@MainActor (FrameworkElement) throws -> Void)? = nil
+        stretches: Bool = false, fillsPage: Bool = false, wire: (@MainActor (FrameworkElement) throws -> Void)? = nil
     ) {
         let xaml = Self.withDefaultNamespace(xaml)
         let root: FrameworkElement = App.context.requireXaml(withString: xaml)
@@ -32,19 +37,23 @@ public struct ControlExample {
         self.example = root
         self.output = output
         self.options = options
+        self.stretches = stretches
+        self.fillsPage = fillsPage
         self.xaml = xaml
         self.swift = swift
     }
 
     /// 纯代码示例：make 构建演示区，swift 是它的简化片段。
     public init(
-        header: String, swift: String, output: UIElement? = nil, options: UIElement? = nil,
+        header: String, swift: String, output: UIElement? = nil, options: UIElement? = nil, stretches: Bool = false,
         make: @MainActor () -> UIElement
     ) {
         self.header = header
         self.example = make()
         self.output = output
         self.options = options
+        self.stretches = stretches
+        self.fillsPage = false
         self.xaml = nil
         self.swift = swift
     }

@@ -15,6 +15,7 @@ func makeControlExample(_ example: ControlExample) -> Grid {
     headerRow.visibility = example.header.isEmpty ? .collapsed : .visible
 
     let examplePresenter: ContentPresenter = root.requireElement("ExamplePresenter")
+    examplePresenter.horizontalContentAlignment = example.stretches ? .stretch : .left
     examplePresenter.content = example.example
     let outputPanel: StackPanel = root.requireElement("OutputPanel")
     outputPanel.visibility = example.output == nil ? .collapsed : .visible
@@ -66,10 +67,11 @@ func makeControlExample(_ example: ControlExample) -> Grid {
 // 这里只是图标按钮。同上游代码折行显示；代码文本右侧多留的空白是按钮的宽度，折行的长行不压到按钮下面。
 // TODO: 上游切换 XAML / C# 标签时代码区有位移加淡入的隐式动画（Community Toolkit），这里没有。
 // 没写的上游部分：实验性示例的 InfoBar 与外框（实验性条目已移除），以及"需要更高版本 Windows"的错误提示。
+// 示例行是星号行（同上游）：示例独占页面时撑满页头以下的剩余高度；叠放在 StackPanel 里时等于按内容高度。
 private let xaml = """
     <Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
           xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-          Name="Root" Margin="0,16,0,0" RowDefinitions="Auto,Auto">
+          Name="Root" Margin="0,16,0,0" RowDefinitions="Auto,*">
         <StackPanel Name="HeaderRow" Margin="0,12" Orientation="Horizontal" Spacing="8">
             <TextBlock Name="HeaderText" VerticalAlignment="Center" Style="{ThemeResource BodyStrongTextBlockStyle}"
                        AutomationProperties.HeadingLevel="Level3" TextWrapping="Wrap"/>

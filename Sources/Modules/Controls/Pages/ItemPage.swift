@@ -30,13 +30,22 @@ final class ItemPage: GalleryPage {
         description.text = item.localizedDescription
         description.visibility = description.text.isEmpty ? .collapsed : .visible
 
-        let examples: StackPanel = scroll.requireElement("Examples")
         // 框架在构建视图前投递 WindowContext；示例靠它导航、弹对话框。
         guard let context else { return scroll }
-        exampleContainers = item.examples(context).map { example in
+        let root: Grid = scroll.requireElement("Root")
+        let stacked: StackPanel = scroll.requireElement("Examples")
+        exampleContainers = []
+        for example in item.examples(context) {
             let view = makeControlExample(example)
-            examples.children.append(view)
-            return view.requireElement("ExampleContainer")
+            if example.fillsPage {
+                // 独占页面的示例直接放进第二行（同上游把它作为页面根元素），星号行把剩余高度都给它。
+                stacked.visibility = .collapsed
+                try? Grid.setRow(view, 1)
+                root.children.append(view)
+            } else {
+                stacked.children.append(view)
+            }
+            exampleContainers.append(view.requireElement("ExampleContainer"))
         }
         if sampleTheme != nil {
             applySampleTheme()
@@ -61,14 +70,16 @@ final class ItemPage: GalleryPage {
 }
 
 // 示例之间以及与描述之间的 16 px 间距由示例自己带（同上游 ControlExample 的 Margin）。
+// 第二行是星号行（同上游把页面放进 Frame 的 contentRoot）：叠放的示例按内容高度、内容长过视口时滚动，
+// 独占页面的示例吃掉剩余高度。
 // 页面滚动用 ScrollViewer 而不是 ScrollView（同上游）：ScrollView 在合成层直接接管滚轮，内层不吃的滚轮链给外层去滚页面，
 // 绕过了 FlipView 这类靠 PointerWheelChanged 类处理器翻页的控件；ScrollViewer 走路由事件，按冒泡顺序和它们配合。
 private let xaml = """
     <ScrollViewer xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                   VerticalScrollBarVisibility="Auto" VerticalScrollMode="Auto">
-        <StackPanel Name="Root" Padding="32,0,32,36">
+        <Grid Name="Root" Padding="32,0,32,36" RowDefinitions="Auto,*">
             <TextBlock Name="Description" MaxWidth="1064" HorizontalAlignment="Left" Margin="0,4,24,0" TextWrapping="Wrap"/>
-            <StackPanel Name="Examples"/>
-        </StackPanel>
+            <StackPanel Name="Examples" Grid.Row="1"/>
+        </Grid>
     </ScrollViewer>
     """
