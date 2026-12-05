@@ -229,6 +229,7 @@ enum ItemsRepeaterSample {
                 }
                 """,
             options: options,
+            stretches: true,
             wire: { root in
                 let repeater = try root.findName("NumbersRepeater") as! ItemsRepeater
                 let layoutPicker: RadioButtons = options.requireElement("LayoutPicker")
