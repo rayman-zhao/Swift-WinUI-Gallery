@@ -2,6 +2,10 @@ import ControlsModule
 import RsUI
 import WinUI
 
+func tr(_ keyAndValue: String) -> String {
+    App.context.tr(keyAndValue, table: "LayoutModule")
+}
+
 public final class LayoutModule: @MainActor Module {
     public let id = "layout"
 
@@ -17,7 +21,8 @@ public final class LayoutModule: @MainActor Module {
                         (title: "Border - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.border"),
                         (title: "Borders and rectangles", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/shapes#rectangle"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/BorderSample.swift",
+                    examples: BorderSample.examples,
                 ),
                 ControlItem(
                     id: "Canvas",
@@ -28,7 +33,8 @@ public final class LayoutModule: @MainActor Module {
                         (title: "Canvas - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.canvas"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/CanvasSample.swift",
+                    examples: CanvasSample.examples,
                 ),
                 ControlItem(
                     id: "Expander",
@@ -47,7 +53,8 @@ public final class LayoutModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/expander"),
                     ],
                     sourcePath: "/Expander",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ExpanderSample.swift",
+                    examples: ExpanderSample.examples,
                 ),
                 ControlItem(
                     id: "Grid",
@@ -59,7 +66,8 @@ public final class LayoutModule: @MainActor Module {
                         (title: "Tutorial", url: "https://learn.microsoft.com/windows/apps/design/layout/grid-tutorial"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels#grid"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/GridSample.swift",
+                    examples: GridSample.examples,
                 ),
                 ControlItem(
                     id: "RelativePanel",
@@ -73,7 +81,8 @@ public final class LayoutModule: @MainActor Module {
                         ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/RelativePanelSample.swift",
+                    examples: RelativePanelSample.examples,
                 ),
                 ControlItem(
                     id: "SplitView",
@@ -85,7 +94,8 @@ public final class LayoutModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/split-view"),
                     ],
                     sourcePath: "/SplitView",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/SplitViewSample.swift",
+                    examples: SplitViewSample.examples,
                 ),
                 ControlItem(
                     id: "StackPanel",
@@ -96,7 +106,8 @@ public final class LayoutModule: @MainActor Module {
                         (title: "StackPanel - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.stackpanel"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/StackPanelSample.swift",
+                    examples: StackPanelSample.examples,
                 ),
                 ControlItem(
                     id: "VariableSizedWrapGrid",
@@ -110,7 +121,8 @@ public final class LayoutModule: @MainActor Module {
                         ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/layout-panels"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/VariableSizedWrapGridSample.swift",
+                    examples: VariableSizedWrapGridSample.examples,
                 ),
                 ControlItem(
                     id: "Viewbox",
@@ -124,7 +136,8 @@ public final class LayoutModule: @MainActor Module {
                             url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/scroll-controls"
                         ),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ViewboxSample.swift",
+                    examples: ViewboxSample.examples,
                 ),
             ],
             to: .layout, table: "LayoutModule")
