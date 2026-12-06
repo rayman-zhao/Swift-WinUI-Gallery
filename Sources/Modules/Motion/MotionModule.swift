@@ -2,6 +2,10 @@ import ControlsModule
 import RsUI
 import WinUI
 
+func tr(_ keyAndValue: String) -> String {
+    App.context.tr(keyAndValue, table: "MotionModule")
+}
+
 public final class MotionModule: @MainActor Module {
     public let id = "motion"
 
@@ -20,7 +24,8 @@ public final class MotionModule: @MainActor Module {
                             url: "https://learn.microsoft.com/windows/apps/develop/motion/xaml-property-animations"
                         ),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/XamlCompInteropSample.swift",
+                    examples: XamlCompInteropSample.examples,
                 ),
                 ControlItem(
                     id: "Composition",
@@ -35,8 +40,9 @@ public final class MotionModule: @MainActor Module {
                         ),
                         (title: "Visual - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.composition.visual"),
                     ],
+                    sampleSource: "Samples/CompositionSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: CompositionSample.examples,
                 ),
                 ControlItem(
                     id: "ConnectedAnimation",
@@ -55,7 +61,8 @@ public final class MotionModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/motion/connected-animation"),
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ConnectedAnimationSample.swift",
+                    examples: ConnectedAnimationSample.examples,
                 ),
                 ControlItem(
                     id: "EasingFunction",
@@ -69,7 +76,8 @@ public final class MotionModule: @MainActor Module {
                         (title: "Timing and Easing", url: "https://learn.microsoft.com/windows/apps/design/motion/timing-and-easing"),
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/EasingFunctionSample.swift",
+                    examples: EasingFunctionSample.examples,
                 ),
                 ControlItem(
                     id: "ImplicitTransition",
@@ -83,7 +91,8 @@ public final class MotionModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/motion/motion-in-practice#implicit-animations"),
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ImplicitTransitionSample.swift",
+                    examples: ImplicitTransitionSample.examples,
                 ),
                 ControlItem(
                     id: "PageTransition",
@@ -97,7 +106,8 @@ public final class MotionModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/motion/page-transitions"),
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/PageTransitionSample.swift",
+                    examples: PageTransitionSample.examples,
                 ),
                 ControlItem(
                     id: "ThemeTransition",
@@ -114,7 +124,8 @@ public final class MotionModule: @MainActor Module {
                         ),
                         (title: "Quickstart: Motion", url: "https://learn.microsoft.com/windows/apps/design/signature-experiences/motion"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ThemeTransitionSample.swift",
+                    examples: ThemeTransitionSample.examples,
                 ),
                 ControlItem(
                     id: "ParallaxView",
@@ -129,7 +140,8 @@ public final class MotionModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/motion/parallax"),
                     ],
                     sourcePath: "/ParallaxView",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ParallaxViewSample.swift",
+                    examples: ParallaxViewSample.examples,
                 ),
             ],
             to: .motion, table: "MotionModule")

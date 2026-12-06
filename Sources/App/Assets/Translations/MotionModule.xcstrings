@@ -1,6 +1,193 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "Attach a Composition child Visual and position it with AnchorPoint" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attach a Composition child Visual and position it with AnchorPoint"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "附加 Composition 子 Visual 并用 AnchorPoint 定位"
+          }
+        }
+      }
+    },
+    "Apply multiple transforms with TransformMatrix" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apply multiple transforms with TransformMatrix"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 TransformMatrix 应用多个变换"
+          }
+        }
+      }
+    },
+    "Clip a XAML element through its Composition Visual" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clip a XAML element through its Composition Visual"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通过 Composition Visual 裁剪 XAML 元素"
+          }
+        }
+      }
+    },
+    "A connected animation between a list page and a detail page" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A connected animation between a list page and a detail page"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "列表页与详情页之间的连接动画"
+          }
+        }
+      }
+    },
+    "A connected animation between elements on the same page" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A connected animation between elements on the same page"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同一页面上元素之间的连接动画"
+          }
+        }
+      }
+    },
+    "A simple connected animation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple connected animation"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "简单的连接动画"
+          }
+        }
+      }
+    },
+    "Accelerate Easing Function" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accelerate Easing Function"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "加速缓动函数"
+          }
+        }
+      }
+    },
+    "Automatically animate changes to Opacity" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatically animate changes to Opacity"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动为不透明度的变化应用动画"
+          }
+        }
+      }
+    },
+    "Automatically animate changes to Rotation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatically animate changes to Rotation"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动为旋转的变化应用动画"
+          }
+        }
+      }
+    },
+    "Automatically animate changes to Scale" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatically animate changes to Scale"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动为缩放的变化应用动画"
+          }
+        }
+      }
+    },
+    "Automatically animate changes to Translation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatically animate changes to Translation"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自动为位移的变化应用动画"
+          }
+        }
+      }
+    },
     "Composition.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -48,6 +235,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Composition"
+          }
+        }
+      }
+    },
+    "Connected animation with ItemsRepeater" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connected animation with ItemsRepeater"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带 ItemsRepeater 的连接动画"
           }
         }
       }
@@ -103,6 +307,40 @@
         }
       }
     },
+    "Decelerate Easing Function" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Decelerate Easing Function"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "减速缓动函数"
+          }
+        }
+      }
+    },
+    "Driving several related animations together using ExpressionAnimation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Driving several related animations together using ExpressionAnimation"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 ExpressionAnimation 驱动多个相关动画"
+          }
+        }
+      }
+    },
     "EasingFunction.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -150,6 +388,74 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "缓动函数"
+          }
+        }
+      }
+    },
+    "Get and transform the Visual backing a XAML element" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Get and transform the Visual backing a XAML element"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "获取并变换 XAML 元素背后的 Visual"
+          }
+        }
+      }
+    },
+    "Implicitly animate when the Background changes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Implicitly animate when the Background changes"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "背景变化时的隐式动画"
+          }
+        }
+      }
+    },
+    "Implicitly animate when the Grid's theme changes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Implicitly animate when the Grid's theme changes"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grid 主题变化时的隐式动画"
+          }
+        }
+      }
+    },
+    "ExpressionAnimation on an Ellipse element" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ExpressionAnimation on an Ellipse element"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ellipse 元素上的 ExpressionAnimation"
           }
         }
       }
@@ -205,6 +511,40 @@
         }
       }
     },
+    "Other XAML Easing Functions" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Other XAML Easing Functions"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "其他 XAML 缓动函数"
+          }
+        }
+      }
+    },
+    "Page transitions" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page transitions"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "页面过渡"
+          }
+        }
+      }
+    },
     "PageTransition.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -252,6 +592,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "页面过渡"
+          }
+        }
+      }
+    },
+    "Parallax on a ListView" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parallax on a ListView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ListView 上的视差"
+          }
+        }
+      }
+    },
+    "Parallax with a ScrollView" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parallax with a ScrollView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带 ScrollView 的视差"
           }
         }
       }
@@ -307,6 +681,57 @@
         }
       }
     },
+    "Standard Easing Function" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard Easing Function"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "标准缓动函数"
+          }
+        }
+      }
+    },
+    "Reference ActualSize in ExpressionAnimations to make novel layouts based on size" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reference ActualSize in ExpressionAnimations to make novel layouts based on size"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 ExpressionAnimation 中引用 ActualSize，按尺寸设计新颖的布局"
+          }
+        }
+      }
+    },
+    "Reference ActualOffset and ActualSize in ExpressionAnimations to position elements relative to each other" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reference ActualOffset and ActualSize in ExpressionAnimations to position elements relative to each other"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 ExpressionAnimation 中引用 ActualOffset 和 ActualSize，让元素相对定位"
+          }
+        }
+      }
+    },
     "ThemeTransition.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -354,6 +779,108 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "主题过渡"
+          }
+        }
+      }
+    },
+    "Use the EntranceThemeTransition when adding items to your page." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use the EntranceThemeTransition when adding items to your page."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "向页面添加项时使用 EntranceThemeTransition。"
+          }
+        }
+      }
+    },
+    "Use the RepositionThemeTransition to react to layout changes." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use the RepositionThemeTransition to react to layout changes."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 RepositionThemeTransition 响应布局变化。"
+          }
+        }
+      }
+    },
+    "Use ContentThemeTransition to animate content refreshes." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use ContentThemeTransition to animate content refreshes."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 ContentThemeTransition 为内容刷新应用动画。"
+          }
+        }
+      }
+    },
+    "Use AddDeleteThemeTransition to animate adding and removing items from a collection." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use AddDeleteThemeTransition to animate adding and removing items from a collection."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 AddDeleteThemeTransition 为集合的添加和删除项应用动画。"
+          }
+        }
+      }
+    },
+    "Use PopupThemeTransition to animate opening and closing a popup." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use PopupThemeTransition to animate opening and closing a popup."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 PopupThemeTransition 为弹出窗口的打开和关闭应用动画。"
+          }
+        }
+      }
+    },
+    "Use a natural motion composition animation on a UIElement" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use a natural motion composition animation on a UIElement"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 UIElement 上使用自然运动合成动画"
           }
         }
       }
