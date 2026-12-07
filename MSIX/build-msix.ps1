@@ -271,10 +271,10 @@ Write-Host "============================================" -ForegroundColor Gray
 
 # 有包标识的进程启动时不需要 Bootstrap，但 WindowsAppRuntimeInitializer 在 deinit 里无条件
 # 访问这个 lazy 句柄，找不到 Microsoft.WindowsAppRuntime.Bootstrap.dll 就 preconditionFailure，
-# 应用每次退出都会崩溃
+# 应用每次退出都会崩溃。bundle 里按架构分目录（x64\、arm64\），这里打的是 x64 构建产物
 $WinAppSDKBundleName = "swift-windowsappsdk_CWinAppSDK.bundle"
 $WinAppSDKBundleDir = Join-Path $BuildDir $WinAppSDKBundleName
-if (-not (Test-Path (Join-Path $WinAppSDKBundleDir "Microsoft.WindowsAppRuntime.Bootstrap.dll"))) {
+if (-not (Test-Path (Join-Path $WinAppSDKBundleDir "x64\Microsoft.WindowsAppRuntime.Bootstrap.dll"))) {
     Write-Host "  [ERROR] Windows App SDK bundle not found" -ForegroundColor Red
     Write-Host "         Path: $WinAppSDKBundleDir" -ForegroundColor Gray
     exit 1
@@ -359,7 +359,7 @@ $totalSize = ($allFiles | Measure-Object -Property Length -Sum).Sum
 Write-Host "  Package Contents:" -ForegroundColor Cyan
 Write-Host "    - $BuildOutputName.exe: $([math]::Round($exeSize/1MB, 2)) MB" -ForegroundColor White
 Write-Host "    - SPM Bundle: $($resourceFiles.Count) files ($([math]::Round($resourceSize/1KB, 2)) KB)" -ForegroundColor White
-Write-Host "    - Windows App SDK Bundle: Microsoft.WindowsAppRuntime.Bootstrap.dll" -ForegroundColor White
+Write-Host "    - Windows App SDK Bundle: x64\Microsoft.WindowsAppRuntime.Bootstrap.dll" -ForegroundColor White
 Write-Host "    - Swift Runtime DLLs: $($allSwiftDlls.Count) files ($([math]::Round($totalSwiftDllSize/1MB, 2)) MB)" -ForegroundColor White
 Write-Host ""
 Write-Host "  Total: $($allFiles.Count) files" -ForegroundColor White
