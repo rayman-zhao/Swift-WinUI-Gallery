@@ -2,6 +2,10 @@ import ControlsModule
 import RsUI
 import WinUI
 
+func tr(_ keyAndValue: String) -> String {
+    App.context.tr(keyAndValue, table: "NavigationModule")
+}
+
 public final class NavigationModule: @MainActor Module {
     public let id = "navigation"
 
@@ -21,7 +25,8 @@ public final class NavigationModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/breadcrumbbar"),
                     ],
                     sourcePath: "/Breadcrumb",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/BreadcrumbBarSample.swift",
+                    examples: BreadcrumbBarSample.examples,
                 ),
                 ControlItem(
                     id: "NavigationView",
@@ -43,7 +48,8 @@ public final class NavigationModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/navigationview"),
                     ],
                     sourcePath: "/NavigationView",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/NavigationViewSample.swift",
+                    examples: NavigationViewSample.examples,
                 ),
                 ControlItem(
                     id: "Pivot",
@@ -62,7 +68,8 @@ public final class NavigationModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/pivot"),
                     ],
                     sourcePath: "/CommonStyles/Pivot_themeresources.xaml",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/PivotSample.swift",
+                    examples: PivotSample.examples,
                 ),
                 ControlItem(
                     id: "SelectorBar",
@@ -82,8 +89,9 @@ public final class NavigationModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/selector-bar"),
                     ],
                     sourcePath: "/SelectorBar/SelectorBar_themeresources.xaml",
+                    sampleSource: "Samples/SelectorBarSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: SelectorBarSample.examples,
                 ),
                 ControlItem(
                     id: "TabView",
@@ -96,8 +104,9 @@ public final class NavigationModule: @MainActor Module {
                         (title: "Manage app windows", url: "https://learn.microsoft.com/windows/apps/develop/ui/manage-app-windows"),
                     ],
                     sourcePath: "/TabView",
+                    sampleSource: "Samples/TabViewSample.swift",
                     isUpdated: true,
-                    examples: { _ in [] },
+                    examples: TabViewSample.examples,
                 ),
             ],
             to: .navigation, table: "NavigationModule")

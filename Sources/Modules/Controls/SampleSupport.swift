@@ -76,15 +76,18 @@ extension FrameworkElement {
     }
 }
 
-/// 视觉树里第一个指定类型的后代（深度优先）。控件模板里的部件不在控件自己的名称范围里，findName 找不到。
+/// 视觉树里第一个指定类型的后代（含根自身，深度优先）。控件模板里的部件不在控件自己的名称范围里，findName 找不到。
 public func descendant<T: DependencyObject>(_ type: T.Type, in root: DependencyObject) -> T? {
-    if let match = root as? T { return match }
+    descendants(type, in: root).first
+}
+
+/// 视觉树里指定类型的全部后代（含根自身，深度优先）。
+public func descendants<T: DependencyObject>(_ type: T.Type, in root: DependencyObject) -> [T] {
+    var found: [T] = root as? T == nil ? [] : [root as! T]
     for index in 0..<((try? VisualTreeHelper.getChildrenCount(root)) ?? 0) {
-        if let child = try? VisualTreeHelper.getChild(root, index), let match = descendant(type, in: child) {
-            return match
-        }
+        if let child = try? VisualTreeHelper.getChild(root, index) { found += descendants(type, in: child) }
     }
-    return nil
+    return found
 }
 
 /// 沿视觉树向上找最近的 T 祖先。挂在元素自己（或它的子孙）事件上的处理器不能捕获它的祖先，成引用环；从 sender 向上找。

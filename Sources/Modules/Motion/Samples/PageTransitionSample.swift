@@ -5,10 +5,7 @@ import WindowsFoundation
 
 /// 页面过渡的示例，对应上游 Samples/PageTransition/PageTransitionPage.xaml，两个示例页对应上游 SamplePages 的 SamplePage1 / SamplePage2。
 /// Frame.Navigate 按类型名经 XAML 元数据激活页面，这个应用没有 XAML 编译器、没有自己类型的元数据，内置的 Page 有：
-/// 每次导航都激活一个 Page，页面的内容在 navigated 事件里按 parameter 给出。
-/// 内置的 Page 类型，Frame 能靠框架自己的元数据激活它：页面过渡和连接动画的示例都导航到它。
-let samplePageType = TypeName(name: "Microsoft.UI.Xaml.Controls.Page", kind: .metadata)
-
+/// 每次导航都激活一个 Page，页面的内容在 navigated 事件里按 parameter 给出（见 ControlsModule 的 samplePage）。
 enum PageTransitionSample {
     static func examples(_ context: WindowContext) -> [ControlExample] {
         [
@@ -41,7 +38,7 @@ enum PageTransitionSample {
                 // so every navigation activates the built-in Page and gives it its content here; the parameter says which page it is.
                 let pageType = TypeName(name: "Microsoft.UI.Xaml.Controls.Page", kind: .metadata)
                 root.navigated.addHandler { _, args in
-                    (args.content as! Page).content = App.context.requireXaml(withString: samplePageXAML(boxedInt32(args.parameter) ?? 1))
+                    (args.content as! Page).content = samplePage(boxedInt32(args.parameter) ?? 1)
                 }
 
                 let transitionInfo = { () -> NavigationTransitionInfo? in
@@ -85,7 +82,7 @@ enum PageTransitionSample {
                 // 处理器挂在 Frame 自己的事件上，只从事件参数取页面，不捕获 Frame。
                 frame.navigated.addHandler { _, args in
                     guard let args, let page = args.content as? WinUI.Page else { return }
-                    page.content = App.context.requireXaml(withString: samplePageXAML(boxedInt32(args.parameter) ?? 1))
+                    page.content = samplePage(boxedInt32(args.parameter) ?? 1)
                 }
                 forward.click.addHandler { _, _ in
                     // 同上游：按返回栈深度在两个示例页之间交替。
@@ -123,11 +120,6 @@ enum PageTransitionSample {
         return info
     }
 
-    /// 导航参数是示例页的编号。
-    private static func samplePageXAML(_ page: Int32) -> String {
-        page == 2 ? samplePage2XAML : samplePage1XAML
-    }
-
     // 选项栏不进源码显示，经 requireXaml 加载。
     private static let optionsXAML = """
         <StackPanel xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
@@ -155,56 +147,4 @@ enum PageTransitionSample {
         </StackPanel>
         """
 
-    // 上游 SamplePages/SamplePage1.xaml 的内容；连接动画页的第三、四个示例也用这两个页面。
-    static let samplePage1XAML = """
-        <ScrollViewer xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
-            <Grid ColumnDefinitions="Auto,*,*" RowDefinitions="Auto,Auto,Auto,*">
-                <Grid Grid.Row="1" Grid.Column="1" MinHeight="150" Margin="6" Background="DarkGray"/>
-                <Grid Grid.Row="1" Grid.Column="2" MinHeight="150" Margin="6" Background="LightGray"/>
-                <Grid Grid.Row="2" Grid.Column="1" MinHeight="150" Margin="6" Background="LightGray"/>
-                <Grid Grid.Row="2" Grid.Column="2" MinHeight="150" Margin="6" Background="DarkGray"/>
-                <Grid
-                    Name="SourceElement"
-                    Grid.Row="1"
-                    Grid.RowSpan="2"
-                    Grid.Column="0"
-                    MinWidth="250"
-                    MinHeight="150"
-                    Margin="5"
-                    Background="{ThemeResource SystemAccentColor}"/>
-                <Grid Grid.Row="3" Grid.ColumnSpan="3" Margin="6,12">
-                    <TextBlock
-                        Style="{ThemeResource BodyTextBlockStyle}"
-                        Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-                        TextWrapping="WrapWholeWords"/>
-                </Grid>
-            </Grid>
-        </ScrollViewer>
-        """
-
-    // 上游 SamplePages/SamplePage2.xaml 的内容。
-    static let samplePage2XAML = """
-        <ScrollViewer xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
-            <Grid ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto">
-                <Grid
-                    Name="DestinationElement"
-                    Grid.Row="1"
-                    Grid.Column="0"
-                    Width="150"
-                    Height="200"
-                    MinHeight="150"
-                    Margin="12"
-                    VerticalAlignment="Top"
-                    Background="{ThemeResource SystemAccentColor}"/>
-                <StackPanel Name="ContentPanel" Grid.Row="1" Grid.Column="1" MinHeight="200" Margin="12">
-                    <TextBlock
-                        Margin="0,0,0,12"
-                        Style="{ThemeResource TitleTextBlockStyle}"
-                        Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit"
-                        TextWrapping="WrapWholeWords"/>
-                    <TextBlock Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum." TextWrapping="WrapWholeWords"/>
-                </StackPanel>
-            </Grid>
-        </ScrollViewer>
-        """
 }

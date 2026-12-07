@@ -6,8 +6,8 @@ import WindowsFoundation
 
 /// 一个示例的视图，对应上游的 ControlExample：标题行，下面是一张卡片——演示区（右侧可选输出、选项栏）
 /// 和 Source code 折叠区。示例主题只作用于演示区（同上游的 SampleThemeListener 不包 Expander），页面按 ExampleContainer 找到它。
-func makeControlExample(_ example: ControlExample) -> Grid {
-    let root: Grid = App.context.requireXaml(withString: xaml, trTable: "ControlsModule")
+func makeControlExample(_ example: ControlExample) -> UserControl {
+    let root: UserControl = App.context.requireXaml(withString: xaml, trTable: "ControlsModule")
 
     let headerText: TextBlock = root.requireElement("HeaderText")
     headerText.text = example.header
@@ -68,77 +68,80 @@ func makeControlExample(_ example: ControlExample) -> Grid {
 // TODO: 上游切换 XAML / C# 标签时代码区有位移加淡入的隐式动画（Community Toolkit），这里没有。
 // 没写的上游部分：实验性示例的 InfoBar 与外框（实验性条目已移除），以及"需要更高版本 Windows"的错误提示。
 // 示例行是星号行（同上游）：示例独占页面时撑满页头以下的剩余高度；叠放在 StackPanel 里时等于按内容高度。
+// 根是 UserControl：状态触发器只在 Page / UserControl 的内容根（控件的 implementation root）上被求值，
+// 页面不是 Page，窄窗口布局（选项栏移到示例下方）要靠这层包装才会切换。
 private let xaml = """
-    <Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-          xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-          Name="Root" Margin="0,16,0,0" RowDefinitions="Auto,*">
-        <StackPanel Name="HeaderRow" Margin="0,12" Orientation="Horizontal" Spacing="8">
-            <TextBlock Name="HeaderText" VerticalAlignment="Center" Style="{ThemeResource BodyStrongTextBlockStyle}"
-                       AutomationProperties.HeadingLevel="Level3" TextWrapping="Wrap"/>
-        </StackPanel>
-        <Grid Grid.Row="1" RowDefinitions="*,Auto">
-            <Grid Name="ExampleContainer" CornerRadius="8,8,0,0" RowDefinitions="*,Auto" ColumnDefinitions="*,Auto,Auto"
-                  Background="{ThemeResource SolidBackgroundFillColorBaseBrush}"
-                  BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" BorderThickness="1">
-                <ContentPresenter Name="ExamplePresenter" Padding="12" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"
-                                  HorizontalContentAlignment="Left" CornerRadius="8,8,0,0"/>
-                <StackPanel Name="OutputPanel" Grid.Column="1" Margin="0,12,12,12" Padding="16" MaxWidth="320"
-                            VerticalAlignment="Stretch" CornerRadius="8"
-                            Background="{ThemeResource SolidBackgroundFillColorBaseBrush}">
-                    <TextBlock Text="{x:Tr Output:}"/>
-                    <ContentPresenter Name="OutputPresenter"/>
-                </StackPanel>
-                <ContentPresenter Name="OptionsPresenter" Grid.Column="2" MaxWidth="320" Padding="16"
-                                  HorizontalAlignment="Stretch" VerticalAlignment="Stretch"
-                                  Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
-                                  BorderBrush="{ThemeResource DividerStrokeColorDefaultBrush}" BorderThickness="1,0,0,0"
-                                  CornerRadius="0,8,0,0"/>
-            </Grid>
-            <Expander Name="SourceCode" Grid.Row="1" Padding="0" HorizontalAlignment="Stretch"
-                      HorizontalContentAlignment="Stretch" Background="{ThemeResource CardBackgroundFillColorSecondaryBrush}"
-                      CornerRadius="0,0,8,8">
-                <Expander.Header>
-                    <TextBlock Text="{x:Tr Source code}"/>
-                </Expander.Header>
-                <Grid RowDefinitions="Auto,*" RowSpacing="16">
-                    <SelectorBar Name="LanguageBar" Margin="4,0,0,0"/>
-                    <Grid Grid.Row="1">
-                        <TextBlock Name="Code" Padding="16,0,56,16" MinHeight="30" FontFamily="Consolas, Cascadia Code"
-                                   TextWrapping="Wrap" IsTextSelectionEnabled="True"/>
-                        <Border Margin="0,0,8,0" HorizontalAlignment="Right" VerticalAlignment="Top"
-                                Background="{ThemeResource ControlOnImageFillColorDefaultBrush}"
-                                CornerRadius="{ThemeResource ControlCornerRadius}">
-                            <Button Name="CopyButton" Padding="6" FontSize="16" CornerRadius="{ThemeResource ControlCornerRadius}"
-                                    FontFamily="{ThemeResource SymbolThemeFontFamily}"
-                                    ToolTipService.ToolTip="{x:Tr Copy to clipboard}">
-                                <FontIcon FontSize="16" Glyph="&#xE8C8;"/>
-                            </Button>
-                        </Border>
-                    </Grid>
+    <UserControl xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+        <Grid Name="Root" Margin="0,16,0,0" RowDefinitions="Auto,*">
+            <StackPanel Name="HeaderRow" Margin="0,12" Orientation="Horizontal" Spacing="8">
+                <TextBlock Name="HeaderText" VerticalAlignment="Center" Style="{ThemeResource BodyStrongTextBlockStyle}"
+                           AutomationProperties.HeadingLevel="Level3" TextWrapping="Wrap"/>
+            </StackPanel>
+            <Grid Grid.Row="1" RowDefinitions="*,Auto">
+                <Grid Name="ExampleContainer" CornerRadius="8,8,0,0" RowDefinitions="*,Auto" ColumnDefinitions="*,Auto,Auto"
+                      Background="{ThemeResource SolidBackgroundFillColorBaseBrush}"
+                      BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" BorderThickness="1">
+                    <ContentPresenter Name="ExamplePresenter" Padding="12" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"
+                                      HorizontalContentAlignment="Left" CornerRadius="8,8,0,0"/>
+                    <StackPanel Name="OutputPanel" Grid.Column="1" Margin="0,12,12,12" Padding="16" MaxWidth="320"
+                                VerticalAlignment="Stretch" CornerRadius="8"
+                                Background="{ThemeResource SolidBackgroundFillColorBaseBrush}">
+                        <TextBlock Text="{x:Tr Output:}"/>
+                        <ContentPresenter Name="OutputPresenter"/>
+                    </StackPanel>
+                    <ContentPresenter Name="OptionsPresenter" Grid.Column="2" MaxWidth="320" Padding="16"
+                                      HorizontalAlignment="Stretch" VerticalAlignment="Stretch"
+                                      Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                                      BorderBrush="{ThemeResource DividerStrokeColorDefaultBrush}" BorderThickness="1,0,0,0"
+                                      CornerRadius="0,8,0,0"/>
                 </Grid>
-            </Expander>
+                <Expander Name="SourceCode" Grid.Row="1" Padding="0" HorizontalAlignment="Stretch"
+                          HorizontalContentAlignment="Stretch" Background="{ThemeResource CardBackgroundFillColorSecondaryBrush}"
+                          CornerRadius="0,0,8,8">
+                    <Expander.Header>
+                        <TextBlock Text="{x:Tr Source code}"/>
+                    </Expander.Header>
+                    <Grid RowDefinitions="Auto,*" RowSpacing="16">
+                        <SelectorBar Name="LanguageBar" Margin="4,0,0,0"/>
+                        <Grid Grid.Row="1">
+                            <TextBlock Name="Code" Padding="16,0,56,16" MinHeight="30" FontFamily="Consolas, Cascadia Code"
+                                       TextWrapping="Wrap" IsTextSelectionEnabled="True"/>
+                            <Border Margin="0,0,8,0" HorizontalAlignment="Right" VerticalAlignment="Top"
+                                    Background="{ThemeResource ControlOnImageFillColorDefaultBrush}"
+                                    CornerRadius="{ThemeResource ControlCornerRadius}">
+                                <Button Name="CopyButton" Padding="6" FontSize="16" CornerRadius="{ThemeResource ControlCornerRadius}"
+                                        FontFamily="{ThemeResource SymbolThemeFontFamily}"
+                                        ToolTipService.ToolTip="{x:Tr Copy to clipboard}">
+                                    <FontIcon FontSize="16" Glyph="&#xE8C8;"/>
+                                </Button>
+                            </Border>
+                        </Grid>
+                    </Grid>
+                </Expander>
+            </Grid>
+            <VisualStateManager.VisualStateGroups>
+                <VisualStateGroup>
+                    <VisualState x:Name="IntermediateLayout">
+                        <VisualState.StateTriggers>
+                            <AdaptiveTrigger MinWindowWidth="740"/>
+                        </VisualState.StateTriggers>
+                    </VisualState>
+                    <VisualState x:Name="PhoneLayout">
+                        <VisualState.StateTriggers>
+                            <AdaptiveTrigger MinWindowWidth="0"/>
+                        </VisualState.StateTriggers>
+                        <VisualState.Setters>
+                            <Setter Target="OptionsPresenter.(Grid.Row)" Value="1"/>
+                            <Setter Target="OptionsPresenter.(Grid.Column)" Value="0"/>
+                            <Setter Target="OptionsPresenter.(Grid.ColumnSpan)" Value="2"/>
+                            <Setter Target="OptionsPresenter.Margin" Value="0,24,0,0"/>
+                            <Setter Target="OptionsPresenter.BorderThickness" Value="0,1,0,0"/>
+                            <Setter Target="OptionsPresenter.HorizontalContentAlignment" Value="Left"/>
+                        </VisualState.Setters>
+                    </VisualState>
+                </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
         </Grid>
-        <VisualStateManager.VisualStateGroups>
-            <VisualStateGroup>
-                <VisualState x:Name="IntermediateLayout">
-                    <VisualState.StateTriggers>
-                        <AdaptiveTrigger MinWindowWidth="740"/>
-                    </VisualState.StateTriggers>
-                </VisualState>
-                <VisualState x:Name="PhoneLayout">
-                    <VisualState.StateTriggers>
-                        <AdaptiveTrigger MinWindowWidth="0"/>
-                    </VisualState.StateTriggers>
-                    <VisualState.Setters>
-                        <Setter Target="OptionsPresenter.(Grid.Row)" Value="1"/>
-                        <Setter Target="OptionsPresenter.(Grid.Column)" Value="0"/>
-                        <Setter Target="OptionsPresenter.(Grid.ColumnSpan)" Value="2"/>
-                        <Setter Target="OptionsPresenter.Margin" Value="0,24,0,0"/>
-                        <Setter Target="OptionsPresenter.BorderThickness" Value="0,1,0,0"/>
-                        <Setter Target="OptionsPresenter.HorizontalContentAlignment" Value="Left"/>
-                    </VisualState.Setters>
-                </VisualState>
-            </VisualStateGroup>
-        </VisualStateManager.VisualStateGroups>
-    </Grid>
+    </UserControl>
     """

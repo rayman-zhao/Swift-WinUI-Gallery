@@ -255,6 +255,414 @@
           }
         }
       }
+    },
+    "A BreadcrumbBar control" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A BreadcrumbBar control"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BreadcrumbBar 控件"
+          }
+        }
+      }
+    },
+    "BreadCrumbBar Control with Custom DataTemplate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BreadCrumbBar Control with Custom DataTemplate"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带自定义 DataTemplate 的 BreadcrumbBar 控件"
+          }
+        }
+      }
+    },
+    "NavigationView with default PaneDisplayMode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NavigationView with default PaneDisplayMode"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用默认 PaneDisplayMode 的 NavigationView"
+          }
+        }
+      }
+    },
+    "NavigationView with PaneDisplayMode set to Top" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NavigationView with PaneDisplayMode set to Top"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PaneDisplayMode 设为 Top 的 NavigationView"
+          }
+        }
+      }
+    },
+    "NavigationView that switches pane orientation based on window width" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NavigationView that switches pane orientation based on window width"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按窗口宽度切换窗格方向的 NavigationView"
+          }
+        }
+      }
+    },
+    "Tying selection and focus - Tabs" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tying selection and focus - Tabs"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择与焦点联动 - 标签页"
+          }
+        }
+      }
+    },
+    "Data binding" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data binding"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "数据绑定"
+          }
+        }
+      }
+    },
+    "NavigationView with Footer Menu Items" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NavigationView with Footer Menu Items"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带页脚菜单项的 NavigationView"
+          }
+        }
+      }
+    },
+    "Hierarchical NavigationView" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hierarchical NavigationView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分层 NavigationView"
+          }
+        }
+      }
+    },
+    "API in action" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API in action"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API 实际运用"
+          }
+        }
+      }
+    },
+    "A basic pivot." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A basic pivot."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基本的 Pivot。"
+          }
+        }
+      }
+    },
+    "A Basic SelectorBar" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Basic SelectorBar"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基本的 SelectorBar"
+          }
+        }
+      }
+    },
+    "SelectorBar with Frame Slide Transitions" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SelectorBar with Frame Slide Transitions"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带 Frame 滑动过渡的 SelectorBar"
+          }
+        }
+      }
+    },
+    "SelectorBar Displaying Different Collections Using ItemsView" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SelectorBar Displaying Different Collections Using ItemsView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 ItemsView 显示不同集合的 SelectorBar"
+          }
+        }
+      }
+    },
+    "A TabView with support for adding, closing, and rearranging tabs" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A TabView with support for adding, closing, and rearranging tabs"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "支持添加、关闭和重排标签的 TabView"
+          }
+        }
+      }
+    },
+    "A TabView with TabViewItems defined in markup" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A TabView with TabViewItems defined in markup"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在标记里定义 TabViewItem 的 TabView"
+          }
+        }
+      }
+    },
+    "A TabView bound to a collection of MyData objects" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A TabView bound to a collection of MyData objects"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "绑定到 MyData 对象集合的 TabView"
+          }
+        }
+      }
+    },
+    "A TabView with keyboarding support" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A TabView with keyboarding support"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "支持键盘操作的 TabView"
+          }
+        }
+      }
+    },
+    "You can put custom content in TabStripHeader and TabStripFooter" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You can put custom content in TabStripHeader and TabStripFooter"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可以在 TabStripHeader 和 TabStripFooter 中放置自定义内容"
+          }
+        }
+      }
+    },
+    "Tab widths can either be equally sized, sized to the content of the tab, or sized to only show the icon when unselected" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tab widths can either be equally sized, sized to the content of the tab, or sized to only show the icon when unselected"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "标签宽度可以等宽、随标签内容，或未选中时只显示图标"
+          }
+        }
+      }
+    },
+    "The close button can be persistent or only visible on hover" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The close button can be persistent or only visible on hover"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭按钮可以一直显示，或只在悬停时显示"
+          }
+        }
+      }
+    },
+    "TabView with color tab icons" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TabView with color tab icons"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带彩色标签图标的 TabView"
+          }
+        }
+      }
+    },
+    "A TabView with accent colored TabStrip background" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A TabView with accent colored TabStrip background"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "标签条背景为强调色的 TabView"
+          }
+        }
+      }
+    },
+    "Complete TabView windowing sample" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Complete TabView windowing sample"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完整的 TabView 窗口示例"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

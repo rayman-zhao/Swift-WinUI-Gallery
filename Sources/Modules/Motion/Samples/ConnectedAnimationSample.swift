@@ -281,8 +281,7 @@ enum ConnectedAnimationSample {
                 let configurationPanel: RadioButtons = options.requireElement("ConfigurationPanel")
                 frame.navigated.addHandler { _, args in
                     guard let page = args?.content as? WinUI.Page, let index = boxedInt32(args?.parameter) else { return }
-                    let xaml = index == 2 ? PageTransitionSample.samplePage2XAML : PageTransitionSample.samplePage1XAML
-                    let view: FrameworkElement = App.context.requireXaml(withString: xaml)
+                    let view = samplePage(index)
                     page.content = view
                     guard let service = try? ConnectedAnimationService.getForCurrentView() else { return }
                     if index == 2 {
