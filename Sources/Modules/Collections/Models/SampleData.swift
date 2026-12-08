@@ -45,25 +45,7 @@ final class GroupInfoList: IBindableIterable {
     let contacts: [Contact]
 
     func first() throws -> WinUI.AnyIBindableIterator! {
-        ContactIterator(contacts)
-    }
-}
-
-@MainActor
-private final class ContactIterator: IBindableIterator {
-    init(_ contacts: [Contact]) {
-        self.contacts = contacts
-    }
-
-    private let contacts: [Contact]
-    private var index = 0
-
-    var hasCurrent: Bool { index < contacts.count }
-    var current: Any! { hasCurrent ? contacts[index] : nil }
-
-    func moveNext() throws -> Bool {
-        index += 1
-        return index < contacts.count
+        BindableArrayIterator(contacts)
     }
 }
 

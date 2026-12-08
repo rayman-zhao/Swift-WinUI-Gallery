@@ -1,5 +1,4 @@
 import ControlsModule
-import CppWinRT
 import RsUI
 import WinUI
 import WindowsFoundation
@@ -70,7 +69,6 @@ enum EasingFunctionSample {
                 exponent.header = "Exponent"
                 exponent.value = 4.5
                 exponent.valueChanged.addHandler { sender, _ in
-                    let value = (sender as! NumberBox).value
                     // An emptied NumberBox reports NaN, which is not a valid Exponent
                     if value.isFinite { easing.exponent = value }
                 }
@@ -115,7 +113,6 @@ enum EasingFunctionSample {
                 exponent.header = "Exponent"
                 exponent.value = 7
                 exponent.valueChanged.addHandler { sender, _ in
-                    let value = (sender as! NumberBox).value
                     // An emptied NumberBox reports NaN, which is not a valid Exponent
                     if value.isFinite { easing.exponent = value }
                 }
@@ -157,7 +154,7 @@ enum EasingFunctionSample {
                 let easingComboBox = ComboBox()
                 let easingNames = ["BackEase", "BounceEase", "CircleEase", "CubicEase", "ElasticEase", "ExponentialEase",
                                    "PowerEase", "QuadraticEase", "QuarticEase", "QuinticEase", "SineEase"]
-                easingComboBox.itemsSource = single_threaded_vector_inspectable(easingNames)
+                easingComboBox.itemsSource = items(easingNames)
                 easingComboBox.selectedIndex = 0
                 let easingFunctions: [EasingFunctionBase] = [BackEase(), BounceEase(), CircleEase(), CubicEase(), ElasticEase(),
                                                              ExponentialEase(), PowerEase(), QuadraticEase(), QuarticEase(),
@@ -190,7 +187,7 @@ enum EasingFunctionSample {
                 let translation = try root.findName("Translation") as! TranslateTransform
                 let easingComboBox: ComboBox = options.requireElement("EasingComboBox")
                 let easingMode: RadioButtons = options.requireElement("EasingMode")
-                easingComboBox.itemsSource = single_threaded_vector_inspectable(easingNames)
+                easingComboBox.itemsSource = items(easingNames)
                 easingComboBox.selectedIndex = 0
 
                 let animate = try root.findName("Animate") as! Button

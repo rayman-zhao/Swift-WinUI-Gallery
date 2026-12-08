@@ -1,5 +1,4 @@
 import ControlsModule
-import CppWinRT
 import Foundation
 import RsUI
 import WinAppSDK
@@ -147,7 +146,7 @@ enum TabViewSample {
                     let dataHeader: String, dataIconSource: IconSource, dataContent: FrameworkElement
                 }
 
-                let myDatas = items((0..<3).map(MyData.init))!
+                let myDatas = observableItems((0..<3).map(MyData.init))
                 root.tabItemsSource = myDatas
 
                 // The template's root TabViewItem is the tab itself. Without x:Bind its header, icon and content
@@ -178,7 +177,7 @@ enum TabViewSample {
             wire: { root in
                 let root = root as! TabView
                 root.bringIntoViewRequested.addHandler { _, args in args?.handled = true }
-                let myDatas = items((0..<3).map(MyData.init))!
+                let myDatas = observableItems((0..<3).map(MyData.init))
                 root.tabItemsSource = myDatas
                 _ = try? root.applyTemplate()
                 let listView = descendant(ListView.self, in: root)!

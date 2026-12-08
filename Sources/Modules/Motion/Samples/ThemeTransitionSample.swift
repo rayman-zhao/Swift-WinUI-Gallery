@@ -1,5 +1,4 @@
 import ControlsModule
-import CppWinRT
 import RsUI
 import UWP
 import WinAppSDK
@@ -168,10 +167,10 @@ enum ThemeTransitionSample {
                 """,
             swift: #"""
                 let root = try XamlReader.load(xaml) as! ListView
-                root.itemsSource = single_threaded_vector_inspectable((0..<5).map { "Item \($0)" })
+                root.itemsSource = items((0..<5).map { "Item \($0)" })
 
                 let addItemsToContentListView = {
-                    root.itemsSource = single_threaded_vector_inspectable((0..<5).map { "Updated content \($0)" })
+                    root.itemsSource = items((0..<5).map { "Updated content \($0)" })
                 }
                 addItemsToContentListView()   // "Refresh data"
                 """#,
@@ -179,10 +178,9 @@ enum ThemeTransitionSample {
             wire: { root in
                 let list = root as! ListView
                 let refresh = {
-                    let items = (0..<5).map { "Updated content \($0)" }
-                    list.itemsSource = single_threaded_vector_inspectable(items)
+                    list.itemsSource = items((0..<5).map { "Updated content \($0)" })
                 }
-                list.itemsSource = single_threaded_vector_inspectable((0..<5).map { "Item \($0)" })
+                list.itemsSource = items((0..<5).map { "Item \($0)" })
                 let refreshData: Button = options.requireElement("RefreshData")
                 refreshData.click.addHandler { _, _ in refresh() }
             })

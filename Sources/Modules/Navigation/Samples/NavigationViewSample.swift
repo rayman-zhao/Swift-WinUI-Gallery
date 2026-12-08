@@ -367,7 +367,7 @@ enum NavigationViewSample {
                     Category("Category 3", glyph: "Library", tooltip: "This is category 3"),
                     Category("Category 4", glyph: "Mail", tooltip: "This is category 4"),
                 ]
-                let categories = items(entries)!
+                let categories = observableItems(entries)
                 navView.menuItemsSource = categories
 
                 navView.selectionChanged.addHandler { sender, args in
@@ -401,7 +401,7 @@ enum NavigationViewSample {
                     Category("Category 3", glyph: "Library", tooltip: "This is category 3"),
                     Category("Category 4", glyph: "Mail", tooltip: "This is category 4"),
                 ]
-                let categories = items(entries)!
+                let categories = observableItems(entries)
                 navView.menuItemsSource = categories
 
                 navView.selectionChanged.addHandler { sender, args in

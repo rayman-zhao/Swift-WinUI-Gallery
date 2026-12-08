@@ -20,13 +20,13 @@ enum BreadcrumbBarSample {
                 """,
             swift: """
                 let root = try XamlReader.load(xaml) as! BreadcrumbBar
-                root.itemsSource = single_threaded_vector_inspectable([
+                root.itemsSource = items([
                     "Home", "Documents", "Design", "Northwind", "Images", "Folder1", "Folder2", "Folder3",
                 ])
                 """,
             wire: { root in
                 let root = root as! BreadcrumbBar
-                root.itemsSource = single_threaded_vector_inspectable([
+                root.itemsSource = items([
                     "Home", "Documents", "Design", "Northwind", "Images", "Folder1", "Folder2", "Folder3",
                 ])
             })

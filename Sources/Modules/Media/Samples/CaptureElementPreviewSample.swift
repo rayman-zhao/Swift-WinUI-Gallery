@@ -1,5 +1,4 @@
 import ControlsModule
-import CppWinRT
 import Foundation
 import RsUI
 import UWP
@@ -59,7 +58,7 @@ enum CaptureElementPreviewSample {
                             return
                         }
                         // The box lists the names; the cameras stay in groups, by index
-                        cameraSourceComboBox.itemsSource = single_threaded_vector_inspectable(groups.map(\\.displayName))
+                        cameraSourceComboBox.itemsSource = items(groups.map(\\.displayName))
                         cameraSourceComboBox.selectedIndex = 0
                     }
 
@@ -204,7 +203,7 @@ enum CaptureElementPreviewSample {
                     return
                 }
                 // DisplayMemberPath 要靠 XAML 元数据读条目的属性，这里没有：组合框显示名字，摄像头按序号留在 groups 里
-                cameraSource.itemsSource = single_threaded_vector_inspectable(groups.map(\.displayName))
+                cameraSource.itemsSource = items(groups.map(\.displayName))
                 cameraSource.selectedIndex = 0
             } catch let error as WindowsFoundation.Error where error.hr == E_ACCESSDENIED {
                 let dialog = ContentDialog()

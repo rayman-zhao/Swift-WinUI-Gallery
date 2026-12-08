@@ -1,5 +1,4 @@
 import ControlsModule
-import CppWinRT
 import RsUI
 import UWP
 import WinAppSDK
@@ -82,11 +81,8 @@ enum SelectorBarSample {
     }
 
     /// 上游的三个 ObservableCollection<SolidColorBrush>：同一种颜色重复若干次。
-    private static func colorCollection(_ color: Color, _ count: Int) -> IVectorAny {
-        let collection = single_threaded_observable_vector([])!
-        let brush = SolidColorBrush(color)
-        for _ in 0..<count { try? collection.Append(brush) }
-        return collection
+    private static func colorCollection(_ color: Color, _ count: Int) -> ItemList {
+        items(Array(repeating: SolidColorBrush(color), count: count))
     }
 
     private static func collections() -> ControlExample {
@@ -118,10 +114,7 @@ enum SelectorBarSample {
                 let itemsView = try root.findName("ItemsView3") as! ItemsView
 
                 let colorCollection = { (color: Color, count: Int) in
-                    let collection = single_threaded_observable_vector([])!
-                    let brush = SolidColorBrush(color)
-                    for _ in 0..<count { try? collection.Append(brush) }
-                    return collection
+                    items(Array(repeating: SolidColorBrush(color), count: count))
                 }
                 let pinkColors = colorCollection(Colors.pink, 5)
                 let plumColors = colorCollection(Colors.plum, 7)

@@ -1,5 +1,4 @@
 import ControlsModule
-import CppWinRT
 import RsUI
 import WinUI
 import WindowsFoundation
@@ -61,8 +60,8 @@ enum ParallaxViewSample {
                 parallaxView.source = listView
 
                 // Every control of the gallery, by title
-                let items = ControlRegistry.shared.allItems.map(\.localizedTitle).sorted()
-                listView.itemsSource = single_threaded_vector_inspectable(items)
+                let titles = ControlRegistry.shared.allItems.map(\.localizedTitle).sorted()
+                listView.itemsSource = items(titles)
                 listView.prepareContainers { item, root in
                     root.textBlock("Title").text = boxedString(item) ?? ""
                 }
@@ -74,7 +73,7 @@ enum ParallaxViewSample {
                 // 上游用 ElementName 绑定连到列表，XamlReader 里没有绑定，代码里赋值。
                 parallaxView.source = listView
                 let titles = ControlRegistry.shared.allItems.map(\.localizedTitle).sorted()
-                listView.itemsSource = single_threaded_vector_inspectable(titles)
+                listView.itemsSource = items(titles)
                 listView.prepareContainers { item, root in
                     root.textBlock("Title").text = boxedString(item) ?? ""
                 }

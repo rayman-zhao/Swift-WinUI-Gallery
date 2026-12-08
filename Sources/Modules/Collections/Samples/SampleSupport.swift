@@ -60,8 +60,8 @@ func fill(_ contact: Contact, in root: FrameworkElement) {
 }
 
 extension ListViewBase {
-    /// Contact 向量作数据源，容器就绪时填模板。
-    func showContacts(_ source: WinUI.IVectorAny?) {
+    /// Contact 集合作数据源：只读的 items(...) 或可增删的 observableItems(...)。容器就绪时填模板。
+    func showContacts(_ source: Any?) {
         itemsSource = source
         prepareContainers { item, root in
             guard let contact = item as? Contact else { return }

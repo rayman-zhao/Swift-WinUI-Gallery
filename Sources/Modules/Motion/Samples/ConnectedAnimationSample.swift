@@ -33,7 +33,7 @@ enum ConnectedAnimationSample {
             swift: """
                 let contentFrame = try XamlReader.load(xaml) as! Frame
                 let data = CustomDataObject.getDataObjects()
-                let itemsSource = single_threaded_observable_vector([])!
+                let itemsSource = observableItems(data)
                 var storedIndex: Int?
 
                 // As in the page transitions sample, every navigation activates the built-in Page and the parameter says what to show:
@@ -78,7 +78,7 @@ enum ConnectedAnimationSample {
             wire: { root in
                 let frame = root as! Frame
                 let data = CustomDataObject.getDataObjects()
-                let source = items(data)
+                let source = observableItems(data)
                 var storedIndex: Int?
                 wireBackAnimationPreparation(frame)
                 frame.navigated.addHandler { _, args in
@@ -112,8 +112,8 @@ enum ConnectedAnimationSample {
                             let index = data.firstIndex(where: { $0 === item })
                         else { return }
                         storedIndex = index
-                        _ = try? collection.prepareConnectedAnimation("ForwardConnectedAnimation", source?.item(at: index), "Image")
-                        try? frame.navigate(samplePageType, Int32(index), SuppressNavigationTransitionInfo())
+                        _ = try? collection.prepareConnectedAnimation("ForwardConnectedAnimation", source.item(at: index), "Image")
+                        _ = try? frame.navigate(samplePageType, Int32(index), SuppressNavigationTransitionInfo())
                     }
 
                     // CollectionPage.Loaded：回到列表页时播放返回动画，焦点落在列表上。
@@ -124,12 +124,12 @@ enum ConnectedAnimationSample {
                             let animation = try? ConnectedAnimationService.getForCurrentView().getAnimation(
                                 "BackConnectedAnimation")
                         else { return }
-                        try? collection.scrollIntoView(source?.item(at: index))
+                        try? collection.scrollIntoView(source.item(at: index))
                         try? collection.updateLayout()
                         animation.configuration = DirectConnectedAnimationConfiguration()
                         Task {
                             _ = try? await collection.tryStartConnectedAnimationAsync(
-                                animation, source?.item(at: index), "Image"
+                                animation, source.item(at: index), "Image"
                             ).get()
                         }
                     }
@@ -144,7 +144,7 @@ enum ConnectedAnimationSample {
             header: tr("A connected animation between elements on the same page"),
             xaml: cardPageXAML,
             swift: """
-                let itemsSource = single_threaded_observable_vector([])!
+                let itemsSource = observableItems(data)
 
                 // Open: the card is the source, the detail panel the destination.
                 // XAML matches items by COM identity and a Swift object gets a new identity each time it crosses into
@@ -170,7 +170,7 @@ enum ConnectedAnimationSample {
             wire: { root in
                 let collection: GridView = root.requireElement("Collection")
                 let data = CustomDataObject.getDataObjects(includeAllItems: true)
-                let source = items(data)
+                let source = observableItems(data)
                 var storedIndex: Int?
                 collection.itemsSource = source
                 collection.prepareContainers { item, root in
@@ -191,8 +191,8 @@ enum ConnectedAnimationSample {
                     grid.textBlock("DetailDescription").text = item.description
                     storedIndex = index
                     smokeGrid.visibility = .visible
-                    try? collection.prepareConnectedAnimation(
-                        "forwardAnimation", source?.item(at: index), "ConnectedElement")?.tryStart(destinationElement)
+                    _ = try? collection.prepareConnectedAnimation(
+                        "forwardAnimation", source.item(at: index), "ConnectedElement")?.tryStart(destinationElement)
                 }
                 let closeButton: Button = root.requireElement("CloseButton")
                 closeButton.click.addHandler { sender, _ in
@@ -212,12 +212,12 @@ enum ConnectedAnimationSample {
                         smokeGrid.visibility = .collapsed
                         smokeGrid.children.append(destinationElement)
                     }
-                    try? collection.scrollIntoView(source?.item(at: index))
+                    try? collection.scrollIntoView(source.item(at: index))
                     try? collection.updateLayout()
                     animation.configuration = DirectConnectedAnimationConfiguration()
                     Task {
                         _ = try? await collection.tryStartConnectedAnimationAsync(
-                            animation, source?.item(at: index), "ConnectedElement"
+                            animation, source.item(at: index), "ConnectedElement"
                         ).get()
                     }
                 }

@@ -194,7 +194,7 @@ enum ItemsRepeaterSample {
                 let repeater = try root.findName("NumbersRepeater") as! ItemsRepeater
                 let layoutPicker: RadioButtons = options.requireElement("LayoutPicker")
 
-                // 500 numbers in an observable vector
+                // 500 numbers
                 let numbers = items((0..<500).map(Int32.init))
                 repeater.itemsSource = numbers
                 // ItemTemplate takes a template or a selector: NumberTemplateSelector returns the normal template for even numbers,
@@ -412,7 +412,7 @@ enum ItemsRepeaterSample {
                         let innerRepeater = try? element.findName("InnerRepeater") as? ItemsRepeater
                     else { return }
                     element.textBlock("CategoryName").text = category.categoryName
-                    innerRepeater.itemsSource = single_threaded_observable_vector(category.categoryItems)
+                    innerRepeater.itemsSource = items(category.categoryItems)
                     // The element is reused for other categories; prepareElements itself only once per element
                     innerRepeater.whenFirstPrepared {
                         innerRepeater.prepareElements { item, element in
@@ -435,7 +435,7 @@ enum ItemsRepeaterSample {
                         let innerRepeater = try? element.findName("InnerRepeater") as? ItemsRepeater
                     else { return }
                     element.textBlock("CategoryName").text = category.categoryName
-                    innerRepeater.itemsSource = single_threaded_observable_vector(category.categoryItems)
+                    innerRepeater.itemsSource = items(category.categoryItems)
                     innerRepeater.whenFirstPrepared {
                         innerRepeater.prepareElements { item, element in
                             element.textBlock("Text").text = boxedString(item) ?? ""
@@ -490,7 +490,7 @@ enum ItemsRepeaterSample {
                     "DarkSlateBlue", "DeepPink", "IndianRed", "MediumSlateBlue", "Maroon", "MidnightBlue", "Peru", "SaddleBrown",
                     "SteelBlue", "OrangeRed", "Firebrick", "DarkKhaki",
                 ]
-                repeater.itemsSource = single_threaded_observable_vector(colors)
+                repeater.itemsSource = items(colors)
                 // The button that was clicked and the index of the one that had focus last
                 var lastSelected: Button?
                 var focusedIndex: Int32 = -1
@@ -561,7 +561,7 @@ enum ItemsRepeaterSample {
                     "DarkSlateBlue", "DeepPink", "IndianRed", "MediumSlateBlue", "Maroon", "MidnightBlue", "Peru", "SaddleBrown",
                     "SteelBlue", "OrangeRed", "Firebrick", "DarkKhaki",
                 ]
-                repeater.itemsSource = single_threaded_observable_vector(colors)
+                repeater.itemsSource = items(colors)
                 var lastSelected: Button?
                 var focusedIndex: Int32 = -1
                 repeater.prepareElements { item, element in

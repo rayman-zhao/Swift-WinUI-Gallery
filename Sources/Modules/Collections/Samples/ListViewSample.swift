@@ -171,12 +171,12 @@ enum ListViewSample {
                 let root = try XamlReader.load(xaml) as! StackPanel
                 let source = try root.findName("DragDropListView") as! ListView
                 let target = try root.findName("DragDropListView2") as! ListView
-                let contacts1 = items(Contact.getContacts())!
-                let contacts2 = items([
+                let contacts1 = observableItems(Contact.getContacts())
+                let contacts2 = observableItems([
                     Contact("John", "Doe", "ABC Printers"),
                     Contact("Jane", "Doe", "XYZ Refrigerators"),
                     Contact("Santa", "Claus", "North Pole Toy Factory Inc."),
-                ])!
+                ])
                 source.showContacts(contacts1)
                 target.showContacts(contacts2)
 
@@ -201,12 +201,12 @@ enum ListViewSample {
             wire: { root in
                 let source = try root.findName("DragDropListView") as! ListView
                 let target = try root.findName("DragDropListView2") as! ListView
-                let contacts1 = items(Contact.getContacts())!
-                let contacts2 = items([
+                let contacts1 = observableItems(Contact.getContacts())
+                let contacts2 = observableItems([
                     Contact("John", "Doe", "ABC Printers"),
                     Contact("Jane", "Doe", "XYZ Refrigerators"),
                     Contact("Santa", "Claus", "North Pole Toy Factory Inc."),
-                ])!
+                ])
                 source.showContacts(contacts1)
                 target.showContacts(contacts2)
                 for (list, contacts, _, otherContacts) in [
@@ -323,10 +323,14 @@ enum ListViewSample {
                     fill(contact, in: root)
                 }
 
-                // Group headers don't raise ContainerContentChanging: fill the header when its container is loaded
+                // Group headers don't raise ContainerContentChanging. A new container is filled when it is loaded; a
+                // recycled one keeps its template and is not loaded again, so it is filled here, for the group it is reused.
                 listView.choosingGroupHeaderContainer.addHandler { _, args in
                     let header = args?.groupHeaderContainer ?? ListViewHeaderItem()
                     args?.groupHeaderContainer = header
+                    if let key = (args?.group as? GroupInfoList)?.key {
+                        (header.contentTemplateRoot as? FrameworkElement)?.textBlock("Key").text = key
+                    }
                     header.whenFirstPrepared {
                         header.loaded.addHandler { sender, _ in
                             guard let header = sender as? ListViewBaseHeaderItem,
@@ -353,9 +357,14 @@ enum ListViewSample {
                     guard let contact = item as? Contact else { return }
                     fill(contact, in: root)
                 }
+                // 组头不触发 ContainerContentChanging。新容器在 Loaded 时填；回收复用的容器保留着模板、不会再次 Loaded，
+                // 所以在这里按它即将显示的分组直接改文字。
                 listView.choosingGroupHeaderContainer.addHandler { _, args in
                     let header = args?.groupHeaderContainer ?? ListViewHeaderItem()
                     args?.groupHeaderContainer = header
+                    if let key = (args?.group as? GroupInfoList)?.key {
+                        (header.contentTemplateRoot as? FrameworkElement)?.textBlock("Key").text = key
+                    }
                     header.whenFirstPrepared {
                         header.loaded.addHandler { sender, _ in
                             guard let header = sender as? ListViewBaseHeaderItem,
@@ -404,7 +413,7 @@ enum ListViewSample {
                 let company: TextBox = options.requireElement("FilterByCompany")
 
                 let contacts = Contact.getContacts()
-                let shown = items(contacts)!
+                let shown = observableItems(contacts)
                 listView.showContacts(shown)
 
                 // A contact must match all three filters
@@ -434,7 +443,7 @@ enum ListViewSample {
                 let lastName: TextBox = options.requireElement("FilterByLastName")
                 let company: TextBox = options.requireElement("FilterByCompany")
                 let contacts = Contact.getContacts()
-                let shown = items(contacts)!
+                let shown = observableItems(contacts)
                 listView.showContacts(shown)
                 let matches: (Contact) -> Bool = { contact in
                     [(firstName, contact.firstName), (lastName, contact.lastName), (company, contact.company)]
@@ -617,8 +626,9 @@ enum ListViewSample {
             swift: """
                 let listView = try XamlReader.load(xaml) as! ListView
 
-                // Sample data: Models/SampleData.swift
-                listView.itemsSource = items(CustomDataObject.getDataObjects())
+                // Sample data: Models/SampleData.swift. Reordering by drag moves the items in the source itself, which a
+                // plain items(...) is not
+                listView.itemsSource = observableItems(CustomDataObject.getDataObjects())
                 listView.prepareContainers { item, root in
                     guard let item = item as? CustomDataObject else { return }
                     fill(item, in: root)
@@ -637,7 +647,7 @@ enum ListViewSample {
                 """,
             wire: { root in
                 let listView = root as! ListView
-                listView.itemsSource = items(CustomDataObject.getDataObjects())
+                listView.itemsSource = observableItems(CustomDataObject.getDataObjects())
                 listView.prepareContainers { item, root in
                     guard let item = item as? CustomDataObject else { return }
                     fill(item, in: root)
@@ -718,7 +728,7 @@ enum ListViewSample {
                 let root = try XamlReader.load(xaml) as! StackPanel
                 let listView = try root.findName("ContextMenuList") as! ListView
 
-                let contacts = items(Contact.getContacts())!
+                let contacts = observableItems(Contact.getContacts())
                 listView.showContacts(contacts)
                 listView.prepareContainers { item, root in
                     guard let contact = item as? Contact, let entry = try? root.findName("Entry") as? Grid,
@@ -738,7 +748,7 @@ enum ListViewSample {
                 """,
             wire: { root in
                 let listView = try root.findName("ContextMenuList") as! ListView
-                let contacts = items(Contact.getContacts())!
+                let contacts = observableItems(Contact.getContacts())
                 listView.showContacts(contacts)
                 listView.prepareContainers { item, root in
                     guard let contact = item as? Contact, let entry = try? root.findName("Entry") as? Grid,

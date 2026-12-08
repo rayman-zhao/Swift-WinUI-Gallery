@@ -7,12 +7,34 @@ import WindowsFoundation
 // 各内容模块共用的示例辅助：上游里它们是 ControlPages 命名空间下的公共代码（CustomDataObject、列表填充等）。
 // 挂在控件自身上的事件处理器从 sender 取这个控件、不捕获它：捕获会造成引用环，页面重建后旧页整棵树留在内存里。
 
-/// 列表示例的可观察条目集合。`single_threaded_observable_vector` 只收字符串，模型对象逐个 Append 进空向量；
-/// 取回（ItemClick、ContainerContentChanging 的 Item 等）仍是同一个 Swift 对象。
-public func items<T>(_ objects: [T]) -> WinUI.IVectorAny? {
-    let vector = single_threaded_observable_vector([])
-    for object in objects { try? vector?.Append(object) }
+/// 列表示例的只读条目源，直接交给 ItemsSource。ItemsSource 认 IBindableIterable，Swift 类可以自己实现这个接口；
+/// XAML 建立时枚举一次并缓存条目，取回（ItemClick、ContainerContentChanging 的 Item 等）仍是传入的 Swift 对象。
+/// 控件改不了它：原地增删、拖动重排、按身份交回条目的集合用 observableItems。
+public func items<T>(_ objects: [T]) -> ItemList {
+    ItemList(objects.map { $0 as Any })
+}
+
+/// 列表示例的可观察条目集合：原生向量，InsertAt / RemoveAt / Append 会通知控件，拖动重排（CanReorderItems）也改得动。
+/// XAML 按对象身份比对条目，要把条目交回 XAML（scrollIntoView、selectedItem、连接动画）的示例也用它：
+/// 交回 item(at:) 取出的那个对象，同一个值重新装箱不算。
+public func observableItems<T>(_ objects: [T]) -> WinUI.IVectorAny {
+    let vector = single_threaded_observable_vector([])!
+    for object in objects { try? vector.Append(object) }
     return vector
+}
+
+/// items(_:) 的返回值。XAML 不要求 ItemsSource 是向量，能枚举就行。
+@MainActor
+public final class ItemList: IBindableIterable {
+    public init(_ objects: [Any]) {
+        self.objects = objects
+    }
+
+    private let objects: [Any]
+
+    public func first() throws -> AnyIBindableIterator! {
+        BindableArrayIterator(objects)
+    }
 }
 
 /// 示例图片在应用的资源包里，上游的 ms-appx 路径寻址不到，按文件名加载。
@@ -140,6 +162,25 @@ private final class ElementIterator: WindowsFoundation.IIterator<WinUI.UIElement
         index = elements.count
         items += rest
         return UInt32(rest.count)
+    }
+}
+
+/// 实现了 IBindableIterable 的条目源（ItemList，以及分组源里的组）用它交出条目：CollectionViewSource 没有 ItemsPath 时
+/// 把每个组当作可枚举对象，调用 First 取迭代器。条目经 WinRT 往返后仍是传入的 Swift 对象。
+public final class BindableArrayIterator: IBindableIterator, @unchecked Sendable {
+    public init(_ items: [Any]) {
+        self.items = items
+    }
+
+    private let items: [Any]
+    private var index = 0
+
+    public var hasCurrent: Bool { index < items.count }
+    public var current: Any! { hasCurrent ? items[index] : nil }
+
+    public func moveNext() throws -> Bool {
+        index += 1
+        return hasCurrent
     }
 }
 

@@ -271,7 +271,8 @@ enum GridViewSample {
                 let templates = ["ImageTemplate", "IconTextTemplate", "ImageTextTemplate", "TextTemplate"]
                 let selectionModes: [ListViewSelectionMode] = [.none, .single, .multiple, .extended]
 
-                gridView.itemsSource = items(CustomDataObject.getDataObjects())
+                // Reordering by drag moves the items in the source itself, which a plain items(...) is not
+                gridView.itemsSource = observableItems(CustomDataObject.getDataObjects())
                 // One fill for all four templates: each is filled for the named elements it has
                 gridView.prepareContainers { item, root in
                     guard let item = item as? CustomDataObject else { return }
@@ -323,7 +324,7 @@ enum GridViewSample {
                 let selectionModeBox: ComboBox = options.requireElement("SelectionModeBox")
                 let templates = ["ImageTemplate", "IconTextTemplate", "ImageTextTemplate", "TextTemplate"]
                 let selectionModes: [ListViewSelectionMode] = [.none, .single, .multiple, .extended]
-                gridView.itemsSource = items(CustomDataObject.getDataObjects())
+                gridView.itemsSource = observableItems(CustomDataObject.getDataObjects())
                 gridView.prepareContainers { item, root in
                     guard let item = item as? CustomDataObject else { return }
                     fill(item, in: root)
