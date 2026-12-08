@@ -5,13 +5,17 @@ import WindowsFoundation
 
 /// EasingFunction 的示例，对应上游 Samples/EasingFunction/EasingFunctionPage.xaml。上游把 Storyboard 写在示例的 Resources 里，
 /// 这里相同（XamlReader 加载后用 Resources.Lookup 取出）；上游用 x:Bind 把 NumberBox 的值连到 Exponent 上，这里在事件里赋值。
+/// 开头这段上游写 Style="{ThemeResource BodyRichTextBlockStyle}"，这里展开成等价的属性：启动时直接恢复到本页的话，XamlReader 第一次取
+/// 这个主题样式拿到的不是可赋值的样式（Failed to assign to property Style），当场崩溃。RichTextBlock 的样式全应用只有这里用；TextBlock 系列
+/// 被外壳的元素引用着，不受影响。
+/// TODO: 上游（microsoft-ui-xaml）修复后改回 Style 写法。
 enum EasingFunctionSample {
     static func examples(_ context: WindowContext) -> [ControlExample] {
         [
             ControlExample(
                 header: "",
                 xaml: """
-                    <RichTextBlock Style="{ThemeResource BodyRichTextBlockStyle}">
+                    <RichTextBlock TextWrapping="Wrap" TextTrimming="CharacterEllipsis">
                         <Paragraph>- Use the Standard easing function for animating general property changes.</Paragraph>
                         <Paragraph>- Use the Accelerate easing function to animate objects that are exiting the scene.</Paragraph>
                         <Paragraph>- Use the Decelerate easing function for animating objects that are entering the scene.</Paragraph>
@@ -27,7 +31,9 @@ enum EasingFunctionSample {
     private static func standard() -> ControlExample {
         ControlExample(
             header: tr("Standard Easing Function"),
-            xaml: rectangleXAML(easing: "CircleEase EasingMode=\"EaseInOut\"", buttonName: "Standard Easing Function"),
+            xaml: rectangleXAML(
+                easing: "CircleEase EasingMode=\"EaseInOut\"",
+                buttonName: "Standard Easing Function"),
             swift: """
                 let root = try XamlReader.load(xaml) as! Grid
                 let storyboard = root.resources.lookup("Storyboard") as! Storyboard
@@ -47,17 +53,21 @@ enum EasingFunctionSample {
                 let animation = storyboard.children[0] as! DoubleAnimation
                 let translation = try root.findName("Translation") as! TranslateTransform
                 let animate = try root.findName("Animate") as! Button
-                animate.click.addHandler { _, _ in toggleLocation(animation, of: translation, in: storyboard) }
+                animate.click.addHandler { _, _ in
+                    toggleLocation(animation, of: translation, in: storyboard)
+                }
                 revealFocusedControl(root)
             })
     }
 
     private static func accelerate() -> ControlExample {
-        let exponent: NumberBox = App.context.requireXaml(withString: exponentOptionsXAML(name: "Accelerate", value: 4.5))
+        let exponent: NumberBox = App.context.requireXaml(
+            withString: exponentOptionsXAML(name: "Accelerate", value: 4.5))
         return ControlExample(
             header: tr("Accelerate Easing Function"),
             xaml: rectangleXAML(
-                easing: "ExponentialEase EasingMode=\"EaseIn\" Exponent=\"4.5\"", duration: "0:0:0.15", buttonName: "Accelerate Easing Function"),
+                easing: "ExponentialEase EasingMode=\"EaseIn\" Exponent=\"4.5\"",
+                duration: "0:0:0.15", buttonName: "Accelerate Easing Function"),
             swift: """
                 let root = try XamlReader.load(xaml) as! Grid
                 let storyboard = root.resources.lookup("Storyboard") as! Storyboard
@@ -90,17 +100,21 @@ enum EasingFunctionSample {
                     if let value = sender?.value, value.isFinite { easing.exponent = value }
                 }
                 let animate = try root.findName("Animate") as! Button
-                animate.click.addHandler { _, _ in toggleLocation(animation, of: translation, in: storyboard) }
+                animate.click.addHandler { _, _ in
+                    toggleLocation(animation, of: translation, in: storyboard)
+                }
                 revealFocusedControl(root)
             })
     }
 
     private static func decelerate() -> ControlExample {
-        let exponent: NumberBox = App.context.requireXaml(withString: exponentOptionsXAML(name: "Decelerate", value: 7))
+        let exponent: NumberBox = App.context.requireXaml(
+            withString: exponentOptionsXAML(name: "Decelerate", value: 7))
         return ControlExample(
             header: tr("Decelerate Easing Function"),
             xaml: rectangleXAML(
-                easing: "ExponentialEase EasingMode=\"EaseOut\" Exponent=\"7\"", duration: "0:0:0.3", buttonName: "Decelerate Easing Function"),
+                easing: "ExponentialEase EasingMode=\"EaseOut\" Exponent=\"7\"",
+                duration: "0:0:0.3", buttonName: "Decelerate Easing Function"),
             swift: """
                 let root = try XamlReader.load(xaml) as! Grid
                 let storyboard = root.resources.lookup("Storyboard") as! Storyboard
@@ -133,7 +147,9 @@ enum EasingFunctionSample {
                     if let value = sender?.value, value.isFinite { easing.exponent = value }
                 }
                 let animate = try root.findName("Animate") as! Button
-                animate.click.addHandler { _, _ in toggleLocation(animation, of: translation, in: storyboard) }
+                animate.click.addHandler { _, _ in
+                    toggleLocation(animation, of: translation, in: storyboard)
+                }
                 revealFocusedControl(root)
             })
     }
@@ -192,7 +208,8 @@ enum EasingFunctionSample {
                 animate.click.addHandler { _, _ in
                     // A click on a RadioButtons child raises SelectionChanged once with -1 before the new selection
                     let modeIndex = Int(easingMode.selectedIndex)
-                    guard easingComboBox.selectedIndex >= 0, easingModes.indices.contains(modeIndex) else { return }
+                    guard easingComboBox.selectedIndex >= 0, easingModes.indices.contains(modeIndex)
+                    else { return }
                     let easingFunction = easingFunctions[Int(easingComboBox.selectedIndex)]
                     easingFunction.easingMode = easingModes[modeIndex]
                     animation.easingFunction = easingFunction
@@ -203,7 +220,9 @@ enum EasingFunctionSample {
     }
 
     /// 上游的 Button1_Click 到 Button4_Click：从矩形现在的位置动画到另一侧。
-    private static func toggleLocation(_ animation: DoubleAnimation, of translation: TranslateTransform, in storyboard: Storyboard) {
+    private static func toggleLocation(
+        _ animation: DoubleAnimation, of translation: TranslateTransform, in storyboard: Storyboard
+    ) {
         animation.from = translation.x
         animation.to = translation.x > 0 ? 0 : 200
         try? storyboard.begin()
@@ -212,7 +231,8 @@ enum EasingFunctionSample {
     /// 上游在 Page.GotFocus 里把键盘聚焦的控件滚进视口，焦点不被页面的滚动区遮住（MAS 2.4.11 Focus Not Obscured）；这里挂在各示例的根元素上。
     private static func revealFocusedControl(_ root: FrameworkElement) {
         root.gotFocus.addHandler { _, args in
-            guard let control = args?.originalSource as? Control, control.focusState != .pointer else { return }
+            guard let control = args?.originalSource as? Control, control.focusState != .pointer
+            else { return }
             try? control.startBringIntoView()
         }
     }
@@ -250,7 +270,9 @@ enum EasingFunctionSample {
         """
 
     /// 四个示例同一种布局：Animate 按钮加一个水平平移的矩形，Storyboard 放在 Resources 里；只有缓动函数、时长和按钮的无障碍名称不同。
-    private static func rectangleXAML(easing: String?, duration: String = "0:0:0.5", buttonName: String) -> String {
+    private static func rectangleXAML(
+        easing: String?, duration: String = "0:0:0.5", buttonName: String
+    ) -> String {
         let easingFunction =
             easing.map {
                 "\n                                <DoubleAnimation.EasingFunction>\n                                    <\($0)/>\n                                </DoubleAnimation.EasingFunction>"
