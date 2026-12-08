@@ -2,6 +2,10 @@ import ControlsModule
 import RsUI
 import WinUI
 
+func tr(_ keyAndValue: String) -> String {
+    App.context.tr(keyAndValue, table: "ScrollingModule")
+}
+
 public final class ScrollingModule: @MainActor Module {
     public let id = "scrolling"
 
@@ -21,7 +25,8 @@ public final class ScrollingModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/annotated-scrollbar"),
                     ],
                     sourcePath: "/AnnotatedScrollBar",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/AnnotatedScrollBarSample.swift",
+                    examples: AnnotatedScrollBarSample.examples,
                 ),
                 ControlItem(
                     id: "PipsPager",
@@ -33,7 +38,8 @@ public final class ScrollingModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/pipspager"),
                     ],
                     sourcePath: "/PipsPager",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/PipsPagerSample.swift",
+                    examples: PipsPagerSample.examples,
                 ),
                 ControlItem(
                     id: "ScrollView",
@@ -45,7 +51,8 @@ public final class ScrollingModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/scroll-controls"),
                     ],
                     sourcePath: "/ScrollView",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ScrollViewSample.swift",
+                    examples: ScrollViewSample.examples,
                 ),
                 ControlItem(
                     id: "ScrollViewer",
@@ -67,7 +74,8 @@ public final class ScrollingModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/scroll-controls"),
                     ],
                     sourcePath: "/CommonStyles/ScrollViewer_themeresources.xaml",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ScrollViewerSample.swift",
+                    examples: ScrollViewerSample.examples,
                 ),
                 ControlItem(
                     id: "SemanticZoom",
@@ -81,7 +89,8 @@ public final class ScrollingModule: @MainActor Module {
                         ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/semantic-zoom"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/SemanticZoomSample.swift",
+                    examples: SemanticZoomSample.examples,
                 ),
             ],
             to: .scrolling, table: "ScrollingModule")

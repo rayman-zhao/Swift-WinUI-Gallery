@@ -1,6 +1,40 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "A simple SemanticZoom" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple SemanticZoom"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "简单的 SemanticZoom"
+          }
+        }
+      }
+    },
+    "AnnotatedScrollBar linked to a ScrollView." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AnnotatedScrollBar linked to a ScrollView."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "链接到 ScrollView 的 AnnotatedScrollBar。"
+          }
+        }
+      }
+    },
     "AnnotatedScrollBar.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -52,6 +86,91 @@
         }
       }
     },
+    "Constant velocity scrolling." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Constant velocity scrolling."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "恒速滚动。"
+          }
+        }
+      }
+    },
+    "Content inside of a ScrollView." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Content inside of a ScrollView."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScrollView 中的内容。"
+          }
+        }
+      }
+    },
+    "Content inside of a ScrollViewer." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Content inside of a ScrollViewer."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScrollViewer 中的内容。"
+          }
+        }
+      }
+    },
+    "PipsPager integrated with a FlipView" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PipsPager integrated with a FlipView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "与 FlipView 集成的 PipsPager"
+          }
+        }
+      }
+    },
+    "PipsPager with options to change its orientation, button visibility, and wrap mode." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PipsPager with options to change its orientation, button visibility, and wrap mode."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可通过选项更改方向、按钮可见性和 Wrap 模式的 PipsPager。"
+          }
+        }
+      }
+    },
     "PipsPager.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -99,6 +218,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "PipsPager"
+          }
+        }
+      }
+    },
+    "Programmatic scroll with custom animation." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Programmatic scroll with custom animation."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "以编程方式滚动并带自定义动画。"
           }
         }
       }
