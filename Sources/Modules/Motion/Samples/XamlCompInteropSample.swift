@@ -96,7 +96,7 @@ enum XamlCompInteropSample {
                     spring.period = TimeSpan(duration: Int64(period.value) * 10_000)
                     try? element.startAnimation(spring)
                 }
-                wireHover(root.requireElement("Item"), scaleTo: scaleTo)
+                wireHover(item, scaleTo: scaleTo)
             })
     }
 
@@ -440,11 +440,8 @@ enum XamlCompInteropSample {
                     popupTarget.margin = Thickness(left: value, top: value, right: value, bottom: value)
                 }
                 // loaded 的处理器不捕获根元素：它就挂在根元素上。
-                root.loaded.addHandler { sender, _ in
-                    let root = sender as! StackPanel
-                    guard
-                        let popup = try? root.findName("Popup") as? Popup,
-                        let anim = try? CompositionTarget.getCompositorForCurrentThread()?.createExpressionAnimation()
+                root.loaded.addHandler { _, _ in
+                    guard let anim = try? CompositionTarget.getCompositorForCurrentThread()?.createExpressionAnimation()
                     else { return }
                     anim.expression =
                         "Vector3(source.ActualOffset.X + source.ActualSize.X, source.ActualOffset.Y + source.ActualSize.Y / 2 - 25, 0)"

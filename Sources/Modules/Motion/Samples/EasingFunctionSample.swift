@@ -30,7 +30,7 @@ enum EasingFunctionSample {
             xaml: rectangleXAML(easing: "CircleEase EasingMode=\"EaseInOut\"", buttonName: "Standard Easing Function"),
             swift: """
                 let root = try XamlReader.load(xaml) as! Grid
-                let storyboard = try root.resources.lookup("Storyboard") as! Storyboard
+                let storyboard = root.resources.lookup("Storyboard") as! Storyboard
                 let animation = storyboard.children[0] as! DoubleAnimation
                 let translation = try root.findName("Translation") as! TranslateTransform
 
@@ -43,7 +43,7 @@ enum EasingFunctionSample {
                 }
                 """,
             wire: { root in
-                let storyboard = try root.resources.lookup("Storyboard") as! Storyboard
+                let storyboard = root.resources.lookup("Storyboard") as! Storyboard
                 let animation = storyboard.children[0] as! DoubleAnimation
                 let translation = try root.findName("Translation") as! TranslateTransform
                 let animate = try root.findName("Animate") as! Button
@@ -60,7 +60,7 @@ enum EasingFunctionSample {
                 easing: "ExponentialEase EasingMode=\"EaseIn\" Exponent=\"4.5\"", duration: "0:0:0.15", buttonName: "Accelerate Easing Function"),
             swift: """
                 let root = try XamlReader.load(xaml) as! Grid
-                let storyboard = try root.resources.lookup("Storyboard") as! Storyboard
+                let storyboard = root.resources.lookup("Storyboard") as! Storyboard
                 let animation = storyboard.children[0] as! DoubleAnimation
                 let easing = animation.easingFunction as! ExponentialEase
                 let translation = try root.findName("Translation") as! TranslateTransform
@@ -70,7 +70,7 @@ enum EasingFunctionSample {
                 exponent.value = 4.5
                 exponent.valueChanged.addHandler { sender, _ in
                     // An emptied NumberBox reports NaN, which is not a valid Exponent
-                    if value.isFinite { easing.exponent = value }
+                    if let value = sender?.value, value.isFinite { easing.exponent = value }
                 }
 
                 let animate = try root.findName("Animate") as! Button
@@ -82,13 +82,12 @@ enum EasingFunctionSample {
                 """,
             options: exponent,
             wire: { root in
-                let storyboard = try root.resources.lookup("Storyboard") as! Storyboard
+                let storyboard = root.resources.lookup("Storyboard") as! Storyboard
                 let animation = storyboard.children[0] as! DoubleAnimation
                 let easing = animation.easingFunction as! ExponentialEase
                 let translation = try root.findName("Translation") as! TranslateTransform
                 exponent.valueChanged.addHandler { sender, _ in
-                    let value = (sender as! NumberBox).value
-                    if value.isFinite { easing.exponent = value }
+                    if let value = sender?.value, value.isFinite { easing.exponent = value }
                 }
                 let animate = try root.findName("Animate") as! Button
                 animate.click.addHandler { _, _ in toggleLocation(animation, of: translation, in: storyboard) }
@@ -104,7 +103,7 @@ enum EasingFunctionSample {
                 easing: "ExponentialEase EasingMode=\"EaseOut\" Exponent=\"7\"", duration: "0:0:0.3", buttonName: "Decelerate Easing Function"),
             swift: """
                 let root = try XamlReader.load(xaml) as! Grid
-                let storyboard = try root.resources.lookup("Storyboard") as! Storyboard
+                let storyboard = root.resources.lookup("Storyboard") as! Storyboard
                 let animation = storyboard.children[0] as! DoubleAnimation
                 let easing = animation.easingFunction as! ExponentialEase
                 let translation = try root.findName("Translation") as! TranslateTransform
@@ -114,7 +113,7 @@ enum EasingFunctionSample {
                 exponent.value = 7
                 exponent.valueChanged.addHandler { sender, _ in
                     // An emptied NumberBox reports NaN, which is not a valid Exponent
-                    if value.isFinite { easing.exponent = value }
+                    if let value = sender?.value, value.isFinite { easing.exponent = value }
                 }
 
                 let animate = try root.findName("Animate") as! Button
@@ -126,13 +125,12 @@ enum EasingFunctionSample {
                 """,
             options: exponent,
             wire: { root in
-                let storyboard = try root.resources.lookup("Storyboard") as! Storyboard
+                let storyboard = root.resources.lookup("Storyboard") as! Storyboard
                 let animation = storyboard.children[0] as! DoubleAnimation
                 let easing = animation.easingFunction as! ExponentialEase
                 let translation = try root.findName("Translation") as! TranslateTransform
                 exponent.valueChanged.addHandler { sender, _ in
-                    let value = (sender as! NumberBox).value
-                    if value.isFinite { easing.exponent = value }
+                    if let value = sender?.value, value.isFinite { easing.exponent = value }
                 }
                 let animate = try root.findName("Animate") as! Button
                 animate.click.addHandler { _, _ in toggleLocation(animation, of: translation, in: storyboard) }
@@ -147,7 +145,7 @@ enum EasingFunctionSample {
             xaml: rectangleXAML(easing: nil, buttonName: "an Easing Function"),
             swift: """
                 let root = try XamlReader.load(xaml) as! Grid
-                let storyboard = try root.resources.lookup("Storyboard") as! Storyboard
+                let storyboard = root.resources.lookup("Storyboard") as! Storyboard
                 let animation = storyboard.children[0] as! DoubleAnimation
                 let translation = try root.findName("Translation") as! TranslateTransform
 
@@ -182,7 +180,7 @@ enum EasingFunctionSample {
                 """,
             options: options,
             wire: { root in
-                let storyboard = try root.resources.lookup("Storyboard") as! Storyboard
+                let storyboard = root.resources.lookup("Storyboard") as! Storyboard
                 let animation = storyboard.children[0] as! DoubleAnimation
                 let translation = try root.findName("Translation") as! TranslateTransform
                 let easingComboBox: ComboBox = options.requireElement("EasingComboBox")

@@ -46,7 +46,7 @@ enum ConnectedAnimationSample {
                     // XAML matches items by COM identity and a Swift object gets a new identity each time it crosses into
                     // WinRT, so the item handed back to XAML is the vector's own. The animation starts on the detail page.
                     collection.prepareConnectedAnimation("ForwardConnectedAnimation", itemsSource.item(at: storedIndex!), "Image")
-                    try? frame.navigate(pageType, Int32(storedIndex!), SuppressNavigationTransitionInfo())
+                    _ = try? frame.navigate(pageType, Int32(storedIndex!), SuppressNavigationTransitionInfo())
                 }
 
                 // CollectionPage, when we come back
@@ -101,7 +101,7 @@ enum ConnectedAnimationSample {
                         let description = root.textBlock("Description")
                         description.whenFirstPrepared {
                             description.isTextTrimmedChanged.addHandler { sender, _ in
-                                guard let description = sender as? TextBlock else { return }
+                                guard let description = sender else { return }
                                 try? ToolTipService.setToolTip(description, description.isTextTrimmed ? description.text : "")
                             }
                         }
@@ -119,7 +119,7 @@ enum ConnectedAnimationSample {
                     // CollectionPage.Loaded：回到列表页时播放返回动画，焦点落在列表上。
                     collection.loaded.addHandler { sender, _ in
                         guard let collection = sender as? ListView else { return }
-                        defer { try? collection.focus(.programmatic) }
+                        defer { _ = try? collection.focus(.programmatic) }
                         guard isBack, let index = storedIndex,
                             let animation = try? ConnectedAnimationService.getForCurrentView().getAnimation(
                                 "BackConnectedAnimation")
@@ -134,7 +134,7 @@ enum ConnectedAnimationSample {
                         }
                     }
                 }
-                try? frame.navigate(samplePageType, Int32(-1), SuppressNavigationTransitionInfo())
+                _ = try? frame.navigate(samplePageType, Int32(-1), SuppressNavigationTransitionInfo())
             })
     }
 
@@ -262,7 +262,7 @@ enum ConnectedAnimationSample {
                     let configuration = GetConfiguration()   // nil for "Default", GravityConnectedAnimationConfiguration(), ...
                     // A null Configuration is not a valid value: for "Default" the animation keeps its own.
                     if let configuration { animation.configuration = configuration }
-                    try? contentFrame.navigate(pageType, Int32(onFirstPage ? 2 : 1), SuppressNavigationTransitionInfo())
+                    _ = try? contentFrame.navigate(pageType, Int32(onFirstPage ? 2 : 1), SuppressNavigationTransitionInfo())
                 }
 
                 // Arriving on the second page (SamplePage2.OnNavigatedTo): the content panel follows the connected element in
@@ -292,11 +292,11 @@ enum ConnectedAnimationSample {
                         transitions.append(EntranceThemeTransition())
                         contentPanel.transitions = transitions
                         let destinationElement: Grid = view.requireElement("DestinationElement")
-                        try? animation.tryStart(destinationElement)
+                        _ = try? animation.tryStart(destinationElement)
                     } else if let animation = try? service.getAnimation("BackwardConnectedAnimation") {
                         // SamplePage1.OnNavigatedTo
                         let sourceElement: Grid = view.requireElement("SourceElement")
-                        try? animation.tryStart(sourceElement)
+                        _ = try? animation.tryStart(sourceElement)
                     }
                 }
                 navigate.click.addHandler { _, _ in
@@ -311,9 +311,9 @@ enum ConnectedAnimationSample {
                     {
                         animation.configuration = configuration
                     }
-                    try? frame.navigate(samplePageType, Int32(forward ? 2 : 1), SuppressNavigationTransitionInfo())
+                    _ = try? frame.navigate(samplePageType, Int32(forward ? 2 : 1), SuppressNavigationTransitionInfo())
                 }
-                try? frame.navigate(samplePageType, Int32(1), SuppressNavigationTransitionInfo())
+                _ = try? frame.navigate(samplePageType, Int32(1), SuppressNavigationTransitionInfo())
             })
     }
 
@@ -340,7 +340,7 @@ enum ConnectedAnimationSample {
                     // Unlike ListView, ItemsRepeater doesn't have PrepareConnectedAnimation().
                     // Instead, find the named element in the template and use ConnectedAnimationService directly.
                     ConnectedAnimationService.getForCurrentView().prepareToAnimate("ForwardConnectedAnimation", element.image("ConnectedElement"))
-                    try? frame.navigate(pageType, storedIndex, SuppressNavigationTransitionInfo())
+                    _ = try? frame.navigate(pageType, storedIndex, SuppressNavigationTransitionInfo())
                 }
 
                 // Back on the repeater page (upstream OnNavigatedTo): restore the scroll position, start the back animation on the
@@ -385,7 +385,7 @@ enum ConnectedAnimationSample {
                                 "ForwardConnectedAnimation", element.image("ConnectedElement"))
                             storedIndex = index
                             persistedScrollPosition = ancestor(ScrollViewer.self, of: element)?.verticalOffset ?? 0
-                            try? frame.navigate(samplePageType, index, SuppressNavigationTransitionInfo())
+                            _ = try? frame.navigate(samplePageType, index, SuppressNavigationTransitionInfo())
                         }
                         // Tab 把焦点移进这一组一次；方向键在条目间移动，回车和空格激活焦点所在的条目。
                         let activate = { (sender: Any?) in
@@ -402,18 +402,18 @@ enum ConnectedAnimationSample {
 
                     // 回来时（上游 OnNavigatedTo）：恢复滚动位置，从条目里的图片播放返回动画，焦点回到这个条目。
                     guard args.navigationMode == .back, let index = storedIndex else { return }
-                    try? view.changeView(nil, persistedScrollPosition, nil, true)
+                    _ = try? view.changeView(nil, persistedScrollPosition, nil, true)
                     try? view.updateLayout()
                     let container = (try? repeater.tryGetElement(index)) as? FrameworkElement
                     if let animation = try? ConnectedAnimationService.getForCurrentView().getAnimation("BackConnectedAnimation") {
                         animation.configuration = DirectConnectedAnimationConfiguration()
                         if let target = container.flatMap({ try? $0.findName("ConnectedElement") as? UIElement }) {
-                            try? animation.tryStart(target)
+                            _ = try? animation.tryStart(target)
                         }
                     }
-                    try? container?.focus(.programmatic)
+                    _ = try? container?.focus(.programmatic)
                 }
-                try? frame.navigate(samplePageType, Int32(-1), SuppressNavigationTransitionInfo())
+                _ = try? frame.navigate(samplePageType, Int32(-1), SuppressNavigationTransitionInfo())
             })
     }
 
@@ -433,12 +433,12 @@ enum ConnectedAnimationSample {
         }
         // 上游 GoBackButton_Loaded：落在详情页时焦点在返回按钮上，并把它滚进视口。
         goBackButton.loaded.addHandler { sender, _ in
-            try? (sender as? Button)?.focus(.programmatic)
+            _ = try? (sender as? Button)?.focus(.programmatic)
             try? (sender as? FrameworkElement)?.startBringIntoView()
         }
         // 上游 OnNavigatedTo：连接动画加协调元素。
         let animation = try? ConnectedAnimationService.getForCurrentView().getAnimation("ForwardConnectedAnimation")
-        try? animation?.tryStart(image, ElementList([(try? view.findName("CoordinatedPanel")) as? UIElement]))
+        _ = try? animation?.tryStart(image, ElementList([(try? view.findName("CoordinatedPanel")) as? UIElement]))
     }
 
     /// 上游 DetailedInfoPage.OnNavigatingFrom：离开详情页时，从它的大图准备返回动画。处理器挂在 Frame 上，只从 sender 找当前页。
@@ -448,7 +448,7 @@ enum ConnectedAnimationSample {
                 let view = page.content as? FrameworkElement,
                 let image = try? view.findName("DetailedImage") as? Image
             else { return }
-            try? ConnectedAnimationService.getForCurrentView().prepareToAnimate("BackConnectedAnimation", image)
+            _ = try? ConnectedAnimationService.getForCurrentView().prepareToAnimate("BackConnectedAnimation", image)
         }
     }
 

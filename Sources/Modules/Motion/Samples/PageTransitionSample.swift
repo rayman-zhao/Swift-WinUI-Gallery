@@ -57,9 +57,9 @@ enum PageTransitionSample {
                     // The pages alternate: with one entry in the back stack we are on page 1
                     let page: Int32 = root.backStackDepth.isMultiple(of: 2) ? 2 : 1
                     if let info = transitionInfo() {
-                        try? root.navigate(pageType, page, info)
+                        _ = try? root.navigate(pageType, page, info)
                     } else {
-                        try? root.navigate(pageType, page)
+                        _ = try? root.navigate(pageType, page)
                     }
                 }
                 navigateForwardButton.click.addHandler { _, _ in navigateForward() }   // "Navigate Forward"
@@ -68,7 +68,7 @@ enum PageTransitionSample {
                 }
 
                 // At first, like the upstream page
-                try? root.navigate(pageType, Int32(1))
+                _ = try? root.navigate(pageType, Int32(1))
                 """,
             options: options,
             stretches: true,
@@ -88,15 +88,15 @@ enum PageTransitionSample {
                     // 同上游：按返回栈深度在两个示例页之间交替。
                     let page: Int32 = frame.backStackDepth.isMultiple(of: 2) ? 2 : 1
                     if let info = transitionInfo(for: transitionModes.selectedIndex) {
-                        try? frame.navigate(samplePageType, page, info)
+                        _ = try? frame.navigate(samplePageType, page, info)
                     } else {
-                        try? frame.navigate(samplePageType, page)
+                        _ = try? frame.navigate(samplePageType, page)
                     }
                 }
                 backward.click.addHandler { _, _ in
                     if frame.backStackDepth > 0 { try? frame.goBack() }
                 }
-                try? frame.navigate(samplePageType, Int32(1))
+                _ = try? frame.navigate(samplePageType, Int32(1))
             })
     }
 

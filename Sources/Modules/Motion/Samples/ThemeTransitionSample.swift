@@ -310,11 +310,11 @@ enum ThemeTransitionSample {
 
                 showPopupButton.click.addHandler { _, _ in
                     examplePopup.isOpen = true
-                    try? closePopupButton.focus(.programmatic)
+                    _ = try? closePopupButton.focus(.programmatic)
                 }
                 closePopupButton.click.addHandler { _, _ in
                     examplePopup.isOpen = false
-                    try? showPopupButton.focus(.programmatic)
+                    _ = try? showPopupButton.focus(.programmatic)
                 }
                 """,
             wire: { root in
@@ -323,13 +323,13 @@ enum ThemeTransitionSample {
                 let closePopupButton = try root.findName("ClosePopupButton") as! Button
                 showPopupButton.click.addHandler { _, _ in
                     examplePopup.isOpen = true
-                    try? closePopupButton.focus(.programmatic)
+                    _ = try? closePopupButton.focus(.programmatic)
                 }
                 // 关闭按钮在弹出层里面，它的处理器不能再捕获弹出层（成环）：经外面的按钮找到它。
                 closePopupButton.click.addHandler { _, _ in
                     let popup = try (showPopupButton.parent as? Grid)?.findName("ExamplePopup") as? Popup
                     popup?.isOpen = false
-                    try? showPopupButton.focus(.programmatic)
+                    _ = try? showPopupButton.focus(.programmatic)
                 }
             })
     }
