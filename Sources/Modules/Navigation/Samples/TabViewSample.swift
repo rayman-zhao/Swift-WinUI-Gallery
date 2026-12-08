@@ -369,12 +369,15 @@ enum TabViewSample {
             })
     }
 
+    /// CloseButtonOverlayMode="Always" 是选项栏下拉框的初始项：XamlReader 加载选项栏时处理器还没挂上，标记里的 SelectedIndex
+    /// 不会触发 selectionChanged，初值要写在示例 XAML 上，同上游展示的示例文本。
     private static func closeButtonOverlay() -> ControlExample {
         let options: StackPanel = App.context.requireXaml(withString: overlayOptionsXAML)
         return ControlExample(
             header: tr("The close button can be persistent or only visible on hover"),
             xaml: tabItemsXAML(
-                tabView: "MinHeight=\"475\" Margin=\"-12\" IsAddTabButtonVisible=\"False\" SelectedIndex=\"0\"", isClosable: "True",
+                tabView: "MinHeight=\"475\" Margin=\"-12\" IsAddTabButtonVisible=\"False\" SelectedIndex=\"0\" CloseButtonOverlayMode=\"Always\"",
+                isClosable: "True",
                 tabs: [("Home", "Home"), ("Tab 2 Has Longer Text", "MusicInfo"), ("Third Tab", "Placeholder")]),
             swift: """
                 let root = try XamlReader.load(xaml) as! TabView

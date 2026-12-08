@@ -4,6 +4,8 @@ import WinUI
 
 /// CalendarView 的示例，对应上游 Samples/CalendarView/CalendarViewPage.xaml：选项栏同上游，
 /// 是两个开关加三个下拉框；下拉项是字符串，取值一律走 selectedIndex。
+/// Language 和 CalendarIdentifier 是语言、日历两个下拉框的初始项：下拉框在 wire 挂处理器之前就选好了，selectionChanged
+/// 不会因初值触发，初值写在示例 XAML 上；上游靠 x:Bind 在加载时送到控件上。
 enum CalendarViewSample {
     // 同上游 Helpers/Language/LanguageList.cs 的顺序与拼写。
     private static let languages: [(name: String, code: String)] = [
@@ -64,7 +66,9 @@ enum CalendarViewSample {
                         VerticalAlignment="Top"
                         SelectionMode="Single"
                         IsGroupLabelVisible="True"
-                        IsOutOfScopeEnabled="True"/>
+                        IsOutOfScopeEnabled="True"
+                        Language="en"
+                        CalendarIdentifier="GregorianCalendar"/>
                     """,
                 swift: #"""
                     let calendar = try XamlReader.load(xaml) as! CalendarView

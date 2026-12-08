@@ -354,6 +354,8 @@ enum XamlCompInteropSample {
             })
     }
 
+    /// PopupTarget 的 FontSize="12" 是字号滑块的初始值（滑块没写 Value，取 Minimum）：选项栏经 XamlReader 加载时处理器还没挂上，
+    /// valueChanged 不会因初值触发，初值写在示例 XAML 上；上游靠 x:Bind 在加载时送到控件上。
     private static func actualOffset() -> ControlExample {
         let options: StackPanel = App.context.requireXaml(
             withString: """
@@ -375,6 +377,7 @@ enum XamlCompInteropSample {
                         <TextBlock
                             Name="PopupTarget"
                             Width="300"
+                            FontSize="12"
                             Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
                             TextWrapping="WrapWholeWords"/>
 
