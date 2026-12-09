@@ -1,6 +1,40 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "Adding items to a custom group" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adding items to a custom group"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "向自定义分组添加项"
+          }
+        }
+      }
+    },
+    "Adding tasks to the jump list" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adding tasks to the jump list"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "向跳转列表添加任务"
+          }
+        }
+      }
+    },
     "AppNotification.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -103,6 +137,40 @@
         }
       }
     },
+    "Basic notification" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basic notification"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基本通知"
+          }
+        }
+      }
+    },
+    "Informational notification with logo and custom audio" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Informational notification with logo and custom audio"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带徽标和自定义音频的信息通知"
+          }
+        }
+      }
+    },
     "JumpList.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -150,6 +218,91 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "JumpList"
+          }
+        }
+      }
+    },
+    "Notification with AppNotification controls" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notification with AppNotification controls"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带 AppNotification 控件的通知"
+          }
+        }
+      }
+    },
+    "Notification with ProgressBar" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notification with ProgressBar"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带进度条的通知"
+          }
+        }
+      }
+    },
+    "Setting badge notifications with count" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setting badge notifications with count"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用数字设置徽章通知"
+          }
+        }
+      }
+    },
+    "Setting badge notifications with Glyph" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setting badge notifications with Glyph"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用字形设置徽章通知"
+          }
+        }
+      }
+    },
+    "Visual notification with hero image and attribution" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visual notification with hero image and attribution"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带主图和归属信息的可视化通知"
           }
         }
       }

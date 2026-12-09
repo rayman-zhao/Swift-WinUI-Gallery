@@ -1,11 +1,19 @@
 import CppWinRT
 import Foundation
 import RsUI
+import WinSDK
 import WinUI
 import WindowsFoundation
 
 // 各内容模块共用的示例辅助：上游里它们是 ControlPages 命名空间下的公共代码（CustomDataObject、列表填充等）。
 // 挂在控件自身上的事件处理器从 sender 取这个控件、不捕获它：捕获会造成引用环，页面重建后旧页整棵树留在内存里。
+
+/// 进程是否有包标识（以 MSIX 安装后运行才有），同上游的 NativeMethods.IsAppPackaged：
+/// 徽章通知和 JumpList 只在打包模式下可用，未打包时调用会失败。
+public var isPackaged: Bool {
+    var length: UInt32 = 0
+    return GetCurrentPackageFullName(&length, nil) != APPMODEL_ERROR_NO_PACKAGE
+}
 
 /// 列表示例的只读条目源，直接交给 ItemsSource。ItemsSource 认 IBindableIterable，Swift 类可以自己实现这个接口；
 /// XAML 建立时枚举一次并缓存条目，取回（ItemClick、ContainerContentChanging 的 Item 等）仍是传入的 Swift 对象。
@@ -44,10 +52,25 @@ public func sampleImage(_ name: String, type: String = "jpg") -> BitmapImage {
     return source
 }
 
+/// 示例图片交给通知平台解析的地址，文件同 sampleImage。通知平台只认 ms-appx、ms-appdata 和 http：
+/// 打包后资源包在包根（exe 目录）下，按 ms-appx 寻址；未打包时没有 ms-appx，用文件地址。
+public func sampleImageURI(_ name: String, type: String = "jpg") -> Uri {
+    let file = URL(fileURLWithPath: App.context.resourceBundle.path(forResource: name, ofType: type)!)
+    let packageRoot = URL(fileURLWithPath: Bundle.main.bundlePath).path
+    guard isPackaged, file.path.hasPrefix(packageRoot) else { return Uri(file.absoluteString) }
+    let relative = file.path.dropFirst(packageRoot.count).trimmingCharacters(in: CharacterSet(charactersIn: "/\\"))
+    return Uri("ms-appx:///" + relative)
+}
+
 /// NumberBox 的值转成整数，对应上游的 (int) 强转：输入框清空时 NumberBox 报告 NaN，C# 的强转不抛异常，
 /// Swift 的 Int32(_:) 会陷阱，这里按 0 处理。
 public func int32(_ value: Double) -> Int32 {
     value.isFinite && abs(value) < Double(Int32.max) ? Int32(value) : 0
+}
+
+/// 同上，对应上游的 (uint) 强转：负数与超出范围的值也按 0 处理。
+public func uint32(_ value: Double) -> UInt32 {
+    value.isFinite && value >= 0 && value < Double(UInt32.max) ? UInt32(value) : 0
 }
 
 // 列表示例的 DataTemplate 不带绑定：XamlReader 没有 x:Bind，带属性路径的 {Binding} 在当前投影下也不能用

@@ -2,6 +2,10 @@ import ControlsModule
 import RsUI
 import WinUI
 
+func tr(_ keyAndValue: String) -> String {
+    App.context.tr(keyAndValue, table: "ShellModule")
+}
+
 public final class ShellModule: @MainActor Module {
     public let id = "shell"
 
@@ -29,8 +33,9 @@ public final class ShellModule: @MainActor Module {
                         ),
                         (title: "Toast notifications", url: "https://learn.microsoft.com/windows/apps/develop/notifications/app-notifications/"),
                     ],
+                    sampleSource: "Samples/AppNotificationSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: AppNotificationSample.examples,
                 ),
                 ControlItem(
                     id: "BadgeNotificationManager",
@@ -52,8 +57,9 @@ public final class ShellModule: @MainActor Module {
                             url: "https://learn.microsoft.com/windows/apps/develop/notifications/badges#set-a-badge-in-a-windows-app-sdk-app"
                         ),
                     ],
+                    sampleSource: "Samples/BadgeNotificationManagerSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: BadgeNotificationManagerSample.examples,
                 ),
                 ControlItem(
                     id: "JumpList",
@@ -65,8 +71,9 @@ public final class ShellModule: @MainActor Module {
                         (title: "JumpListItem - API", url: "https://learn.microsoft.com/uwp/api/windows.ui.startscreen.jumplistitem"),
                         (title: "Jump lists", url: "https://learn.microsoft.com/windows/apps/develop/windows-integration/jump-list"),
                     ],
+                    sampleSource: "Samples/JumpListSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: JumpListSample.examples,
                 ),
             ],
             to: .shell, table: "ShellModule")
