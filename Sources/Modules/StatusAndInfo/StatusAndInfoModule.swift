@@ -2,6 +2,10 @@ import ControlsModule
 import RsUI
 import WinUI
 
+func tr(_ keyAndValue: String) -> String {
+    App.context.tr(keyAndValue, table: "StatusAndInfoModule")
+}
+
 public final class StatusAndInfoModule: @MainActor Module {
     public let id = "statusandinfo"
 
@@ -18,7 +22,8 @@ public final class StatusAndInfoModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/info-badge"),
                     ],
                     sourcePath: "/InfoBadge",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/InfoBadgeSample.swift",
+                    examples: InfoBadgeSample.examples,
                 ),
                 ControlItem(
                     id: "InfoBar",
@@ -30,7 +35,8 @@ public final class StatusAndInfoModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/infobar"),
                     ],
                     sourcePath: "/InfoBar",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/InfoBarSample.swift",
+                    examples: InfoBarSample.examples,
                 ),
                 ControlItem(
                     id: "ProgressBar",
@@ -52,7 +58,8 @@ public final class StatusAndInfoModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/progress-controls"),
                     ],
                     sourcePath: "/ProgressBar",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ProgressBarSample.swift",
+                    examples: ProgressBarSample.examples,
                 ),
                 ControlItem(
                     id: "ProgressRing",
@@ -67,7 +74,8 @@ public final class StatusAndInfoModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/progress-controls"),
                     ],
                     sourcePath: "/ProgressRing",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ProgressRingSample.swift",
+                    examples: ProgressRingSample.examples,
                 ),
                 ControlItem(
                     id: "ToolTip",
@@ -86,7 +94,8 @@ public final class StatusAndInfoModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/tooltips"),
                     ],
                     sourcePath: "/CommonStyles/ToolTip_themeresources.xaml",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ToolTipSample.swift",
+                    examples: ToolTipSample.examples,
                 ),
             ],
             to: .statusAndInfo, table: "StatusAndInfoModule")

@@ -1,6 +1,227 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "A closable InfoBar with a long or short message and various buttons" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A closable InfoBar with a long or short message and various buttons"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可关闭的 InfoBar，带长消息或短消息以及各种按钮"
+          }
+        }
+      }
+    },
+    "A closable InfoBar with options to change its Severity." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A closable InfoBar with options to change its Severity."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可关闭的 InfoBar，带有用于更改其严重级别的选项。"
+          }
+        }
+      }
+    },
+    "A closable InfoBar with options to display the close button and icon" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A closable InfoBar with options to display the close button and icon"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可关闭的 InfoBar，带有用于显示关闭按钮和图标的选项"
+          }
+        }
+      }
+    },
+    "A determinate progress bar." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A determinate progress bar."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "确定的进度条。"
+          }
+        }
+      }
+    },
+    "A determinate progress ring." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A determinate progress ring."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "确定的进度环。"
+          }
+        }
+      }
+    },
+    "A button with a simple ToolTip." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A button with a simple ToolTip."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带简单 ToolTip 的按钮。"
+          }
+        }
+      }
+    },
+    "A TextBlock with an offset ToolTip." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A TextBlock with an offset ToolTip."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带偏移 ToolTip 的 TextBlock。"
+          }
+        }
+      }
+    },
+    "An Image with a ToolTip using PlacementRect." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An Image with a ToolTip using PlacementRect."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带使用 PlacementRect 的 ToolTip 的 Image。"
+          }
+        }
+      }
+    },
+    "An indeterminate progress bar." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An indeterminate progress bar."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不确定的进度条。"
+          }
+        }
+      }
+    },
+    "An indeterminate progress ring." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An indeterminate progress ring."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不确定的进度环。"
+          }
+        }
+      }
+    },
+    "Different InfoBadge Styles" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Different InfoBadge Styles"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不同的 InfoBadge 样式"
+          }
+        }
+      }
+    },
+    "InfoBadge embedded in NavigationView" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "InfoBadge embedded in NavigationView"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "嵌入 NavigationView 的 InfoBadge"
+          }
+        }
+      }
+    },
+    "InfoBadge with Dynamic Value" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "InfoBadge with Dynamic Value"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带动态值的 InfoBadge"
+          }
+        }
+      }
+    },
     "InfoBadge.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -99,6 +320,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "InfoBar"
+          }
+        }
+      }
+    },
+    "Placing an InfoBadge Inside Another Control" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Placing an InfoBadge Inside Another Control"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将 InfoBadge 放在另一个控件内"
           }
         }
       }
