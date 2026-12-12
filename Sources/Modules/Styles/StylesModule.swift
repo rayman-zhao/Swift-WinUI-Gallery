@@ -2,6 +2,10 @@ import ControlsModule
 import RsUI
 import WinUI
 
+func tr(_ keyAndValue: String) -> String {
+    App.context.tr(keyAndValue, table: "StylesModule")
+}
+
 public final class StylesModule: @MainActor Module {
     public let id = "styles"
 
@@ -20,8 +24,9 @@ public final class StylesModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/design/style/acrylic"),
                     ],
                     sourcePath: "/Materials/Acrylic",
+                    sampleSource: "Samples/AcrylicSample.swift",
                     isUpdated: true,
-                    examples: { _ in [] },
+                    examples: AcrylicSample.examples,
                 ),
                 ControlItem(
                     id: "AnimatedIcon",
@@ -41,7 +46,8 @@ public final class StylesModule: @MainActor Module {
                         ),
                     ],
                     sourcePath: "/AnimatedIcon",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/AnimatedIconSample.swift",
+                    examples: AnimatedIconSample.examples,
                 ),
                 ControlItem(
                     id: "CompactSizing",
@@ -49,8 +55,9 @@ public final class StylesModule: @MainActor Module {
                     docs: [
                         (title: "Compact sizing", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/compact-sizing")
                     ],
+                    sampleSource: "Samples/CompactSizingSample.swift",
                     isUpdated: true,
-                    examples: { _ in [] },
+                    examples: CompactSizingSample.examples,
                 ),
                 ControlItem(
                     id: "IconElement",
@@ -67,7 +74,8 @@ public final class StylesModule: @MainActor Module {
                         (title: "Icon Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/icons"),
                     ],
                     sourcePath: "/ImageIcon",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/IconElementSample.swift",
+                    examples: IconElementSample.examples,
                 ),
                 ControlItem(
                     id: "Line",
@@ -78,7 +86,8 @@ public final class StylesModule: @MainActor Module {
                         (title: "Lines - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/shapes"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/LineSample.swift",
+                    examples: LineSample.examples,
                 ),
                 ControlItem(
                     id: "Shape",
@@ -89,7 +98,8 @@ public final class StylesModule: @MainActor Module {
                         (title: "Shapes - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes"),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/shapes"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ShapeSample.swift",
+                    examples: ShapeSample.examples,
                 ),
                 ControlItem(
                     id: "RadialGradientBrush",
@@ -104,7 +114,8 @@ public final class StylesModule: @MainActor Module {
                         ),
                         (title: "XAML brushes", url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/brushes"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/RadialGradientBrushSample.swift",
+                    examples: RadialGradientBrushSample.examples,
                 ),
                 ControlItem(
                     id: "SystemBackdrops",
@@ -137,7 +148,8 @@ public final class StylesModule: @MainActor Module {
                         (title: "System backdrops", url: "https://learn.microsoft.com/windows/apps/develop/ui/system-backdrops"),
                     ],
                     sourcePath: "/Materials",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/SystemBackdropsSample.swift",
+                    examples: SystemBackdropsSample.examples,
                 ),
                 ControlItem(
                     id: "SystemBackdropElement",
@@ -162,8 +174,9 @@ public final class StylesModule: @MainActor Module {
                             url: "https://learn.microsoft.com/windows/apps/develop/ui/system-backdrops#apply-a-system-backdrop-to-any-xaml-element"
                         ),
                     ],
+                    sampleSource: "Samples/SystemBackdropElementSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: SystemBackdropElementSample.examples,
                 ),
                 ControlItem(
                     id: "ThemeShadow",
@@ -177,8 +190,9 @@ public final class StylesModule: @MainActor Module {
                             url: "https://learn.microsoft.com/en-us/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.themeshadow"
                         ),
                     ],
+                    sampleSource: "Samples/ThemeShadowSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: ThemeShadowSample.examples,
                 ),
             ],
             to: .styles, table: "StylesModule")
