@@ -28,6 +28,12 @@ let contentModules = [
     "Styles", "System", "Text", "Windowing",
 ]
 
+// 个别模块额外依赖的包。
+let contentModulePackages: [String: [Target.Dependency]] = [
+    // ContentIsland 示例用 Win2D 载入头盔模型的贴图。
+    "System": [.product(name: "Win2D", package: "swift-win2d")],
+]
+
 let contentTargets: [Target] = contentModules.map { name in
     .target(
         name: "\(name)Module",
@@ -35,7 +41,7 @@ let contentTargets: [Target] = contentModules.map { name in
             .product(name: "RsUI", package: "RsUI"),
             .product(name: "WinUI", package: "swift-winui"),
             .target(name: "ControlsModule"),
-        ],
+        ] + (contentModulePackages[name] ?? []),
         path: "Sources/Modules/\(name)",
         swiftSettings: GUISwiftSettings
     )
@@ -49,6 +55,7 @@ let package = Package(
         .package(url: "https://github.com/rayman-zhao/RsUI", branch: "main"),
         // 入口文件直接 import WinUI
         .package(url: "https://github.com/rayman-zhao/swift-winui", branch: "main"),
+        .package(url: "https://github.com/rayman-zhao/swift-win2d", branch: "main"),
     ],
     targets: [
         .target(

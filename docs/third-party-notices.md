@@ -6,11 +6,13 @@ Swift WinUI Gallery is released under the MIT License (see [LICENSE](../LICENSE)
 |---|---|---|
 | [RsUI](https://github.com/rayman-zhao/RsUI) | Copyright (c) 2026 rayman-zhao | MIT |
 | [swift-winui](https://github.com/rayman-zhao/swift-winui), a fork of The Browser Company's [Swift/WinRT](https://github.com/thebrowsercompany/swift-winrt) projection | Copyright (c) 2024, The Browser Company | BSD 3-Clause |
-| [WinUI Gallery](https://github.com/microsoft/WinUI-Gallery) — control tile images, home page artwork, app icon and sample text | Copyright (c) Microsoft Corporation. All rights reserved. | MIT |
+| [swift-win2d](https://github.com/rayman-zhao/swift-win2d) | Copyright (c) 2026 rayman-zhao | MIT |
+| [Win2D](https://github.com/microsoft/Win2D) — `Microsoft.Graphics.Canvas.dll` from its `Microsoft.Graphics.Win2D` 1.4.0 package, shipped for the ContentIsland sample | Copyright (c) Microsoft Corporation. All rights reserved. | MIT |
+| [WinUI Gallery](https://github.com/microsoft/WinUI-Gallery) — control tile images, home page artwork, app icon, sample text, images, videos and the damaged helmet model | Copyright (c) Microsoft Corporation. All rights reserved. | MIT |
 
 ## MIT License
 
-Applies to RsUI (Copyright (c) 2026 rayman-zhao) and to the WinUI Gallery material (Copyright (c) Microsoft Corporation. All rights reserved.).
+Applies to RsUI and swift-win2d (Copyright (c) 2026 rayman-zhao), to Win2D and to the WinUI Gallery material (both Copyright (c) Microsoft Corporation. All rights reserved.).
 
 ```text
 Permission is hereby granted, free of charge, to any person obtaining a copy

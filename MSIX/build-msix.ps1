@@ -284,6 +284,20 @@ Copy-Item -Path $WinAppSDKBundleDir -Destination (Join-Path $PackageRoot $WinApp
 Write-Host "  [OK] Copied Windows App SDK bundle" -ForegroundColor Green
 Write-Host ""
 
+# Win2D 的实现 DLL 也不由 exe 导入：swift-win2d 在第一次激活 Microsoft.Graphics.Canvas 的类时从它的资源包里
+# 按架构加载。包里少了这个 bundle，ContentIsland 示例一按 Load model 就 preconditionFailure
+$Win2DBundleName = "swift-win2d_Win2D.bundle"
+$Win2DBundleDir = Join-Path $BuildDir $Win2DBundleName
+if (-not (Test-Path (Join-Path $Win2DBundleDir "x64\Microsoft.Graphics.Canvas.dll"))) {
+    Write-Host "  [ERROR] Win2D bundle not found" -ForegroundColor Red
+    Write-Host "         Path: $Win2DBundleDir" -ForegroundColor Gray
+    exit 1
+}
+
+Copy-Item -Path $Win2DBundleDir -Destination (Join-Path $PackageRoot $Win2DBundleName) -Recurse -Force
+Write-Host "  [OK] Copied Win2D bundle" -ForegroundColor Green
+Write-Host ""
+
 # ====================================================================================
 # STEP 8: Copy Swift Runtime DLLs
 # ====================================================================================
@@ -360,6 +374,7 @@ Write-Host "  Package Contents:" -ForegroundColor Cyan
 Write-Host "    - $BuildOutputName.exe: $([math]::Round($exeSize/1MB, 2)) MB" -ForegroundColor White
 Write-Host "    - SPM Bundle: $($resourceFiles.Count) files ($([math]::Round($resourceSize/1KB, 2)) KB)" -ForegroundColor White
 Write-Host "    - Windows App SDK Bundle: x64\Microsoft.WindowsAppRuntime.Bootstrap.dll" -ForegroundColor White
+    Write-Host "    - Win2D Bundle: x64\Microsoft.Graphics.Canvas.dll" -ForegroundColor White
 Write-Host "    - Swift Runtime DLLs: $($allSwiftDlls.Count) files ($([math]::Round($totalSwiftDllSize/1MB, 2)) MB)" -ForegroundColor White
 Write-Host ""
 Write-Host "  Total: $($allFiles.Count) files" -ForegroundColor White

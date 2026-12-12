@@ -2,6 +2,10 @@ import ControlsModule
 import RsUI
 import WinUI
 
+func tr(_ keyAndValue: String) -> String {
+    App.context.tr(keyAndValue, table: "SystemModule")
+}
+
 public final class SystemModule: @MainActor Module {
     public let id = "system"
 
@@ -20,7 +24,8 @@ public final class SystemModule: @MainActor Module {
                         ),
                         (title: "Copy and paste - Guide", url: "https://learn.microsoft.com/windows/apps/develop/communication/copy-and-paste"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ClipboardSample.swift",
+                    examples: ClipboardSample.examples,
                 ),
                 ControlItem(
                     id: "ContentIsland",
@@ -30,8 +35,9 @@ public final class SystemModule: @MainActor Module {
                         (title: "ContentIsland - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.content.contentisland"),
                         (title: "Content islands", url: "https://learn.microsoft.com/windows/apps/develop/composition/content-island"),
                     ],
+                    sampleSource: "Samples/ContentIslandSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: ContentIslandSample.examples,
                 ),
                 ControlItem(
                     id: "StoragePickers",
@@ -54,8 +60,9 @@ public final class SystemModule: @MainActor Module {
                         (title: "Open files and folders with pickers", url: "https://learn.microsoft.com/windows/apps/develop/files/using-file-folder-pickers"),
                         (title: "Save a file with a picker", url: "https://learn.microsoft.com/windows/apps/develop/files/pickers-save-file"),
                     ],
+                    sampleSource: "Samples/StoragePickersSample.swift",
                     isUpdated: true,
-                    examples: { _ in [] },
+                    examples: StoragePickersSample.examples,
                 ),
             ],
             to: .system, table: "SystemModule")
