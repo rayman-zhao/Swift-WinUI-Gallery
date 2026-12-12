@@ -224,9 +224,7 @@ Write-Host ""
 Write-Host "[STEP 5/12] Copying runtime files" -ForegroundColor Yellow
 Write-Host "============================================" -ForegroundColor Gray
 
-# 外置清单：Release 构建的每显示器 DPI 感知全靠它（Debug 构建由投影初始化时的代码设置）。
-# WebView2 加载器 DLL：WinUI 的 WebView2 控件用到时按文件名加载，exe 不导入它们，
-# 构建产物也不带，只能在这里随包显式带上
+# 外置清单：Release 构建的每显示器 DPI 感知全靠它（Debug 构建由投影初始化时的代码设置）
 $runtimeDir = Join-Path $PSScriptRoot "runtimes"
 if (-not (Test-Path $runtimeDir)) {
     Write-Host "  [ERROR] Runtime files directory not found" -ForegroundColor Red
@@ -239,6 +237,18 @@ Copy-Item -Path "$runtimeDir\*" -Destination $PackageRoot -Recurse -Force
 $runtimeFiles = Get-ChildItem -Path $runtimeDir -Recurse -File
 Write-Host "  [OK] Copied runtime files directory" -ForegroundColor Green
 Write-Host "       Files: $($runtimeFiles.Count)" -ForegroundColor Gray
+
+# WebView2 的两个 DLL 不由 exe 导入：WinUI 的 WebView2 控件用到时按文件名从包根加载 Microsoft.Web.WebView2.Core.dll，
+# 不去 bundle 里找。它们随 swift-webview2 的资源包按架构分发，这里只取 x64 这一份放到包根
+$WebView2Dir = Join-Path $BuildDir "swift-webview2_WebView2Core.bundle\x64"
+foreach ($dll in "WebView2Loader.dll", "Microsoft.Web.WebView2.Core.dll") {
+    if (-not (Test-RequiredFile (Join-Path $WebView2Dir $dll) $dll "Run: swift build -c $BuildConfig")) {
+        exit 1
+    }
+
+    Copy-Item (Join-Path $WebView2Dir $dll) $PackageRoot -Force
+}
+Write-Host "  [OK] Copied WebView2 DLLs" -ForegroundColor Green
 Write-Host ""
 
 # ====================================================================================
@@ -374,7 +384,8 @@ Write-Host "  Package Contents:" -ForegroundColor Cyan
 Write-Host "    - $BuildOutputName.exe: $([math]::Round($exeSize/1MB, 2)) MB" -ForegroundColor White
 Write-Host "    - SPM Bundle: $($resourceFiles.Count) files ($([math]::Round($resourceSize/1KB, 2)) KB)" -ForegroundColor White
 Write-Host "    - Windows App SDK Bundle: x64\Microsoft.WindowsAppRuntime.Bootstrap.dll" -ForegroundColor White
-    Write-Host "    - Win2D Bundle: x64\Microsoft.Graphics.Canvas.dll" -ForegroundColor White
+Write-Host "    - Win2D Bundle: x64\Microsoft.Graphics.Canvas.dll" -ForegroundColor White
+Write-Host "    - WebView2 DLLs: WebView2Loader.dll, Microsoft.Web.WebView2.Core.dll" -ForegroundColor White
 Write-Host "    - Swift Runtime DLLs: $($allSwiftDlls.Count) files ($([math]::Round($totalSwiftDllSize/1MB, 2)) MB)" -ForegroundColor White
 Write-Host ""
 Write-Host "  Total: $($allFiles.Count) files" -ForegroundColor White

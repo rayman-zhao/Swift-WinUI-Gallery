@@ -8,11 +8,13 @@ enum WebView2Sample {
     static func examples(_ context: WindowContext) -> [ControlExample] {
         let header = tr("A simple WebView2")
         let appFolder = Bundle.main.executableURL?.deletingLastPathComponent()
+        let dllsFolder = appFolder?.appendingPathComponent("swift-webview2_WebView2Core.bundle/x64")
 
-        // 控件按文件名从 exe 所在目录加载 WebView2Loader.dll，SwiftPM 的构建产物里没有它（仓库的 MSIX/runtimes 有，打包时随包带上）。
+        // 控件按文件名从 exe 所在目录加载 Microsoft.Web.WebView2.Core.dll，而 SwiftPM 把它和 WebView2Loader.dll 放在
+        // exe 旁边的 swift-webview2_WebView2Core.bundle 里，控件不去那儿找；打包脚本把两个文件都取到包根。
         // 缺了它控件是一片空白、离开页面时还会崩溃，所以先查文件，缺了就不建控件，换成一条说明。
-        let hasLoader = appFolder.map { FileManager.default.fileExists(atPath: $0.appendingPathComponent("WebView2Loader.dll").path) } ?? false
-        guard hasLoader else {
+        let hasCoreDll = appFolder.map { FileManager.default.fileExists(atPath: $0.appendingPathComponent("Microsoft.Web.WebView2.Core.dll").path) } ?? false
+        guard hasCoreDll else {
             return [
                 ControlExample(
                     header: header,
@@ -30,8 +32,9 @@ enum WebView2Sample {
                         let folder = (appFolder?.path ?? "").replacingOccurrences(of: "/", with: "\\")
                         bar.message = String(
                             format: tr(
-                                "The WebView2 control loads WebView2Loader.dll from the app's folder, and this build doesn't have it. Copy it from the repository's MSIX/runtimes folder into %@, then restart the app. The Store package ships with it."
+                                "The WebView2 control loads Microsoft.Web.WebView2.Core.dll from the app's folder, and this build doesn't have it. Copy both WebView2 DLLs from %@ into %@, then restart the app. The Store package ships with them."
                             ),
+                            (dllsFolder?.path ?? "").replacingOccurrences(of: "/", with: "\\"),
                             folder)
                     })
             ]

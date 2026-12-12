@@ -596,19 +596,19 @@
         }
       }
     },
-    "The WebView2 control loads WebView2Loader.dll from the app's folder, and this build doesn't have it. Copy it from the repository's MSIX/runtimes folder into %@, then restart the app. The Store package ships with it." : {
+    "The WebView2 control loads Microsoft.Web.WebView2.Core.dll from the app's folder, and this build doesn't have it. Copy both WebView2 DLLs from %@ into %@, then restart the app. The Store package ships with them." : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The WebView2 control loads WebView2Loader.dll from the app's folder, and this build doesn't have it. Copy it from the repository's MSIX/runtimes folder into %@, then restart the app. The Store package ships with it."
+            "value" : "The WebView2 control loads Microsoft.Web.WebView2.Core.dll from the app's folder, and this build doesn't have it. Copy both WebView2 DLLs from %@ into %@, then restart the app. The Store package ships with them."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "WebView2 控件从应用所在的文件夹加载 WebView2Loader.dll，此构建里没有这个文件。请从仓库的 MSIX/runtimes 文件夹把它复制到 %@，然后重启应用。商店包里带有这个文件。"
+            "value" : "WebView2 控件从应用所在的文件夹加载 Microsoft.Web.WebView2.Core.dll，此构建里没有这个文件。请把 %@ 里的两个 WebView2 DLL 都复制到 %@，然后重启应用。商店包里带有这两个文件。"
           }
         }
       }
