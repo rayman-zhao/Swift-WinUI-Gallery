@@ -184,7 +184,7 @@ enum RichEditBoxSample {
                     Task {
                         // Show picker
                         guard let result = try? await picker.pickSaveFileAsync().get(),
-                              // The picker does not create the file when the gallery runs unpackaged: it is created here
+                              // The pick result is a path only: no file exists after the pick, packaged or not, so it is created here
                               let folder = try? await StorageFolder.getFolderFromPathAsync(result.path.deletingLastPathComponent).get(),
                               let file = try? await folder.createFileAsync(result.path.lastPathComponent, .replaceExisting).get() else { return }
                         // Prevent updates to the remote version of the file until complete
@@ -297,7 +297,7 @@ enum RichEditBoxSample {
                     Task {
                         // Show picker
                         guard let result = try? await picker.pickSaveFileAsync().get(),
-                            // The picker does not create the file when the gallery runs unpackaged: it is created here
+                            // The pick result is a path only: no file exists after the pick, packaged or not, so it is created here
                             let folder = try? await StorageFolder.getFolderFromPathAsync(result.path.deletingLastPathComponent).get(),
                             let file = try? await folder.createFileAsync(result.path.lastPathComponent, .replaceExisting).get()
                         else { return }

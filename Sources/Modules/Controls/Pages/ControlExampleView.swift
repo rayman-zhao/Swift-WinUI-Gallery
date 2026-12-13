@@ -79,18 +79,27 @@ private let xaml = """
                            AutomationProperties.HeadingLevel="Level3" TextWrapping="Wrap"/>
             </StackPanel>
             <Grid Grid.Row="1" RowDefinitions="*,Auto">
-                <Grid Name="ExampleContainer" CornerRadius="8,8,0,0" RowDefinitions="*,Auto" ColumnDefinitions="*,Auto,Auto"
+                <Grid Name="ExampleContainer" CornerRadius="8,8,0,0"
                       Background="{ThemeResource SolidBackgroundFillColorBaseBrush}"
                       BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" BorderThickness="1">
+                    <Grid.RowDefinitions>
+                        <RowDefinition/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition Width="Auto" MaxWidth="320"/>
+                        <ColumnDefinition Width="Auto" MaxWidth="320"/>
+                    </Grid.ColumnDefinitions>
                     <ContentPresenter Name="ExamplePresenter" Padding="12" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"
                                       HorizontalContentAlignment="Left" CornerRadius="8,8,0,0"/>
-                    <StackPanel Name="OutputPanel" Grid.Column="1" Margin="0,12,12,12" Padding="16" MaxWidth="320"
+                    <StackPanel Name="OutputPanel" Grid.Column="1" Margin="0,12,12,12" Padding="16" HorizontalAlignment="Right"
                                 VerticalAlignment="Stretch" CornerRadius="8"
                                 Background="{ThemeResource SolidBackgroundFillColorBaseBrush}">
                         <TextBlock Text="{x:Tr Output:}"/>
                         <ContentPresenter Name="OutputPresenter"/>
                     </StackPanel>
-                    <ContentPresenter Name="OptionsPresenter" Grid.Column="2" MaxWidth="320" Padding="16"
+                    <ContentPresenter Name="OptionsPresenter" Grid.Column="2" Padding="16"
                                       HorizontalAlignment="Stretch" VerticalAlignment="Stretch"
                                       Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
                                       BorderBrush="{ThemeResource DividerStrokeColorDefaultBrush}" BorderThickness="1,0,0,0"

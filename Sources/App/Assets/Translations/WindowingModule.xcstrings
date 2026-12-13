@@ -1,6 +1,74 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "AppWindow Presenters" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppWindow Presenters"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppWindow 的呈现器"
+          }
+        }
+      }
+    },
+    "AppWindow with CompactOverlayPresenter" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppWindow with CompactOverlayPresenter"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 CompactOverlayPresenter 的 AppWindow"
+          }
+        }
+      }
+    },
+    "AppWindow with FullScreenPresenter" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppWindow with FullScreenPresenter"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 FullScreenPresenter 的 AppWindow"
+          }
+        }
+      }
+    },
+    "AppWindow with OverlapedPresenter" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppWindow with OverlapedPresenter"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 OverlapedPresenter 的 AppWindow"
+          }
+        }
+      }
+    },
     "AppWindow.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -52,6 +120,40 @@
         }
       }
     },
+    "AppWindowTitleBar color customization" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppWindowTitleBar color customization"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppWindowTitleBar 颜色自定义"
+          }
+        }
+      }
+    },
+    "AppWindowTitleBar preferred theme and height options" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppWindowTitleBar preferred theme and height options"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppWindowTitleBar 的首选主题和高度选项"
+          }
+        }
+      }
+    },
     "AppWindowTitleBar.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -99,6 +201,176 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "AppWindowTitleBar"
+          }
+        }
+      }
+    },
+    "Centering AppWindow on the screen using the available display area" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Centering AppWindow on the screen using the available display area"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "利用可用的显示区域将 AppWindow 置于屏幕中央"
+          }
+        }
+      }
+    },
+    "Create a top-level Window" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create a top-level Window"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "创建顶级 Window"
+          }
+        }
+      }
+    },
+    "Creating and customizing an AppWindow from a Window instance" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creating and customizing an AppWindow from a Window instance"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从 Window 实例创建并自定义 AppWindow"
+          }
+        }
+      }
+    },
+    "End to end TitleBar sample" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "End to end TitleBar sample"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TitleBar 端到端示例"
+          }
+        }
+      }
+    },
+    "Extending content into the AppWindowTitleBar area" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Extending content into the AppWindowTitleBar area"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将内容扩展到 AppWindowTitleBar 区域"
+          }
+        }
+      }
+    },
+    "General usage of AppWindow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "General usage of AppWindow"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppWindow 的一般用法"
+          }
+        }
+      }
+    },
+    "Modal window with OverlappedPresenter using AppWindow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modal window with OverlappedPresenter using AppWindow"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 AppWindow 和 OverlappedPresenter 的模态窗口"
+          }
+        }
+      }
+    },
+    "Setting the minimum and maximum width / height on an AppWindow using OverlappedPresenter" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setting the minimum and maximum width / height on an AppWindow using OverlappedPresenter"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 OverlappedPresenter 设置 AppWindow 的最小和最大宽度 / 高度"
+          }
+        }
+      }
+    },
+    "TitleBar configuration" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TitleBar configuration"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TitleBar 配置"
+          }
+        }
+      }
+    },
+    "TitleBar drag regions" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TitleBar drag regions"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TitleBar 拖动区域"
           }
         }
       }
