@@ -1,6 +1,7 @@
 import CppWinRT
 import Foundation
 import RsUI
+import UWP
 import WinSDK
 import WinUI
 import WindowsFoundation
@@ -110,6 +111,11 @@ public func boxedString(_ value: Any?) -> String? {
 /// 从 Any? 里取出 WinRT 装箱的 Int32（集合与事件参数里的整数元素）。
 public func boxedInt32(_ value: Any?) -> Int32? {
     (value as? Int32) ?? (value as? WindowsFoundation.IInspectable)?.boxedInt32
+}
+
+/// 从 Any? 里取出 WinRT 装箱的 Color（资源字典里的颜色资源）。
+public func boxedColor(_ value: Any?) -> UWP.Color? {
+    (value as? UWP.Color) ?? (value as? WindowsFoundation.IInspectable)?.boxedColor
 }
 
 extension FrameworkElement {

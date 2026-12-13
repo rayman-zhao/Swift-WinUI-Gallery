@@ -2,6 +2,10 @@ import ControlsModule
 import RsUI
 import WinUI
 
+func tr(_ keyAndValue: String) -> String {
+    App.context.tr(keyAndValue, table: "TextModule")
+}
+
 public final class TextModule: @MainActor Module {
     public let id = "text"
 
@@ -28,7 +32,8 @@ public final class TextModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/auto-suggest-box"),
                     ],
                     sourcePath: "/AutoSuggestBox",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/AutoSuggestBoxSample.swift",
+                    examples: AutoSuggestBoxSample.examples,
                 ),
                 ControlItem(
                     id: "NumberBox",
@@ -40,7 +45,8 @@ public final class TextModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/number-box"),
                     ],
                     sourcePath: "/NumberBox",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/NumberBoxSample.swift",
+                    examples: NumberBoxSample.examples,
                 ),
                 ControlItem(
                     id: "PasswordBox",
@@ -55,7 +61,8 @@ public final class TextModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/text-controls"),
                     ],
                     sourcePath: "/CommonStyles/PasswordBox_themeresources.xaml",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/PasswordBoxSample.swift",
+                    examples: PasswordBoxSample.examples,
                 ),
                 ControlItem(
                     id: "RichEditBox",
@@ -70,8 +77,9 @@ public final class TextModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/text-controls"),
                     ],
                     sourcePath: "/CommonStyles/RichEditBox_themeresources.xaml",
+                    sampleSource: "Samples/RichEditBoxSample.swift",
                     isUpdated: true,
-                    examples: { _ in [] },
+                    examples: RichEditBoxSample.examples,
                 ),
                 ControlItem(
                     id: "RichTextBlock",
@@ -85,7 +93,8 @@ public final class TextModule: @MainActor Module {
                         ),
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/text-controls"),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/RichTextBlockSample.swift",
+                    examples: RichTextBlockSample.examples,
                 ),
                 ControlItem(
                     id: "TextBlock",
@@ -97,7 +106,8 @@ public final class TextModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/text-controls"),
                     ],
                     sourcePath: "/CommonStyles/TextBlock_themeresources.xaml",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/TextBlockSample.swift",
+                    examples: TextBlockSample.examples,
                 ),
                 ControlItem(
                     id: "TextBox",
@@ -109,7 +119,8 @@ public final class TextModule: @MainActor Module {
                         (title: "Guidelines", url: "https://learn.microsoft.com/windows/apps/develop/ui/controls/text-controls"),
                     ],
                     sourcePath: "/CommonStyles/TextBox_themeresources.xaml",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/TextBoxSample.swift",
+                    examples: TextBoxSample.examples,
                 ),
             ],
             to: .text, table: "TextModule")

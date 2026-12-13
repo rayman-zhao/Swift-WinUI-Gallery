@@ -1,6 +1,380 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "A basic autosuggest box." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A basic autosuggest box."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基本的自动建议框。"
+          }
+        }
+      }
+    },
+    "A custom editor with RichEditBox." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A custom editor with RichEditBox."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 RichEditBox 的自定义编辑器。"
+          }
+        }
+      }
+    },
+    "A formatted NumberBox that rounds to the nearest 0.25." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A formatted NumberBox that rounds to the nearest 0.25."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按 0.25 取整并带格式的 NumberBox。"
+          }
+        }
+      }
+    },
+    "A multi-line TextBox with spell checking and custom selection highlight color." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A multi-line TextBox with spell checking and custom selection highlight color."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带拼写检查和自定义选择高亮颜色的多行 TextBox。"
+          }
+        }
+      }
+    },
+    "A NumberBox that evaluates expressions." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A NumberBox that evaluates expressions."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可计算表达式的 NumberBox。"
+          }
+        }
+      }
+    },
+    "A NumberBox with a spin button." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A NumberBox with a spin button."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带数值调节按钮的 NumberBox。"
+          }
+        }
+      }
+    },
+    "A PasswordBox with header, placeholder text and custom character." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A PasswordBox with header, placeholder text and custom character."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带标题、占位文本和自定义掩码字符的 PasswordBox。"
+          }
+        }
+      }
+    },
+    "A PasswordBox with reveal mode." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A PasswordBox with reveal mode."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带密码显示模式的 PasswordBox。"
+          }
+        }
+      }
+    },
+    "A read-only TextBox with various properties set." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A read-only TextBox with various properties set."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设置了多种属性的只读 TextBox。"
+          }
+        }
+      }
+    },
+    "A RichTextBlock with a custom selection highlight color." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A RichTextBlock with a custom selection highlight color."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带自定义选择高亮颜色的 RichTextBlock。"
+          }
+        }
+      }
+    },
+    "A RichTextBlock with overflow." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A RichTextBlock with overflow."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带溢出内容的 RichTextBlock。"
+          }
+        }
+      }
+    },
+    "A selectable TextBlock" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A selectable TextBlock"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可选择文本的 TextBlock"
+          }
+        }
+      }
+    },
+    "A simple PasswordBox." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple PasswordBox."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "简单的 PasswordBox。"
+          }
+        }
+      }
+    },
+    "A simple RichTextBlock." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple RichTextBlock."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "简单的 RichTextBlock。"
+          }
+        }
+      }
+    },
+    "A simple text editor using RichEditBox." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple text editor using RichEditBox."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 RichEditBox 的简单文本编辑器。"
+          }
+        }
+      }
+    },
+    "A simple TextBlock." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple TextBlock."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "简单的 TextBlock。"
+          }
+        }
+      }
+    },
+    "A simple TextBox." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A simple TextBox."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "简单的 TextBox。"
+          }
+        }
+      }
+    },
+    "A TextBlock with a style applied." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A TextBlock with a style applied."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "应用了样式的 TextBlock。"
+          }
+        }
+      }
+    },
+    "A TextBlock with inline text elements." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A TextBlock with inline text elements."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带内联文本元素的 TextBlock。"
+          }
+        }
+      }
+    },
+    "A TextBlock with various properties set." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A TextBlock with various properties set."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设置了多种属性的 TextBlock。"
+          }
+        }
+      }
+    },
+    "A TextBox with a header and placeholder text." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A TextBox with a header and placeholder text."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带标题和占位文本的 TextBox。"
+          }
+        }
+      }
+    },
+    "An AutoSuggestBox that provides a SearchBox experience" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An AutoSuggestBox that provides a SearchBox experience"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提供搜索框体验的 AutoSuggestBox"
+          }
+        }
+      }
+    },
     "AutoSuggestBox.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -48,6 +422,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "AutoSuggestBox"
+          }
+        }
+      }
+    },
+    "Customizing RichEditBox's CommandBarFlyout - Adding 'Share'" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Customizing RichEditBox's CommandBarFlyout - Adding 'Share'"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自定义 RichEditBox 的 CommandBarFlyout - 添加“共享”"
           }
         }
       }
@@ -154,6 +545,23 @@
         }
       }
     },
+    "Rich edit box in math mode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rich edit box in math mode"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "数学模式下的富编辑框"
+          }
+        }
+      }
+    },
     "RichEditBox.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -201,6 +609,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "RichEditBox"
+          }
+        }
+      }
+    },
+    "RichTextBlock with custom TextHighlighting" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RichTextBlock with custom TextHighlighting"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带自定义文本高亮的 RichTextBlock"
           }
         }
       }
@@ -354,6 +779,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "TextBox"
+          }
+        }
+      }
+    },
+    "Working with MathML in RichEditBox" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Working with MathML in RichEditBox"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 RichEditBox 中使用 MathML"
           }
         }
       }
