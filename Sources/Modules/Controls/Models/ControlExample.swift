@@ -18,13 +18,17 @@ public struct ControlExample {
     /// 示例是否独占页面、撑满页头以下的剩余高度。同上游把 ControlExample 直接当作页面根元素的 WebView2 页；
     /// 其它页面的根是 StackPanel，示例上下叠放、各按内容高度。
     let fillsPage: Bool
+    /// 示例里的滚动区域是否就是页面全部的滚动：页面自己不滚，示例拿到视口里页头以下的高度。
+    /// 同上游页面的 SuppressHostScrolling（Color、Iconography）；要配 fillsPage，否则页头以下放不下的内容滚不到。
+    let selfScrolling: Bool
 
     /// XAML 示例：xaml 既显示又经 XamlReader 加载成演示区，显示的和运行的是同一份文本。
     /// 根元素缺默认命名空间时补上（XamlReader 要求），显示的也是补全后的文本；wire 在加载后接上事件，
     /// 它抛出的错误是示例写错了，致命退出（同 requireXaml）。
     public init(
         header: String, xaml: String, swift: String? = nil, output: UIElement? = nil, options: UIElement? = nil,
-        stretches: Bool = false, fillsPage: Bool = false, wire: (@MainActor (FrameworkElement) throws -> Void)? = nil
+        stretches: Bool = false, fillsPage: Bool = false, selfScrolling: Bool = false,
+        wire: (@MainActor (FrameworkElement) throws -> Void)? = nil
     ) {
         let xaml = Self.withDefaultNamespace(xaml)
         let root: FrameworkElement = App.context.requireXaml(withString: xaml)
@@ -39,6 +43,7 @@ public struct ControlExample {
         self.options = options
         self.stretches = stretches
         self.fillsPage = fillsPage
+        self.selfScrolling = selfScrolling
         self.xaml = xaml
         self.swift = swift
     }
@@ -54,6 +59,7 @@ public struct ControlExample {
         self.options = options
         self.stretches = stretches
         self.fillsPage = false
+        self.selfScrolling = false
         self.xaml = nil
         self.swift = swift
     }

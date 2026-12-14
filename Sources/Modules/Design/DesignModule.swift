@@ -2,6 +2,10 @@ import ControlsModule
 import RsUI
 import WinUI
 
+func tr(_ keyAndValue: String) -> String {
+    App.context.tr(keyAndValue, table: "DesignModule")
+}
+
 public final class DesignModule: @MainActor Module {
     public let id = "design"
 
@@ -20,7 +24,8 @@ public final class DesignModule: @MainActor Module {
                             url: "https://github.com/microsoft/microsoft-ui-xaml/blob/main/controls/dev/CommonStyles/Common_themeresources_any.xaml"
                         ),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ColorSample.swift",
+                    examples: ColorSample.examples,
                 ),
                 ControlItem(
                     id: "Geometry",
@@ -33,7 +38,8 @@ public final class DesignModule: @MainActor Module {
                             url: "https://github.com/microsoft/microsoft-ui-xaml/blob/main/controls/dev/CommonStyles/Common_themeresources_any.xaml"
                         ),
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/GeometrySample.swift",
+                    examples: GeometrySample.examples,
                 ),
                 ControlItem(
                     id: "Iconography",
@@ -44,8 +50,9 @@ public final class DesignModule: @MainActor Module {
                         (title: "Segoe Fluent Icons font", url: "https://learn.microsoft.com/windows/apps/design/iconography/segoe-fluent-icons-font"),
                         (title: "Segoe MDL2 Assets font", url: "https://learn.microsoft.com/windows/apps/design/iconography/segoe-ui-symbol-font"),
                     ],
+                    sampleSource: "Samples/IconographySample.swift",
                     isUpdated: true,
-                    examples: { _ in [] },
+                    examples: IconographySample.examples,
                 ),
                 ControlItem(
                     id: "Spacing",
@@ -54,7 +61,8 @@ public final class DesignModule: @MainActor Module {
                     docs: [
                         (title: "Content design basics", url: "https://learn.microsoft.com/windows/apps/design/basics/content-basics")
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/SpacingSample.swift",
+                    examples: SpacingSample.examples,
                 ),
                 ControlItem(
                     id: "Typography",
@@ -68,7 +76,8 @@ public final class DesignModule: @MainActor Module {
                         ),
                     ],
                     sourcePath: "/CommonStyles/TextBlock_themeresources.xaml",
-                    examples: { _ in [] },
+                    sampleSource: "Samples/TypographySample.swift",
+                    examples: TypographySample.examples,
                 ),
             ],
             to: .design, table: "DesignModule")

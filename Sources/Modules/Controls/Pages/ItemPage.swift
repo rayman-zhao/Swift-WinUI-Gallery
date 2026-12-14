@@ -45,6 +45,9 @@ final class ItemPage: GalleryPage {
             } else {
                 stacked.children.append(view)
             }
+            if example.selfScrolling {
+                scroll.verticalScrollBarVisibility = .disabled
+            }
             exampleContainers.append(view.requireElement("ExampleContainer"))
         }
         if sampleTheme != nil {
@@ -70,8 +73,8 @@ final class ItemPage: GalleryPage {
 }
 
 // 示例之间以及与描述之间的 16 px 间距由示例自己带（同上游 ControlExample 的 Margin）。
-// 第二行是星号行（同上游把页面放进 Frame 的 contentRoot）：叠放的示例按内容高度、内容长过视口时滚动，
-// 独占页面的示例吃掉剩余高度。
+// 第二行是星号行（同上游把页面放进 Frame 的 contentRoot）：页面可滚时这一行按示例的内容高度排、内容长过视口时滚动，
+// 示例自己滚动的页面（selfScrolling）里才是页头以下的剩余高度。
 // 页面滚动用 ScrollViewer 而不是 ScrollView（同上游）：ScrollView 在合成层直接接管滚轮，内层不吃的滚轮链给外层去滚页面，
 // 绕过了 FlipView 这类靠 PointerWheelChanged 类处理器翻页的控件；ScrollViewer 走路由事件，按冒泡顺序和它们配合。
 private let xaml = """

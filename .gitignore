@@ -21,6 +21,7 @@ info.plist
 /*.bmp
 /*.bin
 /*.txt
+/*.json
 /*.manifest
 
 # MSIX 打包的暂存目录与产物
