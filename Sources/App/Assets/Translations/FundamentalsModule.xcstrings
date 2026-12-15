@@ -1,6 +1,108 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "Basic Custom Password Box with Validation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basic Custom Password Box with Validation"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带验证的基本自定义密码框"
+          }
+        }
+      }
+    },
+    "Binding a collection with data templates" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binding a collection with data templates"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用数据模板绑定集合"
+          }
+        }
+      }
+    },
+    "Binding between controls" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binding between controls"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "控件之间的绑定"
+          }
+        }
+      }
+    },
+    "Binding to a property in code-behind" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binding to a property in code-behind"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "绑定到代码后置中的属性"
+          }
+        }
+      }
+    },
+    "Binding to a view model" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binding to a view model"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "绑定到视图模型"
+          }
+        }
+      }
+    },
+    "Binding with TargetNullValue" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binding with TargetNullValue"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带 TargetNullValue 的绑定"
+          }
+        }
+      }
+    },
     "Binding.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -48,6 +150,159 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "绑定"
+          }
+        }
+      }
+    },
+    "Conditional attributes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conditional attributes"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "条件属性"
+          }
+        }
+      }
+    },
+    "Conditional elements" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conditional elements"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "条件元素"
+          }
+        }
+      }
+    },
+    "Conditional Setters in a Style" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conditional Setters in a Style"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "样式中的条件 Setter"
+          }
+        }
+      }
+    },
+    "Counter Control with Increment/Decrement Mode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Counter Control with Increment/Decrement Mode"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带递增/递减模式的计数器控件"
+          }
+        }
+      }
+    },
+    "Create a DataTemplate in code (experimental)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create a DataTemplate in code (experimental)"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在代码中创建 DataTemplate（实验性）"
+          }
+        }
+      }
+    },
+    "Creating and applying a style" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creating and applying a style"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "创建并应用样式"
+          }
+        }
+      }
+    },
+    "Customize a ComboBox's ItemTemplate using a DataTemplate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Customize a ComboBox's ItemTemplate using a DataTemplate"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 DataTemplate 自定义 ComboBox 的 ItemTemplate"
+          }
+        }
+      }
+    },
+    "Customize an ItemsControl with an ItemsPanelTemplate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Customize an ItemsControl with an ItemsPanelTemplate"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 ItemsPanelTemplate 自定义 ItemsControl"
+          }
+        }
+      }
+    },
+    "Customize the look of a TextBox with a ControlTemplate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Customize the look of a TextBox with a ControlTemplate"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 ControlTemplate 自定义 TextBox 的外观"
           }
         }
       }
@@ -154,6 +409,23 @@
         }
       }
     },
+    "Define a new theme resource" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Define a new theme resource"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "定义新的主题资源"
+          }
+        }
+      }
+    },
     "ScratchPad.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -205,6 +477,57 @@
         }
       }
     },
+    "StaticResource versus ThemeResource" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "StaticResource versus ThemeResource"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "StaticResource 与 ThemeResource"
+          }
+        }
+      }
+    },
+    "Style without a key (implicit style)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Style without a key (implicit style)"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无键样式（隐式样式）"
+          }
+        }
+      }
+    },
+    "Temperature Converter UserControl example" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temperature Converter UserControl example"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "温度换算 UserControl 示例"
+          }
+        }
+      }
+    },
     "Templates.description" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -252,6 +575,57 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "模板"
+          }
+        }
+      }
+    },
+    "Using a converter in Binding" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Using a converter in Binding"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 Binding 中使用转换器"
+          }
+        }
+      }
+    },
+    "Using a function in x:Bind" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Using a function in x:Bind"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 x:Bind 中使用函数"
+          }
+        }
+      }
+    },
+    "XamlResources" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XamlResources"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XAML 资源"
           }
         }
       }

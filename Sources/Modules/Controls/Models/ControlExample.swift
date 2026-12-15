@@ -26,17 +26,20 @@ public struct ControlExample {
 
     /// XAML 示例：xaml 既显示又经 XamlReader 加载成演示区，显示的和运行的是同一份文本。
     /// 根元素缺默认命名空间时补上（XamlReader 要求），显示的也是补全后的文本；wire 在加载后接上事件，
-    /// 它抛出的错误是示例写错了，致命退出（同 requireXaml）。prose 是同样方式加载的 XAML 文本，不进源码区。
+    /// 它抛出的错误是示例写错了，致命退出（同 requireXaml）。prose 是同样方式加载的 XAML 文本，不进源码区；
+    /// 说明文字里有要接事件的元素（页内链接）时用 wireProse。
     public init(
         header: String, prose: String? = nil, xaml: String, swift: String? = nil, output: UIElement? = nil, options: UIElement? = nil,
         stretches: Bool = false, fillsPage: Bool = false, selfScrolling: Bool = false,
-        wire: (@MainActor (FrameworkElement) throws -> Void)? = nil
+        wire: (@MainActor (FrameworkElement) throws -> Void)? = nil,
+        wireProse: (@MainActor (FrameworkElement) throws -> Void)? = nil
     ) {
         let xaml = Self.withDefaultNamespace(xaml)
         let root: FrameworkElement = App.context.requireXaml(withString: xaml)
         let proseElement: UIElement? = prose.map { App.context.requireXaml(withString: Self.withDefaultNamespace($0)) }
         do {
             try wire?(root)
+            if let proseElement, let wireProse { try wireProse(proseElement as! FrameworkElement) }
         } catch {
             fatalError("ControlExample: wiring failed with error: \(error)")
         }
@@ -52,13 +55,13 @@ public struct ControlExample {
         self.swift = swift
     }
 
-    /// 纯代码示例：make 构建演示区，swift 是它的简化片段。
+    /// 纯代码示例：make 构建演示区，swift 是它的简化片段；prose 同 XAML 示例。
     public init(
-        header: String, swift: String, output: UIElement? = nil, options: UIElement? = nil, stretches: Bool = false,
+        header: String, prose: String? = nil, swift: String, output: UIElement? = nil, options: UIElement? = nil, stretches: Bool = false,
         make: @MainActor () -> UIElement
     ) {
         self.header = header
-        self.prose = nil
+        self.prose = prose.map { App.context.requireXaml(withString: Self.withDefaultNamespace($0)) }
         self.example = make()
         self.output = output
         self.options = options

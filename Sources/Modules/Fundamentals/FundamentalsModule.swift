@@ -2,6 +2,10 @@ import ControlsModule
 import RsUI
 import WinUI
 
+func tr(_ keyAndValue: String) -> String {
+    App.context.tr(keyAndValue, table: "FundamentalsModule")
+}
+
 public final class FundamentalsModule: @MainActor Module {
     public let id = "fundamentals"
 
@@ -30,8 +34,9 @@ public final class FundamentalsModule: @MainActor Module {
                         ),
                         (title: "XAML theme resources", url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-theme-resources"),
                     ],
+                    sampleSource: "Samples/XamlResourcesSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: XamlResourcesSample.examples,
                 ),
                 ControlItem(
                     id: "XamlStyles",
@@ -43,8 +48,9 @@ public final class FundamentalsModule: @MainActor Module {
                         (title: "Style - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.style"),
                         (title: "XAML styles", url: "https://learn.microsoft.com/windows/apps/develop/platform/xaml/xaml-styles"),
                     ],
+                    sampleSource: "Samples/XamlStylesSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: XamlStylesSample.examples,
                 ),
                 ControlItem(
                     id: "Binding",
@@ -68,8 +74,9 @@ public final class FundamentalsModule: @MainActor Module {
                             url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.ivalueconverter"
                         ),
                     ],
+                    sampleSource: "Samples/BindingSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: BindingSample.examples,
                 ),
                 ControlItem(
                     id: "Templates",
@@ -95,8 +102,9 @@ public final class FundamentalsModule: @MainActor Module {
                             url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspaneltemplate"
                         ),
                     ],
+                    sampleSource: "Samples/TemplatesSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: TemplatesSample.examples,
                 ),
                 ControlItem(
                     id: "CustomUserControls",
@@ -112,8 +120,9 @@ public final class FundamentalsModule: @MainActor Module {
                             url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.usercontrol"
                         ),
                     ],
+                    sampleSource: "Samples/CustomUserControlsSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: CustomUserControlsSample.examples,
                 ),
                 ControlItem(
                     id: "CustomXamlConditionals",
@@ -130,8 +139,9 @@ public final class FundamentalsModule: @MainActor Module {
                             url: "https://learn.microsoft.com/windows/apps/develop/testing/conditional-xaml#create-custom-conditions"
                         ),
                     ],
+                    sampleSource: "Samples/CustomXamlConditionalsSample.swift",
                     isNew: true,
-                    examples: { _ in [] },
+                    examples: CustomXamlConditionalsSample.examples,
                 ),
                 ControlItem(
                     id: "ScratchPad",
@@ -139,7 +149,8 @@ public final class FundamentalsModule: @MainActor Module {
                     docs: [
                         (title: "XamlReader - API", url: "https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.markup.xamlreader")
                     ],
-                    examples: { _ in [] },
+                    sampleSource: "Samples/ScratchPadSample.swift",
+                    examples: ScratchPadSample.examples,
                 ),
             ],
             to: .fundamentals, table: "FundamentalsModule")
