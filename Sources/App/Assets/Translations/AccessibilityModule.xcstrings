@@ -102,6 +102,57 @@
           }
         }
       }
+    },
+    "Description and help text: add descriptions and help text to controls" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Description and help text: add descriptions and help text to controls"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "描述和帮助文字：为控件添加描述和帮助文字"
+          }
+        }
+      }
+    },
+    "Position in set: indicate the position of an element within a set" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Position in set: indicate the position of an element within a set"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "集合中的位置：指示元素在集合中的位置"
+          }
+        }
+      }
+    },
+    "Remove a control from the content visual tree" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove a control from the content visual tree"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从内容可视树中移除控件"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

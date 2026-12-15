@@ -14,6 +14,14 @@ func makeControlExample(_ example: ControlExample) -> UserControl {
     let headerRow: StackPanel = root.requireElement("HeaderRow")
     headerRow.visibility = example.header.isEmpty ? .collapsed : .visible
 
+    let prosePresenter: ContentPresenter = root.requireElement("ProsePresenter")
+    prosePresenter.visibility = example.prose == nil ? .collapsed : .visible
+    prosePresenter.content = example.prose
+
+    // 示例的 16 px 上边距落在第一行可见的内容上：有标题时在标题行（写在它的边距里），没有标题时挪到卡片上。
+    let card: Grid = root.requireElement("Card")
+    card.margin = example.header.isEmpty ? Thickness(left: 0, top: 16, right: 0, bottom: 0) : Thickness()
+
     let examplePresenter: ContentPresenter = root.requireElement("ExamplePresenter")
     examplePresenter.horizontalContentAlignment = example.stretches ? .stretch : .left
     examplePresenter.content = example.example
@@ -68,17 +76,20 @@ func makeControlExample(_ example: ControlExample) -> UserControl {
 // TODO: 上游切换 XAML / C# 标签时代码区有位移加淡入的隐式动画（Community Toolkit），这里没有。
 // 没写的上游部分：实验性示例的 InfoBar 与外框（实验性条目已移除），以及"需要更高版本 Windows"的错误提示。
 // 示例行是星号行（同上游）：示例独占页面时撑满页头以下的剩余高度；叠放在 StackPanel 里时等于按内容高度。
+// 根不带边距：上游 ControlExample 自带的 16 px 上边距和标题行的 12 px 都落在标题行上（无标题时 16 px 由代码挪到卡片上）。
+// 示例前面的说明文字（prose）排在它上面，上下各 12，对应上游页面 StackPanel 的行距。
 // 根是 UserControl：状态触发器只在 Page / UserControl 的内容根（控件的 implementation root）上被求值，
 // 页面不是 Page，窄窗口布局（选项栏移到示例下方）要靠这层包装才会切换。
 private let xaml = """
     <UserControl xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-        <Grid Name="Root" Margin="0,16,0,0" RowDefinitions="Auto,*">
-            <StackPanel Name="HeaderRow" Margin="0,12" Orientation="Horizontal" Spacing="8">
+        <Grid Name="Root" RowDefinitions="Auto,Auto,*">
+            <ContentPresenter Name="ProsePresenter" Margin="0,12,0,12"/>
+            <StackPanel Name="HeaderRow" Grid.Row="1" Margin="0,28,0,12" Orientation="Horizontal" Spacing="8">
                 <TextBlock Name="HeaderText" VerticalAlignment="Center" Style="{ThemeResource BodyStrongTextBlockStyle}"
                            AutomationProperties.HeadingLevel="Level3" TextWrapping="Wrap"/>
             </StackPanel>
-            <Grid Grid.Row="1" RowDefinitions="*,Auto">
+            <Grid Name="Card" Grid.Row="2" RowDefinitions="*,Auto">
                 <Grid Name="ExampleContainer" CornerRadius="8,8,0,0"
                       Background="{ThemeResource SolidBackgroundFillColorBaseBrush}"
                       BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" BorderThickness="1">
