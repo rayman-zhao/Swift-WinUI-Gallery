@@ -10,7 +10,7 @@ private let repositoryURL = URL(string: "https://github.com/rayman-zhao/Swift-Wi
 
 /// 构建所用 Swift 工具链版本。手工维护：升级工具链后按 `swift --version` 核对更新
 /// （随包分发的 Swift 运行时 DLL 不带版本资源，运行时读不出来）。
-private let swiftToolchainVersion = "6.4.2"
+private let swiftToolchainVersion = "6.4.4"
 
 /// 设置页 About 卡展开区的条目，对应上游的克隆仓库、反馈、依赖与引用、法律四张卡。
 func makeAboutItems() -> [SettingsCard] {
@@ -26,11 +26,14 @@ func makeAboutItems() -> [SettingsCard] {
         try? Clipboard.setContent(package)
     }
 
-    let feedbackCard = SettingsCard(header: tr("File a bug or request new sample"), actionIcon: glyph("\u{E8A7}"))
+    let feedbackCard = SettingsCard(
+        header: tr("File a bug or request new sample"), actionIcon: glyph("\u{E8A7}"))
     feedbackCard.isClickEnabled = true
     feedbackCard.click.addHandler { _, _ in
         Task {
-            if (try? await Launcher.launchUriAsync(Uri("\(repositoryURL.absoluteString)/issues/new/choose")).get()) != true {
+            if (try? await Launcher.launchUriAsync(
+                Uri("\(repositoryURL.absoluteString)/issues/new/choose")
+            ).get()) != true {
                 log.warning("About: launching the issues page failed")
             }
         }
@@ -50,9 +53,15 @@ func makeAboutItems() -> [SettingsCard] {
         linkCard(
             tr("Privacy & licenses"),
             [
-                (tr("Privacy policy"), "\(repositoryURL.absoluteString)/blob/main/docs/privacy-policy.md"),
+                (
+                    tr("Privacy policy"),
+                    "\(repositoryURL.absoluteString)/blob/main/docs/privacy-policy.md"
+                ),
                 (tr("MIT License"), "\(repositoryURL.absoluteString)/blob/main/LICENSE"),
-                (tr("Third-party notices"), "\(repositoryURL.absoluteString)/blob/main/docs/third-party-notices.md"),
+                (
+                    tr("Third-party notices"),
+                    "\(repositoryURL.absoluteString)/blob/main/docs/third-party-notices.md"
+                ),
             ]),
     ]
 }
