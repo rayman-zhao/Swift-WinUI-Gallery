@@ -7,7 +7,7 @@ import WinUI
 import WindowsFoundation
 
 /// Clipboard 的示例，对应上游 Samples/Clipboard/ClipboardPage.xaml。
-/// TODO: 上游每步操作后用 UIHelper.AnnounceActionForAccessibility 向屏幕阅读器播报结果；投影里没有 AutomationPeer，这里没有。
+/// TODO: 上游每步操作后用 UIHelper.AnnounceActionForAccessibility 向屏幕阅读器播报结果；这里没有播报（投影有 `AutomationPeer.raiseNotificationEvent`）。
 enum ClipboardSample {
     static func examples(_ context: WindowContext) -> [ControlExample] {
         [

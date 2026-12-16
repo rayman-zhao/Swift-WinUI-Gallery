@@ -8,7 +8,7 @@ import WindowsFoundation
 
 /// StoragePickers 的示例，对应上游 Samples/StoragePickers/StoragePickersPage.xaml。选取器是 WinAppSDK 的
 /// Microsoft.Windows.Storage.Pickers（要窗口 id）；缩略图仍走 Windows.Storage，WinAppSDK 没有对应的 API。
-/// TODO: 上游选取后用 UIHelper.AnnounceActionForAccessibility 向屏幕阅读器播报结果；投影里没有 AutomationPeer，这里没有。
+/// TODO: 上游选取后用 UIHelper.AnnounceActionForAccessibility 向屏幕阅读器播报结果；这里没有播报（投影有 `AutomationPeer.raiseNotificationEvent`）。
 enum StoragePickersSample {
     static func examples(_ context: WindowContext) -> [ControlExample] {
         [

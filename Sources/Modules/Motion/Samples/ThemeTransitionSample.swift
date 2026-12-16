@@ -6,7 +6,7 @@ import WinUI
 import WindowsFoundation
 
 /// ThemeTransition 的示例，对应上游 Samples/ThemeTransition/ThemeTransitionPage.xaml。
-/// TODO: 上游每次操作后用 UIHelper.AnnounceActionForAccessibility 向屏幕阅读器播报结果；投影里没有 AutomationPeer，这里没有。
+/// TODO: 上游每次操作后用 UIHelper.AnnounceActionForAccessibility 向屏幕阅读器播报结果；这里没有播报（投影有 `AutomationPeer.raiseNotificationEvent`）。
 enum ThemeTransitionSample {
     static func examples(_ context: WindowContext) -> [ControlExample] {
         [

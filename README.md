@@ -5,8 +5,8 @@ controls, samples and documentation, written in Swift on WinUI 3 / Windows App S
 can do as a platform for native Windows apps and to serve as a reference for developers building WinUI apps in Swift.
 It is available on the [Microsoft Store](https://apps.microsoft.com/detail/9P04FDLC8D0V).
 
-> **Status: early.** The app has its home page and lists the original gallery's controls by category, except the six
-> experimental ones; the sample pages themselves are added one by one.
+> **Status: complete.** Every page of the original gallery is ported except the six experimental ones, which wait for a
+> stable Windows App SDK. Individual samples that differ from upstream are marked with a TODO in the source.
 
 ## Why RsUI
 
@@ -26,8 +26,8 @@ and the projections, where every app built on them benefits, instead of into a s
 ## Build and run
 
 - Windows 10 or 11
-- Visual Studio 2022 with the *Desktop development with C++* workload, which provides the MSVC toolchain and Windows
-  SDK that Swift needs
+- Visual Studio 2022 or later with the *Desktop development with C++* workload, which provides the MSVC toolchain
+  and Windows SDK that Swift needs
 - [Swift for Windows](https://www.swift.org/install/windows/) 6.4 or later, the `swift-tools-version` in `Package.swift`
 - The Windows App SDK 2.5.1 runtime, which the app loads at start-up
   ([runtime downloads](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads))

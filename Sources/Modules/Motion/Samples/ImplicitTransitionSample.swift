@@ -7,7 +7,7 @@ import WindowsFoundation
 
 /// ImplicitTransition 的示例，对应上游 Samples/ImplicitTransition/ImplicitTransitionPage.xaml。上游在代码里给每个元素设 Transition 属性
 /// （它当年要先查 API 契约），这里直接写进 XAML，同上游示例源码的写法；选项栏的按钮上游用 Tag 带数值、共用一个处理器，这里按钮各自命名。
-/// TODO: 上游设置属性后用 UIHelper.AnnounceActionForAccessibility 向屏幕阅读器播报结果；投影里没有 AutomationPeer，这里没有。
+/// TODO: 上游设置属性后用 UIHelper.AnnounceActionForAccessibility 向屏幕阅读器播报结果；这里没有播报（投影有 `AutomationPeer.raiseNotificationEvent`）。
 enum ImplicitTransitionSample {
     static func examples(_ context: WindowContext) -> [ControlExample] {
         [

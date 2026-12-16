@@ -5,7 +5,7 @@ import WinUI
 import WindowsFoundation
 
 /// AppBarButton 的示例，对应上游 Samples/AppBarButton/AppBarButtonPage.xaml。
-/// TODO: 上游点击后用 UIHelper.AnnounceActionForAccessibility 向屏幕阅读器播报结果；投影里没有 AutomationPeer，这里没有。
+/// TODO: 上游点击后用 UIHelper.AnnounceActionForAccessibility 向屏幕阅读器播报结果；这里没有播报（投影有 `AutomationPeer.raiseNotificationEvent`）。
 enum AppBarButtonSample {
     static func examples(_ context: WindowContext) -> [ControlExample] {
         [

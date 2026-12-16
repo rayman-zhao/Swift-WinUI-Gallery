@@ -4,7 +4,7 @@ import WinUI
 
 /// XamlUICommand 的示例，对应上游 Samples/XamlUICommand/XamlUICommandPage.xaml。上游把命令放在 Page.Resources 里用
 /// x:Name 引用，这里放在根元素的 Resources 里用 x:Key 取。
-/// TODO: 上游触发命令后用 UIHelper.AnnounceActionForAccessibility 向屏幕阅读器播报；投影里没有 AutomationPeer，这里没有。
+/// TODO: 上游触发命令后用 UIHelper.AnnounceActionForAccessibility 向屏幕阅读器播报；这里没有播报（投影有 `AutomationPeer.raiseNotificationEvent`）。
 enum XamlUICommandSample {
     static func examples(_ context: WindowContext) -> [ControlExample] {
         [

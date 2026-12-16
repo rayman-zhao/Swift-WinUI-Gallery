@@ -3,7 +3,7 @@ import RsUI
 import WinUI
 
 /// PipsPager 的示例，对应上游 Samples/PipsPager/PipsPagerPage.xaml。
-/// TODO: 上游在 SelectedIndexChanged 里用 UIHelper.AnnounceActionForAccessibility 播报“Page x of y selected”；投影里没有 AutomationPeer，这里没有。
+/// TODO: 上游在 SelectedIndexChanged 里用 UIHelper.AnnounceActionForAccessibility 播报“Page x of y selected”；这里没有播报（投影有 `AutomationPeer.raiseNotificationEvent`）。
 enum PipsPagerSample {
     static func examples(_ context: WindowContext) -> [ControlExample] {
         [

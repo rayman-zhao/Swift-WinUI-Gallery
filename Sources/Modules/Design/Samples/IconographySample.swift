@@ -12,7 +12,7 @@ private typealias ItemsView = WinUI.ItemsView
 /// 上游用 x:Bind 把图标数据绑到模板和侧栏，这里在代码里赋值；上游的标签列表是 ItemsView 加 Community Toolkit 的 WrapLayout，
 /// WinUI 没有按内容宽度折行的布局，这里量出每个标签的宽度后排进几行 StackPanel。侧栏里上游的两段 C# 代码换成 Swift 写法。
 /// TODO: 上游筛选后用 UIHelper.AnnounceActionForAccessibility 向屏幕阅读器播报找到的图标数（"N icons found." / "No icons found."）；
-/// 投影里没有 AutomationPeer，这里没有。
+/// 这里没有播报（投影有 `AutomationPeer.raiseNotificationEvent`）。
 enum IconographySample {
     static func examples(_ context: WindowContext) -> [ControlExample] {
         [page()]
