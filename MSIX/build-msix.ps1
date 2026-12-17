@@ -4,7 +4,7 @@
 param(
     [string]$ProjectRoot = (Split-Path $PSScriptRoot -Parent),
     [string]$BuildConfig = "release",
-    [string]$OutputName = "output",
+    [string]$OutputName = "Gallery",
     [string]$BuildOutputName = "SwiftWinUIGallery"
 )
 
