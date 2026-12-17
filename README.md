@@ -5,8 +5,19 @@ controls, samples and documentation, written in Swift on WinUI 3 / Windows App S
 can do as a platform for native Windows apps and to serve as a reference for developers building WinUI apps in Swift.
 It is available on the [Microsoft Store](https://apps.microsoft.com/detail/9P04FDLC8D0V).
 
+<a href="https://apps.microsoft.com/detail/9P04FDLC8D0V"><picture><source media="(prefers-color-scheme: dark)" srcset="https://get.microsoft.com/images/en-us%20light.svg"><img alt="Get it from Microsoft Store" src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"></picture></a>
+
 > **Status: complete.** Every page of the original gallery is ported except the six experimental ones, which wait for a
 > stable Windows App SDK. Individual samples that differ from upstream are marked with a TODO in the source.
+
+## Screenshots
+
+| Light theme | Dark theme |
+| :--: | :--: |
+| ![Home page](docs/images/home-light.png) | ![All controls page](docs/images/all-controls-dark.png) |
+| ![Button page with the Swift source of a sample open](docs/images/button-source-light.png) | !["Using XAML from Swift" page](docs/images/xaml-in-swift-dark.png) |
+
+![Opening the Basic input group in the navigation pane, then the Button page, then the Swift source of its first sample](docs/images/navigation.gif)
 
 ## Why RsUI
 
