@@ -1,0 +1,788 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "A binding with a property path needs XAML type information about the object it reads. Markup elements have it: the middle line below binds to the TextBox above and follows it, in both directions when the mode is TwoWay. Swift objects do not: the last line gets a Swift object as its DataContext and stays empty, without an error. x:Bind, which the C# compiler turns into code, does not exist here at all." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A binding with a property path needs XAML type information about the object it reads. Markup elements have it: the middle line below binds to the TextBox above and follows it, in both directions when the mode is TwoWay. Swift objects do not: the last line gets a Swift object as its DataContext and stays empty, without an error. x:Bind, which the C# compiler turns into code, does not exist here at all."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "带属性路径的绑定需要它所读取对象的 XAML 类型信息。标记里的元素有：下面中间一行绑定到上方的 TextBox 并跟随它，Mode 为 TwoWay 时双向都通。Swift 对象没有：最后一行的 DataContext 是一个 Swift 对象，它一直是空的，也不报错。至于 x:Bind——C# 编译器把它变成代码——这里根本不存在。"
+          }
+        }
+      }
+    },
+    "A ContentDialog created in code needs two things before ShowAsync: xamlRoot, which names the window it belongs to and without which ShowAsync throws in a desktop app, and a requestedTheme taken from the element that opens it, because the popup layer does not follow the app theme." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A ContentDialog created in code needs two things before ShowAsync: xamlRoot, which names the window it belongs to and without which ShowAsync throws in a desktop app, and a requestedTheme taken from the element that opens it, because the popup layer does not follow the app theme."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在代码里创建的 ContentDialog 在 ShowAsync 之前需要两样东西：xamlRoot 指明它属于哪个窗口，桌面应用不设置它 ShowAsync 就会抛异常；还有取自打开它的那个元素的 requestedTheme，因为弹出层不跟随应用主题。"
+          }
+        }
+      }
+    },
+    "A control keeps its handlers alive, and a handler keeps alive what it captures. One that captures the control it is attached to, or an ancestor of it, leaks that subtree when the page closes: take the control from the sender argument instead." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control keeps its handlers alive, and a handler keeps alive what it captures. One that captures the control it is attached to, or an ancestor of it, leaks that subtree when the page closes: take the control from the sender argument instead."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "控件会让挂在它身上的事件处理器一直存活，事件处理器又会让它捕获的东西一直存活。处理器若捕获了自己所挂接的控件或它的某个祖先，页面关闭后那棵子树就泄漏了：改从 sender 参数取这个控件。"
+          }
+        }
+      }
+    },
+    "An Image needs an ImageSource that carries a URI, not a file name. BitmapImage takes a Uri: a file URL for a file on disk, or ms-appx:/// for a file in the root of an installed MSIX package. Upstream's ms-appx paths do not reach a SwiftPM bundle, and a bare path is not a URI." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An Image needs an ImageSource that carries a URI, not a file name. BitmapImage takes a Uri: a file URL for a file on disk, or ms-appx:/// for a file in the root of an installed MSIX package. Upstream's ms-appx paths do not reach a SwiftPM bundle, and a bare path is not a URI."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Image 需要的是带 URI 的 ImageSource，而不是文件名。BitmapImage 接受一个 Uri：磁盘上的文件用文件 URL，已安装的 MSIX 包根目录下的文件用 ms-appx:///。上游的 ms-appx 路径够不着 SwiftPM 资源包，而裸路径又不是 URI。"
+          }
+        }
+      }
+    },
+    "An Int32 and an Int are boxed as different types, IReference<Int32> and IReference<Int64>: boxedInt32 reads only the first; for an Int use boxedInt on the swift-cppwinrt shim, which accepts both. A property with a concrete type in the projection, such as TextBox.text, is a plain Swift value and needs none of this." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An Int32 and an Int are boxed as different types, IReference<Int32> and IReference<Int64>: boxedInt32 reads only the first; for an Int use boxedInt on the swift-cppwinrt shim, which accepts both. A property with a concrete type in the projection, such as TextBox.text, is a plain Swift value and needs none of this."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Int32 和 Int 装箱成不同的类型，IReference<Int32> 和 IReference<Int64>：boxedInt32 只读得了前者；装的是 Int 时用 swift-cppwinrt shim 上的 boxedInt，它两种都认。投影里类型具体的属性（如 TextBox.text）就是普通的 Swift 值，不需要这些。"
+          }
+        }
+      }
+    },
+    "Change the list while it is displayed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Change the list while it is displayed"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在显示期间修改列表"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭"
+          }
+        }
+      }
+    },
+    "Closed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Closed"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已关闭"
+          }
+        }
+      }
+    },
+    "Connected animations compare the same way." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connected animations compare the same way."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "连接动画的比较方式相同。"
+          }
+        }
+      }
+    },
+    "Do what the binding would have done: update the target in the handler of the source. The Binding page shows this for view models and lists." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do what the binding would have done: update the target in the handler of the source. The Binding page shows this for view models and lists."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "做绑定本来会做的事：在源控件的事件处理器里更新目标。Binding 页演示了视图模型和列表的写法。"
+          }
+        }
+      }
+    },
+    "Elements created in code can use WinUI's named styles as well: read them from the application dictionary with resources.lookup." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elements created in code can use WinUI's named styles as well: read them from the application dictionary with resources.lookup."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在代码里创建的元素同样能用 WinUI 的具名样式：用 resources.lookup 从应用级字典里读取。"
+          }
+        }
+      }
+    },
+    "Fill a data template in code" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fill a data template in code"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在代码里填充数据模板"
+          }
+        }
+      }
+    },
+    "For a list that changes, use the observable vector that observableItems(…) creates: it is the native IObservableVector that WinUI listens to, so Append, InsertAt and RemoveAt update the control at once, and drag reordering writes back into it. Do not implement the observable interfaces on a Swift class: a ListView drops its notifications, and an ItemsRepeater crashes on them." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For a list that changes, use the observable vector that observableItems(…) creates: it is the native IObservableVector that WinUI listens to, so Append, InsertAt and RemoveAt update the control at once, and drag reordering writes back into it. Do not implement the observable interfaces on a Swift class: a ListView drops its notifications, and an ItemsRepeater crashes on them."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "会变化的列表用 observableItems(…) 创建的可观察向量：它就是 WinUI 监听的原生 IObservableVector，Append、InsertAt 和 RemoveAt 会立即更新控件，拖动重排的结果也会写回它。不要在 Swift 类上实现这些可观察接口：ListView 会丢弃它发出的通知，ItemsRepeater 收到则会崩溃。"
+          }
+        }
+      }
+    },
+    "Give a control a read-only list" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Give a control a read-only list"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "给控件一个只读列表"
+          }
+        }
+      }
+    },
+    "Give images a URI" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Give images a URI"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "给图片一个 URI"
+          }
+        }
+      }
+    },
+    "goToElementStateCore fails on markup loaded from a string (it throws E_UNEXPECTED here), so a state does not switch itself. Reach the states with VisualStateManager.getVisualStateGroups and run the storyboard of the state you enter, stopping the one you leave, as this example does. State triggers such as AdaptiveTrigger are evaluated on a UserControl only, so wrap markup that relies on them in one." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "goToElementStateCore fails on markup loaded from a string (it throws E_UNEXPECTED here), so a state does not switch itself. Reach the states with VisualStateManager.getVisualStateGroups and run the storyboard of the state you enter, stopping the one you leave, as this example does. State triggers such as AdaptiveTrigger are evaluated on a UserControl only, so wrap markup that relies on them in one."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "对从字符串加载的标记，goToElementStateCore 会失败（这里抛出 E_UNEXPECTED），状态不会自己切换。用 VisualStateManager.getVisualStateGroups 取到各个状态，进入哪个状态就运行它的 storyboard、停止离开的那个，本例就是这样做的。AdaptiveTrigger 这类状态触发器只在 UserControl 上求值，依赖它们的标记要包在 UserControl 里。"
+          }
+        }
+      }
+    },
+    "Hand an item back with item(at:)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hand an item back with item(at:)"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 item(at:) 把条目交回控件"
+          }
+        }
+      }
+    },
+    "Hello from Swift" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hello from Swift"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "来自 Swift 的问候"
+          }
+        }
+      }
+    },
+    "Hello, %@!" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hello, %@!"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你好，%@！"
+          }
+        }
+      }
+    },
+    "items(…), observableItems(…), boxedString(…) and boxedInt32(…) on this page are small helpers from this gallery's SampleSupport.swift; what they call comes from the swift-cppwinrt package." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "items(…), observableItems(…), boxedString(…) and boxedInt32(…) on this page are small helpers from this gallery's SampleSupport.swift; what they call comes from the swift-cppwinrt package."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "本页的 items(…)、observableItems(…)、boxedString(…) 和 boxedInt32(…) 是本库 SampleSupport.swift 里的小辅助函数；它们调用的东西来自 swift-cppwinrt 包。"
+          }
+        }
+      }
+    },
+    "ItemsAndValues.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A control hands items to Swift and takes them back as WinRT objects. This page shows how to give a control a list, change the list while it is displayed, give an item back for selection, fill a data template, and read the boxed values that come out of properties such as SelectedItem."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "控件交给 Swift 的条目、以及从 Swift 收回的条目，都是 WinRT 对象。本页说明如何给控件一个列表、在显示期间修改列表、把条目交回控件去选中、填充数据模板，以及读取 SelectedItem 这类属性返回的装箱值。"
+          }
+        }
+      }
+    },
+    "ItemsAndValues.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ItemsSource, observable vectors, item identity, data templates, boxed values"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ItemsSource、可观察向量、条目标识、数据模板、装箱值"
+          }
+        }
+      }
+    },
+    "ItemsAndValues.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Items and values"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "条目源与取值"
+          }
+        }
+      }
+    },
+    "ItemsSource accepts anything that can be enumerated the WinRT way. A Swift class can implement IBindableIterable itself; items(…) returns one that holds your objects. The control enumerates it once and keeps what it read. A plain Swift array is not accepted." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ItemsSource accepts anything that can be enumerated the WinRT way. A Swift class can implement IBindableIterable itself; items(…) returns one that holds your objects. The control enumerates it once and keeps what it read. A plain Swift array is not accepted."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ItemsSource 接受任何能按 WinRT 方式枚举的对象。Swift 类可以自己实现 IBindableIterable；items(…) 返回的就是这样一个装着你的对象的实现。控件只枚举它一次，并保存读到的内容。普通的 Swift 数组不被接受。"
+          }
+        }
+      }
+    },
+    "Load markup and find its elements" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Load markup and find its elements"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "加载标记并查找元素"
+          }
+        }
+      }
+    },
+    "Look up the elements you need with findName and cast the Any? it answers with, then connect events with addHandler. Name and x:Name both only register a name for it: nothing stands in for x:Class or for the fields a C# project generates." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Look up the elements you need with findName and cast the Any? it answers with, then connect events with addHandler. Name and x:Name both only register a name for it: nothing stands in for x:Class or for the fields a C# project generates."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 findName 查找需要的元素，强转它返回的 Any?，再用 addHandler 连接事件。Name 和 x:Name 都只是为它登记一个名字；这里没有 x:Class，也没有 C# 工程生成的那些字段。"
+          }
+        }
+      }
+    },
+    "nothing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nothing"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无"
+          }
+        }
+      }
+    },
+    "Properties typed Any? carry WinRT values: SelectedItem, SelectedValue, Tag, the item of a click event. To Swift each is an opaque IInspectable, so a conditional downcast such as as? String always fails. Unbox with boxedString(…) or boxedInt32(…)." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Properties typed Any? carry WinRT values: SelectedItem, SelectedValue, Tag, the item of a click event. To Swift each is an opaque IInspectable, so a conditional downcast such as as? String always fails. Unbox with boxedString(…) or boxedInt32(…)."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "投影里类型为 Any? 的属性传递的是 WinRT 值：SelectedItem、SelectedValue、Tag、点击事件里的条目。对 Swift 来说每一个都是不透明的 IInspectable，所以 as? String 这样的条件转换总是失败。用 boxedString(…) 或 boxedInt32(…) 解箱。"
+          }
+        }
+      }
+    },
+    "Read a boxed value" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read a boxed value"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "读取装箱值"
+          }
+        }
+      }
+    },
+    "Resources live in the markup" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resources live in the markup"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "资源写在标记里"
+          }
+        }
+      }
+    },
+    "Run visual states from code" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Run visual states from code"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在代码里切换视觉状态"
+          }
+        }
+      }
+    },
+    "Selected: %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selected: %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选中：%@"
+          }
+        }
+      }
+    },
+    "Set the first state yourself" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set the first state yourself"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自己设置初始状态"
+          }
+        }
+      }
+    },
+    "Show a dialog from code" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show a dialog from code"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在代码里显示对话框"
+          }
+        }
+      }
+    },
+    "SubtitleTextBlockStyle, read with resources.lookup and set in code" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SubtitleTextBlockStyle, read with resources.lookup and set in code"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用 resources.lookup 读出 SubtitleTextBlockStyle，在代码里设置"
+          }
+        }
+      }
+    },
+    "The items that come back from events are the objects you passed in. Because the control keeps its own copy, changing your array afterwards shows nothing: assign a new source instead." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The items that come back from events are the objects you passed in. Because the control keeps its own copy, changing your array afterwards shows nothing: assign a new source instead."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从事件里取回的条目就是你传进去的对象。控件保存的是自己的副本，所以之后修改数组不会有任何变化：改为重新赋一个新的源。"
+          }
+        }
+      }
+    },
+    "There is no App.xaml. A string sees two places: the resources defined in itself, and the application dictionary with WinUI's built-in resources. The lookup happens while the string loads, so a key that lives in another string, or in the element this one is inserted into, is not found and loading fails." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "There is no App.xaml. A string sees two places: the resources defined in itself, and the application dictionary with WinUI's built-in resources. The lookup happens while the string loads, so a key that lives in another string, or in the element this one is inserted into, is not found and loading fails."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "这里没有 App.xaml。一串标记只看两处：它自己定义的资源，以及装着 WinUI 内置资源的应用级字典。查找发生在加载这串标记的时候，所以定义在另一串标记里、或在你稍后放入它的元素里的键都找不到，加载随之失败。"
+          }
+        }
+      }
+    },
+    "This ContentDialog was created in code." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This ContentDialog was created in code."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "这个 ContentDialog 是在代码里创建的。"
+          }
+        }
+      }
+    },
+    "Upstream's samples set only the markup value: compiled XAML connects the handlers before it applies the first values, so they see IsChecked change. Here the markup is parsed first and the handlers come after, so the first change goes unheard. Give the elements that depend on it a first value as well, as the second check box does." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upstream's samples set only the markup value: compiled XAML connects the handlers before it applies the first values, so they see IsChecked change. Here the markup is parsed first and the handlers come after, so the first change goes unheard. Give the elements that depend on it a first value as well, as the second check box does."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上游的示例只写标记里的值：编译后的 XAML 先接好事件处理器再应用初始值，所以处理器能收到 IsChecked 的变化。这里标记先被解析、事件处理器后接上，第一次变化没有人收到。所以依赖它的元素也要给出初始值，第二个复选框就是这么做的。"
+          }
+        }
+      }
+    },
+    "What a binding can reach" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What a binding can reach"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "绑定能连到哪里"
+          }
+        }
+      }
+    },
+    "WinUI matches an item that you hand back against the objects the collection holds, and a Swift value that crosses into WinRT is a new object every time. Assigning a string from your array to SelectedItem therefore selects nothing, and ScrollIntoView does not move. Take the object out of the collection instead: item(at:) keeps the identity the control stored." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WinUI matches an item that you hand back against the objects the collection holds, and a Swift value that crosses into WinRT is a new object every time. Assigning a string from your array to SelectedItem therefore selects nothing, and ScrollIntoView does not move. Take the object out of the collection instead: item(at:) keeps the identity the control stored."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "交回条目时，WinUI 拿它和集合持有的对象匹配，而 Swift 的值每次跨进 WinRT 都是一个新对象。所以把数组里的字符串赋给 SelectedItem 什么也选中不了，ScrollIntoView 也不会滚动。改为从集合里取出对象：item(at:) 保留着控件当初存下的那个身份。"
+          }
+        }
+      }
+    },
+    "XAML reads no property of a Swift object, so a template cannot show one. Name the elements inside the template and fill them when a container is ready: containerContentChanging on ListView and GridView, elementPrepared on ItemsRepeater. It runs again each time a container is reused." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XAML reads no property of a Swift object, so a template cannot show one. Name the elements inside the template and fill them when a container is ready: containerContentChanging on ListView and GridView, elementPrepared on ItemsRepeater. It runs again each time a container is reused."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XAML 读不到 Swift 对象的任何属性，所以模板无法显示它们。给模板里的元素起名，在容器就绪时填充：ListView 和 GridView 用 containerContentChanging，ItemsRepeater 用 elementPrepared。容器每次被复用都会再触发一次。"
+          }
+        }
+      }
+    },
+    "XamlInSwift.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Swift project has no XAML compiler. Markup is a string that XamlReader parses at run time, and nothing connects it to your code until you do that by hand. The examples show what changes when you bring XAML written for C# into Swift."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Swift 工程没有 XAML 编译器。标记是运行时由 XamlReader 解析的字符串，在你亲手连接之前，它和代码之间没有任何关联。这些示例说明把为 C# 写的 XAML 搬进 Swift 时有哪些变化。"
+          }
+        }
+      }
+    },
+    "XamlInSwift.subtitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XamlReader, findName, resources, visual states, images, dialogs"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XamlReader、findName、资源、视觉状态、图片、对话框"
+          }
+        }
+      }
+    },
+    "XamlInSwift.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Using XAML from Swift"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 Swift 里使用 XAML"
+          }
+        }
+      }
+    },
+    "XamlReader.load parses the markup when it runs and returns the root element. A mistake in the markup is thrown at that moment, not by the build; this gallery treats it as fatal." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XamlReader.load parses the markup when it runs and returns the root element. A mistake in the markup is thrown at that moment, not by the build; this gallery treats it as fatal."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XamlReader.load 在运行时解析标记并返回根元素。标记里的错误在此时抛出，构建期发现不了；本库把它当作致命错误。"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

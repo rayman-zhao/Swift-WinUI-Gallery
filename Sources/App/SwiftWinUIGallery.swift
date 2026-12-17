@@ -18,6 +18,7 @@ import ScrollingModule
 import ShellModule
 import StatusAndInfoModule
 import StylesModule
+import SwiftOnWinUIModule
 import SystemModule
 import TextModule
 // @main 的 main() 见证方法在 WinUI.SwiftApplication，不导入则 Swift 6.4 起告警
@@ -35,7 +36,7 @@ class SwiftWinUIGalleryApp: App, @unchecked Sendable {
     override class var modules: [any Module] {
         [
             HomeModule(), ControlsModule(),
-            FundamentalsModule(), DesignModule(), AccessibilityModule(),
+            FundamentalsModule(), DesignModule(), AccessibilityModule(), SwiftOnWinUIModule(),
             BasicInputModule(), CollectionsModule(), DateAndTimeModule(), DialogsAndFlyoutsModule(),
             LayoutModule(), MediaModule(), MenusAndToolbarsModule(), MotionModule(),
             NavigationModule(), ScrollingModule(), ShellModule(), StatusAndInfoModule(),

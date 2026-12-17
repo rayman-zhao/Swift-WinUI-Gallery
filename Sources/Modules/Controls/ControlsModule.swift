@@ -85,6 +85,9 @@ public final class ControlsModule: @MainActor Module {
 
             let item = NavigationViewItem.build(
                 iconGlyph: group.icon, label: group.localizedTitle, url: group.sectionURL.absoluteString)
+            if let xaml = group.iconXAML {
+                item.icon = App.context.requireXaml(withString: xaml)
+            }
             for control in items {
                 let child = NavigationViewItem()
                 child.content = control.localizedTitle

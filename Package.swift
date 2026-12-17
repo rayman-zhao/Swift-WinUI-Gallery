@@ -20,9 +20,9 @@ let GUISwiftSettings: [SwiftSetting] = [
     .defaultIsolation(MainActor.self)
 ]
 
-// 内容模块，顺序同上游导航。目录 Sources/Modules/<名字>，模块名 <名字>Module。
+// 内容模块，顺序同上游导航，本库自己的 SwiftOnWinUI 排在上游的三个特殊分区之后。目录 Sources/Modules/<名字>，模块名 <名字>Module。
 let contentModules = [
-    "Fundamentals", "Design", "Accessibility",
+    "Fundamentals", "Design", "Accessibility", "SwiftOnWinUI",
     "BasicInput", "Collections", "DateAndTime", "DialogsAndFlyouts", "Layout", "Media",
     "MenusAndToolbars", "Motion", "Navigation", "Scrolling", "Shell", "StatusAndInfo",
     "Styles", "System", "Text", "Windowing",
