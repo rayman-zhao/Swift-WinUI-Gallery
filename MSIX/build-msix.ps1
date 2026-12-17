@@ -1,5 +1,5 @@
 ﻿# build-msix.ps1 - Swift WinUI Gallery MSIX Build Script
-# One run from `swift build` to the finished MSIX: build, stage, index resources, pack
+# One run from `swift build` to the finished MSIX: build, stage, strip, index resources, pack
 
 param(
     [string]$ProjectRoot = (Split-Path $PSScriptRoot -Parent),
@@ -196,6 +196,33 @@ Write-Host "       Size: $([math]::Round($exeSize/1MB, 2)) MB" -ForegroundColor 
 Write-Host ""
 
 # ====================================================================================
+# STEP 3.5: Strip Executable
+# ====================================================================================
+Write-Host "[STEP 3.5/12] Stripping Executable" -ForegroundColor Yellow
+Write-Host "============================================" -ForegroundColor Gray
+
+# SwiftPM 的 release 构建照样带调试信息：编译带 -g（DWARF），链接带 -debug:dwarf（把 COFF 符号表嵌进镜像），
+# 调试节和符号表合起来比程序本体还大。它们运行时都不占内存，只占包的体积。只剥包里这一份，
+# .build 下的产物仍带符号，留给 LLDB 调 release 版用
+$strip = Join-Path (Split-Path (Get-Command swiftc.exe).Path) "llvm-strip.exe"
+if (-not (Test-RequiredFile $strip "llvm-strip.exe" "It ships in the Swift toolchain next to swiftc.exe")) {
+    exit 1
+}
+
+$stagedExe = Join-Path $PackageRoot "$BuildOutputName.exe"
+& $strip -s $stagedExe
+
+if ($LASTEXITCODE -ne 0) {
+    Write-Host ""
+    Write-Host "  [ERROR] llvm-strip failed (Exit code: $LASTEXITCODE)" -ForegroundColor Red
+    exit 1
+}
+$strippedSize = (Get-Item $stagedExe).Length
+Write-Host "  [OK] Stripped: $BuildOutputName.exe" -ForegroundColor Green
+Write-Host "       Size: $([math]::Round($exeSize/1MB, 2)) MB -> $([math]::Round($strippedSize/1MB, 2)) MB" -ForegroundColor Gray
+Write-Host ""
+
+# ====================================================================================
 # STEP 4: Copy assets files
 # ====================================================================================
 Write-Host "[STEP 4/12] Copying assets files" -ForegroundColor Yellow
@@ -381,7 +408,7 @@ $allFiles = Get-ChildItem $PackageRoot -Recurse -File
 $totalSize = ($allFiles | Measure-Object -Property Length -Sum).Sum
 
 Write-Host "  Package Contents:" -ForegroundColor Cyan
-Write-Host "    - $BuildOutputName.exe: $([math]::Round($exeSize/1MB, 2)) MB" -ForegroundColor White
+Write-Host "    - $BuildOutputName.exe (stripped): $([math]::Round($strippedSize/1MB, 2)) MB" -ForegroundColor White
 Write-Host "    - SPM Bundle: $($resourceFiles.Count) files ($([math]::Round($resourceSize/1KB, 2)) KB)" -ForegroundColor White
 Write-Host "    - Windows App SDK Bundle: x64\Microsoft.WindowsAppRuntime.Bootstrap.dll" -ForegroundColor White
 Write-Host "    - Win2D Bundle: x64\Microsoft.Graphics.Canvas.dll" -ForegroundColor White
